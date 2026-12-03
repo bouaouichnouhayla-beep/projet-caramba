@@ -12,7 +12,7 @@ Projet realise en groupe de quatre etudiants.
 | 2-3. Audit et corrections de la V1 | Termine (D1 a D12) |
 | 4. Familles et campagnes | Termine (D13 a D16) |
 | 5. Classification ABC et cout total | Termine (D17 a D21) |
-| 6. Validation de la V2 et modelisation | A faire |
+| 6. Validation de la V2 et modelisation | Termine (39/39 tests, docs/modele_entrepot.md) |
 | 7. Oracle et HOLAP | A faire |
 | 8-10. Power BI, documentation, soutenance | A faire |
 
