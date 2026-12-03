@@ -1,5 +1,5 @@
 # 02_audit_ventes.py
-# Phase 2 - Audit : verifie que la V1 conserve toutes les ventes du professeur a l'identique
+# Phase 2 - Audit : verifie que la V1 conserve toutes les ventes initiales a l'identique
 # et que les ventes simulees sont clairement identifiees. Lecture seule.
 
 from pathlib import Path
@@ -29,7 +29,7 @@ print("3. Doublons d'identifiant")
 print(f"   original : {orig['id_vente'].duplicated().sum()}")
 print(f"   V1       : {v1['id_vente'].duplicated().sum()}\n")
 
-print("4. Ventes du professeur absentes de la V1")
+print("4. Ventes initiales absentes de la V1")
 absentes = orig[~orig["id_vente"].isin(v1["id_vente"])]
 print(f"   {len(absentes)} vente(s) absente(s)\n")
 
@@ -43,6 +43,6 @@ for col in ["nombre", "poids", "CA", "nom", "nom_site", "date_mois"]:
     diff = (comp[col + "_orig"] != comp[col + "_v1"]).sum()
     print(f"   {col:10s} : {diff} difference(s)")
 
-print("\n6. Les ventes marquees ORIGINE sont-elles exactement celles du professeur ?")
+print("\n6. Les ventes marquees ORIGINE sont-elles exactement celles initial ?")
 ids_origine = set(v1.loc[v1["source"] == "ORIGINE", "id_vente"])
 print(f"   {ids_origine == set(orig['id_vente'])}")

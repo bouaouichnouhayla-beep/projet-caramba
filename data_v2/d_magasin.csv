@@ -1,19 +1,19 @@
 ﻿nom_site;responsable;adresse;code_postal;ville;libelle;premiere_vente_observee;derniere_vente_observee;date_ouverture_estimee;date_fermeture_estimee;statut_observe;origine_info
-Bastille_E;mickael;1 champ elysee;75000;Paris;epicerie;2000/02/01;2014/12/01;;;Actif en 2014;Referentiel du professeur
-Bron_E;adeline;3 rue Marechal Leclec;69500;Lyon;epicerie;2000/03/01;2012/11/01;;2012/11/01;Sans vente apres 2012/11;Referentiel du professeur
-Bron_S;elodie;30 Avenue Albert Thomas;69500;Lyon;supermarche;;;;;Aucune vente historique;Referentiel du professeur
-Cassis_E;pierre;3 rue Roux;13000;Marseille;epicerie;2000/07/01;2014/11/01;;;Actif en 2014;Referentiel du professeur
-Cassis_H;claire;1 rue de la Falaise;13000;Marseille;hypermarche;2000/01/01;2014/12/01;;;Actif en 2014;Referentiel du professeur
-Neuilly_Sup;elosie;40 impasse Marechal;75000;Paris;superette;2000/02/01;2013/01/01;;2013/01/01;Sans vente apres 2013/01;Referentiel du professeur
-Roubaix_E;david;63 rue Xavier;59000;Lille;epicerie;2000/02/01;2008/10/01;;2008/10/01;Sans vente apres 2008/10;Referentiel du professeur
-Roubaix_H;fadila;80 rue Martial;59000;Lille;hypermarche;2000/01/01;2014/12/01;;;Actif en 2014;Referentiel du professeur
-Royal_bonbon;Emma;10 rue Dobree;44000;Nantes;confiserie;2007/08/01;2013/02/01;2007/08/01;2013/02/01;Sans vente apres 2013/02;Referentiel du professeur
-Bubble_bonbon;Philipe;30 rue Helene Boucher;56000;Vannes;confiserie;2010/09/01;2014/12/01;2010/09/01;;Actif en 2014;Referentiel du professeur
-Le_bon_thabor;Laura;1 rue de l'Etang;35000;Rennes;confiserie;;;;;Aucune vente historique;Referentiel du professeur
-La_pause_bonbon;Marc;25 rue Flammekueche;67000;Strasbourg;confiserie;2000/01/01;2014/12/01;;;Actif en 2014;Referentiel du professeur
-Bonbons_bordeaux;Marius;3 impasse du vin;33000;Bordeaux;supermarche;2009/01/01;2014/12/01;2009/01/01;;Actif en 2014;Referentiel du professeur
-Nantes_h;Melanie;9 rue d'Alger;44000;Nantes;hypermarche;;;;;Aucune vente historique;Referentiel du professeur
-Bordeaux_H;Timothee;6 rue du Lac;33000;Bordeaux;hypermarche;;;;;Aucune vente historique;Referentiel du professeur
-Rennes_S;Noemie;4 Frilouze;35000;Rennes;supermarche;;;;;Aucune vente historique;Referentiel du professeur
-Strasbourg_supp;Tom;7 lieu dit Trel;67000;Strasbourg;superette;;;;;Aucune vente historique;Referentiel du professeur
-Bron_H;Non renseigné;Non renseigné;69500;Lyon;hypermarche;2000/01/01;2014/12/01;;;Actif en 2014;"Absent du referentiel du professeur, ajoute en V1 ; ville, code_postal et libelle deduits du nom : prefixe Bron (Bron_E, Bron_S = Lyon 69500), suffixe _H (hypermarche)"
+Bastille_E;mickael;1 champ elysee;75000;Paris;epicerie;2000/02/01;2014/12/01;;;Actif en 2014;Referentiel initial
+Bron_E;adeline;3 rue Marechal Leclec;69500;Lyon;epicerie;2000/03/01;2012/11/01;;2012/11/01;Sans vente apres 2012/11;Referentiel initial
+Bron_S;elodie;30 Avenue Albert Thomas;69500;Lyon;supermarche;;;;;Aucune vente historique;Referentiel initial
+Cassis_E;pierre;3 rue Roux;13000;Marseille;epicerie;2000/07/01;2014/11/01;;;Actif en 2014;Referentiel initial
+Cassis_H;claire;1 rue de la Falaise;13000;Marseille;hypermarche;2000/01/01;2014/12/01;;;Actif en 2014;Referentiel initial
+Neuilly_Sup;elosie;40 impasse Marechal;75000;Paris;superette;2000/02/01;2013/01/01;;2013/01/01;Sans vente apres 2013/01;Referentiel initial
+Roubaix_E;david;63 rue Xavier;59000;Lille;epicerie;2000/02/01;2008/10/01;;2008/10/01;Sans vente apres 2008/10;Referentiel initial
+Roubaix_H;fadila;80 rue Martial;59000;Lille;hypermarche;2000/01/01;2014/12/01;;;Actif en 2014;Referentiel initial
+Royal_bonbon;Emma;10 rue Dobree;44000;Nantes;confiserie;2007/08/01;2013/02/01;2007/08/01;2013/02/01;Sans vente apres 2013/02;Referentiel initial
+Bubble_bonbon;Philipe;30 rue Helene Boucher;56000;Vannes;confiserie;2010/09/01;2014/12/01;2010/09/01;;Actif en 2014;Referentiel initial
+Le_bon_thabor;Laura;1 rue de l'Etang;35000;Rennes;confiserie;;;;;Aucune vente historique;Referentiel initial
+La_pause_bonbon;Marc;25 rue Flammekueche;67000;Strasbourg;confiserie;2000/01/01;2014/12/01;;;Actif en 2014;Referentiel initial
+Bonbons_bordeaux;Marius;3 impasse du vin;33000;Bordeaux;supermarche;2009/01/01;2014/12/01;2009/01/01;;Actif en 2014;Referentiel initial
+Nantes_h;Melanie;9 rue d'Alger;44000;Nantes;hypermarche;;;;;Aucune vente historique;Referentiel initial
+Bordeaux_H;Timothee;6 rue du Lac;33000;Bordeaux;hypermarche;;;;;Aucune vente historique;Referentiel initial
+Rennes_S;Noemie;4 Frilouze;35000;Rennes;supermarche;;;;;Aucune vente historique;Referentiel initial
+Strasbourg_supp;Tom;7 lieu dit Trel;67000;Strasbourg;superette;;;;;Aucune vente historique;Referentiel initial
+Bron_H;Non renseigné;Non renseigné;69500;Lyon;hypermarche;2000/01/01;2014/12/01;;;Actif en 2014;"Absent du referentiel initial, ajoute en V1 ; ville, code_postal et libelle deduits du nom : prefixe Bron (Bron_E, Bron_S = Lyon 69500), suffixe _H (hypermarche)"

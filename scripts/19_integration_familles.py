@@ -1,6 +1,6 @@
 # 19_integration_familles.py
 # Phase 4 - Integration de l'enrichissement n7 (familles) dans data_v2/d_type_bonbon.csv (decision D13).
-# Famille : references/familles.csv (2e camarade).
+# Famille : references/familles.csv (referentiels externes).
 # Statut : resultat de NOTRE verification des sources (03/12/2026), voir docs/journal_modifications.md.
 # Entree : data_v1/d_type_bonbon.csv (intact) + references/familles.csv. Sortie : data_v2/d_type_bonbon.csv.
 # Script rejouable.

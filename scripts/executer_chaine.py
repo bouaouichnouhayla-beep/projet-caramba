@@ -22,11 +22,7 @@ CHAINE = [
     ("13_correction_population.py", "D9 - Populations 2019 dans d_ville_mag"),
     ("15_signalement_anomalies.py", "D10 - Signalement des ventes incoherentes"),
     ("17_tracage_simulation.py", "D12 - Tracabilite de la simulation 2015"),
-    ("19_integration_familles.py", "D13 - Familles de bonbons dans d_type_bonbon"),
-    ("21_integration_campagnes.py", "D14 D15 D16 - Campagnes (f_campagne)"),
-    ("22_classification_abc.py", "D17 D18 D19 - Classification ABC par produit et par annee"),
-    ("24_calcul_couts.py", "D20 D21 - Cout total et marge brute (estimation INSEE)"),
-
+    
 ]
 
 

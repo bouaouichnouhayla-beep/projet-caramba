@@ -1,6 +1,6 @@
 # 03_audit_hierarchie_temps.py
 # Phase 2 - Audit : coherence de la hierarchie Mois -> Trimestre -> Annee
-# dans les fichiers du professeur et dans la V1. Lecture seule.
+# dans les fichiers initiaux et dans la V1. Lecture seule.
 
 from pathlib import Path
 import pandas as pd

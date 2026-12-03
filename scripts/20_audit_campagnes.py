@@ -1,5 +1,5 @@
 # 20_audit_campagnes.py
-# Phase 4 - Audit de l'enrichissement n6 : campagnes publicitaires (references/campagnes_mensuelles.csv, 2e camarade).
+# Phase 4 - Audit de l'enrichissement n6 : campagnes publicitaires (references/campagnes_mensuelles.csv).
 # Lecture seule.
 
 from pathlib import Path

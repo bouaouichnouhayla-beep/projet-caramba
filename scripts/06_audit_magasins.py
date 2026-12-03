@@ -21,7 +21,7 @@ ventes_v1 = lire("data_v1", "f_vente_bonbon.csv")
 villes_v1 = lire("data_v1", "d_ville_mag.csv")
 types_v1 = lire("data_v1", "h_type_mag.csv")
 
-print("1. Integrite referentielle chez le PROFESSEUR")
+print("1. Integrite referentielle dans les DONNEES INITIALES")
 orph = sorted(set(ventes_o["nom_site"]) - set(mag_o["nom_site"]))
 print(f"   Magasins presents dans les ventes mais absents de d_magasin : {orph or 'aucun'}")
 for m in orph:

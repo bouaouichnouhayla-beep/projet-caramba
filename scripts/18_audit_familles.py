@@ -1,5 +1,5 @@
 # 18_audit_familles.py
-# Phase 4 - Audit de l'enrichissement n7 : familles de bonbons (references/familles.csv, 2e camarade).
+# Phase 4 - Audit de l'enrichissement n7 : familles de bonbons (references/familles.csv).
 # Lecture seule.
 
 from pathlib import Path

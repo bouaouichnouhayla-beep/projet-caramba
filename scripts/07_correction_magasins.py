@@ -44,9 +44,9 @@ def statut(derniere):
 mag["statut_observe"] = mag["derniere_vente_observee"].map(statut)
 
 # D5 - Tracabilite de l'origine de l'information
-mag["origine_info"] = "Referentiel du professeur"
+mag["origine_info"] = "Referentiel initial"
 mag.loc[mag["nom_site"] == "Bron_H", "origine_info"] = (
-    "Absent du referentiel du professeur, ajoute en V1 ; ville, code_postal et libelle "
+    "Absent du referentiel initial, ajoute en V1 ; ville, code_postal et libelle "
     "deduits du nom : prefixe Bron (Bron_E, Bron_S = Lyon 69500), suffixe _H (hypermarche)"
 )
 

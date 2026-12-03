@@ -1,5 +1,5 @@
 # 01_audit_inventaire.py
-# Phase 2 - Audit : compare la structure des fichiers originaux (professeur) et de la V1 (1er camarade).
+# Phase 2 - Audit : compare la structure des fichiers originaux (initiaux) et de la V1 (V1).
 # Lecture seule : aucun fichier n'est modifie.
 
 from pathlib import Path
@@ -25,7 +25,7 @@ for nom in noms:
 
     if not f_orig.exists():
         df = lire(f_v1)
-        print(f"  NOUVEAU FICHIER (absent chez le professeur)")
+        print(f"  NOUVEAU FICHIER (absent dans les donnees initiales)")
         print(f"  V1 : {len(df)} lignes, colonnes = {list(df.columns)}")
         print(f"  Valeurs manquantes : {df.isna().sum()[df.isna().sum() > 0].to_dict() or 'aucune'}")
         continue

@@ -3,7 +3,7 @@
 # Decisions : D14 table de faits sans mesure au grain produit x mois (f_vente_bonbon n'est pas modifiee)
 #             D15 BLG12 mars 2012 conservee avec le statut "Non verifiee"
 #             D16 MAB11 : nature corrigee en "Nouvelle mascotte", valeur d'origine tracee
-# Entree : references/campagnes_mensuelles.csv (2e camarade, intact) + data_v2/d_periode.csv.
+# Entree : references/campagnes_mensuelles.csv (referentiels externes, intact) + data_v2/d_periode.csv.
 # Sortie : data_v2/f_campagne.csv. Script rejouable.
 
 from pathlib import Path
@@ -42,7 +42,7 @@ periode = lire(RACINE / "data_v2" / "d_periode.csv")
 produits = lire(RACINE / "data_v2" / "d_type_bonbon.csv")
 ventes = lire(RACINE / "data_v2" / "f_vente_bonbon.csv")
 
-# Traduction du mois (format du professeur) en date_mois (format de la V2)
+# Traduction du mois (format initial) en date_mois (format de la V2)
 f = camp.merge(periode[["mois", "date_mois"]], on="mois", how="left")
 
 # Verification et corrections tracees

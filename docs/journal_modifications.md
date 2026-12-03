@@ -1,7 +1,7 @@
 # Journal des modifications - Caramba V2
 
-Base de developpement : data_v1 (1er camarade), copiee dans data_v2 par scripts/00_copie_v1_vers_v2.py.
-Reference de controle : data_originales (fichiers du professeur), jamais modifiee.
+Base de developpement : data_v1 (version V1), copiee dans data_v2 par scripts/00_copie_v1_vers_v2.py.
+Reference de controle : data_originales (fichiers initiaux), jamais modifiee.
 
 ## Phase 1 - Organisation
 - Arborescence creee dans C:\Users\PC\projet_caramba (hors OneDrive).
@@ -12,8 +12,8 @@ Reference de controle : data_originales (fichiers du professeur), jamais modifie
 | Script | Controle | Resultat |
 |---|---|---|
 | 01_audit_inventaire.py | Structure originaux vs V1 | 5 enrichissements presents, 1 nouveau fichier (f_objectif_ca) |
-| 02_audit_ventes.py | Integrite des ventes | 4970/4970 ventes du professeur identiques ; 610 ventes SIMULE, toutes en 2015 |
-| 03_audit_hierarchie_temps.py | Hierarchie mois > trimestre > annee | Rupture chez le professeur (trimestres 2015 absents), corrigee par la V1 |
+| 02_audit_ventes.py | Integrite des ventes | 4970/4970 ventes initiales identiques ; 610 ventes SIMULE, toutes en 2015 |
+| 03_audit_hierarchie_temps.py | Hierarchie mois > trimestre > annee | Rupture dans les donnees initiales (trimestres 2015 absents), corrigee par la V1 |
 | 04_audit_saisons_evenements.py | Saisons et temps forts | Saisons coherentes ; Paques toujours fixe en avril |
 
 Faits importants :
@@ -38,7 +38,7 @@ Faits importants :
 
 ### Audit (06_audit_magasins.py, lecture seule)
 - Bron_H : 666 ventes historiques (13,4 % des ventes et du CA) pointent vers un magasin absent
-  du referentiel du professeur (rupture d'integrite referentielle). La V1 l'a ajoute.
+  du referentiel initial (rupture d'integrite referentielle). La V1 l'a ajoute.
 - Valeurs de Bron_H en V1 : responsable et adresse "Non renseigne" ; Lyon / 69500 / hypermarche deduits du nom.
 - Dates premiere/derniere vente de la V1 calculees AVEC 2015 simule (18/18 magasins).
 - Statut "Ferme" (4 magasins) deduit de l'arret des ventes ; "Ouverture_2015" (6 magasins)
@@ -90,9 +90,9 @@ Faits importants :
 
 | Document | Auteur | Contenu |
 |---|---|---|
-| docs/Synthese_enrichissement.pdf | 1er camarade | Resume de la V1 (10 fichiers charges dans Oracle) |
-| docs/Guide_enrichissement_Caramba.pdf | 2e camarade | Guide de reproduction des familles et campagnes |
-| references/reproduire.py | 2e camarade | Script cite dans le Guide |
+| docs/Synthese_enrichissement.pdf | V1 | Resume de la V1 (10 fichiers charges dans Oracle) |
+| docs/Guide_enrichissement_Caramba.pdf | referentiels externes | Guide de reproduction des familles et campagnes |
+| references/reproduire.py | referentiels externes | Script cite dans le Guide |
 
 Elements de la Synthese a verifier : doublons de Guimauve en decembre consideres comme
 "reassorts de Noel" (hypothese non retenue d'office), anomalie Langue de chat / La_pause_bonbon 2007.
@@ -141,7 +141,7 @@ Ventes repetees (cle produit x magasin x mois) :
 - 63 lignes en 27 groupes (18 paires, 9 triplets) ; 100 % Guimauve, 100 % en decembre.
 - Identifiants distincts, valeurs differentes (0 ligne strictement identique), ratios normaux.
 - Ce sont des ventes distinctes, PAS des doublons techniques. Elles sont toutes conservees.
-- L'explication "reassorts de Noel" (Synthese du 1er camarade) n'est pas prouvee par les donnees :
+- L'explication "reassorts de Noel" (Synthese de la V1) n'est pas prouvee par les donnees :
   on ecrit "plusieurs ventes enregistrees le meme mois, cause inconnue".
 - Consequence de modelisation : le grain de f_vente_bonbon est la LIGNE DE VENTE ;
   la cle primaire est id_vente (le trio produit-magasin-mois n'est pas unique).
@@ -210,11 +210,11 @@ Consequences :
 - Ordre d'execution des scripts de correction : 00 -> 05 -> 07 -> 09 -> 12 -> 13 -> 15 -> 17
   (scripts 01, 02, 03, 04, 06, 08, 10, 11, 14, 16 : audits en lecture seule).
 
-## Phase 4 - Integration des familles de bonbons (enrichissement n7, 2e camarade)
+## Phase 4 - Integration des familles de bonbons (enrichissement n7)
 
 ### Choix d'integration
-- Le script du 2e camarade (references/reproduire.py) produit une table a plat (ventes_enrichies.csv)
-  a partir des fichiers du professeur. On ne la reprend pas : elle ne respecte pas le modele en etoile
+- Le script de reference (references/reproduire.py) produit une table a plat (ventes_enrichies.csv)
+  a partir des fichiers initiaux. On ne la reprend pas : elle ne respecte pas le modele en etoile
   et perdrait les corrections de la V2. On reprend ses referentiels (familles.csv, campagnes_mensuelles.csv).
 - La famille devient un attribut de la dimension produit : hierarchie Produit -> Famille.
 - Distinction : type de bonbon (produit vendu) / famille (categorie technique, stable) /
@@ -250,7 +250,7 @@ Limite : pages consultees en 2026 pour des ventes 2000-2014 (acceptable : la fam
 - Ajoute a la chaine : ordre officiel 00 -> 05 -> 07 -> 09 -> 12 -> 13 -> 15 -> 17 -> 19
   (executer_chaine.py ; relance complete : 10/10 fichiers identiques).
 
-## Phase 4 - Integration des campagnes publicitaires (enrichissement n6, 2e camarade)
+## Phase 4 - Integration des campagnes publicitaires (enrichissement n6)
 
 ### Audit (20_audit_campagnes.py, lecture seule)
 - 6 lignes, 5 campagnes (BLG12 couvre 2 mois) ; aucune valeur manquante.
@@ -383,6 +383,20 @@ Comparaison des regles sur les donnees (9 produits) : "cumul avant" donne typiqu
 | 7 | Familles | d_type_bonbon | D13 |
 | 8 | Classification ABC | f_abc_produit_annee | D17, D18, D19 |
 | 9 | Cout total et marge | f_vente_bonbon (cout_total, marge_brute) | D20, D21 |
-Qualite des donnees du professeur : D10 (8 ventes signalees), cle primaire des ventes = id_vente.
+Qualite des donnees initiales : D10 (8 ventes signalees), cle primaire des ventes = id_vente.
 Chaine officielle : 00 -> 05 -> 07 -> 09 -> 12 -> 13 -> 15 -> 17 -> 19 -> 21 -> 22 -> 24
 (scripts/executer_chaine.py ; relance complete : 12/12 fichiers identiques).
+
+## Decision D22 - Perimetre final : V1 corrigee
+
+| N | Decision | Justification |
+|---|---|---|
+| D22 | Perimetre reduit a la V1 corrigee : 5 enrichissements de la V1 + corrections D1 a D12 | Decision du groupe : 4 tables de faits jugees trop nombreuses, dont une sans mesure (f_campagne) |
+
+- Retires de data_v2 : familles (19), campagnes (21), classification ABC (22), cout et marge (24).
+  Decisions D13 a D21 abandonnees ; leurs scripts restent dans scripts/ et dans l'historique Git.
+- Modele : 10 tables, 2 tables de faits (f_vente_bonbon, f_objectif_ca).
+- Consequence : l'axe Produit n'a pas de hierarchie (comme dans les donnees initiales).
+- Reconstruction : data_v2 vide puis chaine relancee (8 etapes : 00, 05, 07, 09, 12, 13, 15, 17).
+- Tests adaptes : 29 tests (perimetre, 10 cles primaires, 10 cles etrangeres, 7 domaines, conservation).
+- Documentation et scripts rendus neutres (aucune mention de personnes).

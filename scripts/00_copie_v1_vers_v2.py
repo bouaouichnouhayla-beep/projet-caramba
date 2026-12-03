@@ -1,5 +1,5 @@
 # 00_copie_v1_vers_v2.py
-# Copie les fichiers du 1er camarade (data_v1) vers notre version de travail (data_v2).
+# Copie les fichiers de la V1 (data_v1) vers notre version de travail (data_v2).
 # Ne modifie jamais data_v1 et n'ecrase jamais un fichier deja present dans data_v2.
 
 from pathlib import Path
