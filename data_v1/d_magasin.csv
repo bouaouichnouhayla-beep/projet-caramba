@@ -1,0 +1,19 @@
+﻿nom_site;responsable;adresse;code_postal;ville;libelle;premiere_vente;derniere_vente;date_ouverture;date_fermeture;statut
+Bastille_E;mickael;1 champ elysee;75000;Paris;epicerie;2000/02/01;2015/12/01;;;Actif
+Bron_E;adeline;3 rue Marechal Leclec;69500;Lyon;epicerie;2000/03/01;2012/11/01;;2012/11/01;Fermé
+Bron_S;elodie;30 Avenue Albert Thomas;69500;Lyon;supermarche;2015/01/01;2015/12/01;2015/01/01;;Ouverture_2015
+Cassis_E;pierre;3 rue Roux;13000;Marseille;epicerie;2000/07/01;2015/11/01;;;Actif
+Cassis_H;claire;1 rue de la Falaise;13000;Marseille;hypermarche;2000/01/01;2015/12/01;;;Actif
+Neuilly_Sup;elosie;40 impasse Marechal;75000;Paris;superette;2000/02/01;2013/01/01;;2013/01/01;Fermé
+Roubaix_E;david;63 rue Xavier;59000;Lille;epicerie;2000/02/01;2008/10/01;;2008/10/01;Fermé
+Roubaix_H;fadila;80 rue Martial;59000;Lille;hypermarche;2000/01/01;2015/12/01;;;Actif
+Royal_bonbon;Emma;10 rue Dobree;44000;Nantes;confiserie;2007/08/01;2013/02/01;2007/08/01;2013/02/01;Fermé
+Bubble_bonbon;Philipe;30 rue Helene Boucher;56000;Vannes;confiserie;2010/09/01;2015/12/01;2010/09/01;;Actif
+Le_bon_thabor;Laura;1 rue de l'Etang;35000;Rennes;confiserie;2015/01/01;2015/12/01;2015/01/01;;Ouverture_2015
+La_pause_bonbon;Marc;25 rue Flammekueche;67000;Strasbourg;confiserie;2000/01/01;2015/12/01;;;Actif
+Bonbons_bordeaux;Marius;3 impasse du vin;33000;Bordeaux;supermarche;2009/01/01;2015/12/01;2009/01/01;;Actif
+Nantes_h;Melanie;9 rue d'Alger;44000;Nantes;hypermarche;2015/01/01;2015/12/01;2015/01/01;;Ouverture_2015
+Bordeaux_H;Timothee;6 rue du Lac;33000;Bordeaux;hypermarche;2015/01/01;2015/12/01;2015/01/01;;Ouverture_2015
+Rennes_S;Noemie;4 Frilouze;35000;Rennes;supermarche;2015/01/01;2015/12/01;2015/01/01;;Ouverture_2015
+Strasbourg_supp;Tom;7 lieu dit Trel;67000;Strasbourg;superette;2015/01/01;2015/12/01;2015/01/01;;Ouverture_2015
+Bron_H;Non renseigné;Non renseigné;69500;Lyon;hypermarche;2000/01/01;2015/12/01;;;Actif

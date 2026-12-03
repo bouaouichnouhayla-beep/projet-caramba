@@ -1,0 +1,6 @@
+type_magasin;taux_marque_pct;annee_donnees;perimetre_source;statut_parametre;source
+confiserie;35;2012;Commerces specialises - ensemble du secteur;Parametre source INSEE;Insee Focus n45 (2015) https://www.insee.fr/fr/statistiques/1304045
+hypermarche;22;2012;Hypermarches - famille pain patisserie confiserie;Parametre source INSEE;Insee Focus n45 (2015) https://www.insee.fr/fr/statistiques/1304045
+supermarche;18;2012;Supermarches - famille pain patisserie confiserie;Parametre source INSEE;Insee Focus n45 (2015) https://www.insee.fr/fr/statistiques/1304045
+epicerie;22;2020;Magasins non specialises - tous produits;Approximation (taux non publie pour ce format);Insee Focus n284 https://www.insee.fr/fr/statistiques/6685791
+superette;22;2020;Magasins non specialises - tous produits;Approximation (taux non publie pour ce format);Insee Focus n284 https://www.insee.fr/fr/statistiques/6685791

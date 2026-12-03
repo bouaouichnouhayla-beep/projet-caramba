@@ -1,0 +1,10 @@
+﻿nom;famille;statut_famille;source_famille
+Carambar;Pâtes à mâcher;Confirmé indirectement;https://carambarco.com/service-conso/
+Fraise tagada;Gélifiés aérés;Confirmé par le fabricant;https://www.laboutiqueharibo.fr/faq/faq.html
+Guimauve;Guimauves;Déduit du libellé;d_type_bonbon.csv
+Malabar;Bubble-gums;Confirmé par le fabricant;https://carambarco.com/marques/malabar/
+Dragibus;Dragéifiés;Confirmé par le fabricant;https://www.laboutiqueharibo.fr/faq/faq.html
+Arlequin;Bonbons acidulés;Confirmé par le fabricant;https://carambarco.com/produit/arlequin-original/
+Réglis;À confirmer;À confirmer;d_type_bonbon.csv
+Krema;Pâtes à mâcher;Confirmé indirectement;https://carambarco.com/service-conso/
+Langue de chat;À confirmer;À confirmer;d_type_bonbon.csv

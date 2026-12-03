@@ -1,0 +1,13 @@
+# Python : fichiers compiles generes automatiquement
+__pycache__/
+*.pyc
+
+# Fichiers temporaires Windows et Office
+Thumbs.db
+desktop.ini
+~$*
+
+# INSEE : fonds de cartes telecharges par erreur, non utilises
+# (enrichissements geographiques non retenus dans le perimetre)
+references/insee/fonds_uu2020_2021/
+references/insee/fonds_uu2020_2021.zip

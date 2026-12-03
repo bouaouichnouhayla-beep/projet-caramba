@@ -1,0 +1,5 @@
+# Donnees et fichiers binaires : conserves a l'identique, octet pour octet
+*.csv -text
+*.xlsx binary
+*.zip binary
+*.pdf binary

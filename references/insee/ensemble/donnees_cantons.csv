@@ -1,0 +1,2043 @@
+CODREG;REG;CODDEP;CODCAN;CAN;NBCOM;PMUN;PTOT
+84;Auvergne-Rhône-Alpes;01;01;Ambérieu-en-Bugey;18;30261;31028
+84;Auvergne-Rhône-Alpes;01;02;Attignat;18;24966;25493
+84;Auvergne-Rhône-Alpes;01;03;Valserhône;12;21865;22336
+84;Auvergne-Rhône-Alpes;01;04;Belley;33;25188;25988
+84;Auvergne-Rhône-Alpes;01;05;Bourg-en-Bresse-1;2;35393;36649
+84;Auvergne-Rhône-Alpes;01;06;Bourg-en-Bresse-2;4;25761;26877
+84;Auvergne-Rhône-Alpes;01;07;Ceyzériat;22;26258;26855
+84;Auvergne-Rhône-Alpes;01;08;Châtillon-sur-Chalaronne;26;30352;31106
+84;Auvergne-Rhône-Alpes;01;09;Gex;7;32335;33081
+84;Auvergne-Rhône-Alpes;01;10;Hauteville-Lompnes;28;22030;22584
+84;Auvergne-Rhône-Alpes;01;11;Lagnieu;25;34090;34834
+84;Auvergne-Rhône-Alpes;01;12;Meximieux;15;33530;34045
+84;Auvergne-Rhône-Alpes;01;13;Miribel;8;29177;29700
+84;Auvergne-Rhône-Alpes;01;14;Nantua;17;21507;22283
+84;Auvergne-Rhône-Alpes;01;15;Oyonnax;2;25805;26377
+84;Auvergne-Rhône-Alpes;01;16;Pont-d'Ain;24;22087;22600
+84;Auvergne-Rhône-Alpes;01;17;Replonges;31;31113;31791
+84;Auvergne-Rhône-Alpes;01;18;Saint-Étienne-du-Bois;26;22593;23078
+84;Auvergne-Rhône-Alpes;01;19;Saint-Genis-Pouilly;4;37163;37935
+84;Auvergne-Rhône-Alpes;01;20;Thoiry;16;28759;29499
+84;Auvergne-Rhône-Alpes;01;21;Trévoux;12;33697;34663
+84;Auvergne-Rhône-Alpes;01;22;Villars-les-Dombes;25;33874;34585
+84;Auvergne-Rhône-Alpes;01;23;Vonnas;19;24628;25178
+32;Hauts-de-France;02;01;Bohain-en-Vermandois;31;22043;22419
+32;Hauts-de-France;02;02;Château-Thierry;21;27932;28569
+32;Hauts-de-France;02;03;Chauny;21;24010;24692
+32;Hauts-de-France;02;04;Essômes-sur-Marne;47;29192;29844
+32;Hauts-de-France;02;05;Fère-en-Tardenois;78;27644;28114
+32;Hauts-de-France;02;06;Guignicourt;76;26317;26898
+32;Hauts-de-France;02;07;Guise;45;23161;23576
+32;Hauts-de-France;02;08;Hirson;26;21008;21417
+32;Hauts-de-France;02;09;Laon-1;27;25159;25675
+32;Hauts-de-France;02;10;Laon-2;25;24957;25654
+32;Hauts-de-France;02;11;Marle;65;19702;20159
+32;Hauts-de-France;02;12;Ribemont;52;26308;26767
+32;Hauts-de-France;02;13;Saint-Quentin-1;25;29035;29705
+32;Hauts-de-France;02;14;Saint-Quentin-2;11;22730;23473
+32;Hauts-de-France;02;15;Saint-Quentin-3;9;27345;27820
+32;Hauts-de-France;02;16;Soissons-1;15;23239;23610
+32;Hauts-de-France;02;17;Soissons-2;14;29525;30213
+32;Hauts-de-France;02;18;Tergnier;24;29463;29996
+32;Hauts-de-France;02;19;Vervins;66;21382;22101
+32;Hauts-de-France;02;20;Vic-sur-Aisne;50;21101;21586
+32;Hauts-de-France;02;21;Villers-Cotterêts;76;30092;31080
+84;Auvergne-Rhône-Alpes;03;01;Bellerive-sur-Allier;11;19157;19695
+84;Auvergne-Rhône-Alpes;03;02;Bourbon-l'Archambault;28;16689;17137
+84;Auvergne-Rhône-Alpes;03;03;Commentry;24;18170;18677
+84;Auvergne-Rhône-Alpes;03;04;Cusset;4;17137;17751
+84;Auvergne-Rhône-Alpes;03;05;Dompierre-sur-Besbre;32;20218;20714
+84;Auvergne-Rhône-Alpes;03;06;Gannat;41;19855;20331
+84;Auvergne-Rhône-Alpes;03;07;Huriel;29;15878;16204
+84;Auvergne-Rhône-Alpes;03;08;Lapalisse;31;17917;18434
+84;Auvergne-Rhône-Alpes;03;09;Montluçon-1;4;15642;15921
+84;Auvergne-Rhône-Alpes;03;10;Montluçon-2;2;15939;16525
+84;Auvergne-Rhône-Alpes;03;11;Montluçon-3;15;18347;18923
+84;Auvergne-Rhône-Alpes;03;12;Montluçon-4;7;16148;16553
+84;Auvergne-Rhône-Alpes;03;13;Moulins-1;7;17643;18467
+84;Auvergne-Rhône-Alpes;03;14;Moulins-2;23;18827;19245
+84;Auvergne-Rhône-Alpes;03;15;Saint-Pourçain-sur-Sioule;22;19319;19738
+84;Auvergne-Rhône-Alpes;03;16;Souvigny;29;14993;15327
+84;Auvergne-Rhône-Alpes;03;17;Vichy-1;4;18838;19091
+84;Auvergne-Rhône-Alpes;03;18;Vichy-2;3;18037;18332
+84;Auvergne-Rhône-Alpes;03;19;Yzeure;6;17221;17857
+93;Provence-Alpes-Côte d'Azur;04;01;Barcelonnette;14;7770;8104
+93;Provence-Alpes-Côte d'Azur;04;02;Castellane;32;9774;9987
+93;Provence-Alpes-Côte d'Azur;04;03;Château-Arnoux-Saint-Auban;8;12425;12688
+93;Provence-Alpes-Côte d'Azur;04;04;Digne-les-Bains-1;7;11951;12556
+93;Provence-Alpes-Côte d'Azur;04;05;Digne-les-Bains-2;7;12152;12630
+93;Provence-Alpes-Côte d'Azur;04;06;Forcalquier;15;11432;11645
+93;Provence-Alpes-Côte d'Azur;04;07;Manosque-1;3;12256;12507
+93;Provence-Alpes-Côte d'Azur;04;08;Manosque-2;3;10146;10426
+93;Provence-Alpes-Côte d'Azur;04;09;Manosque-3;3;12233;12694
+93;Provence-Alpes-Côte d'Azur;04;10;Oraison;3;13941;14138
+93;Provence-Alpes-Côte d'Azur;04;11;Reillanne;21;10907;11113
+93;Provence-Alpes-Côte d'Azur;04;12;Riez;26;9233;9486
+93;Provence-Alpes-Côte d'Azur;04;13;Seyne;34;8402;8599
+93;Provence-Alpes-Côte d'Azur;04;14;Sisteron;15;12977;13399
+93;Provence-Alpes-Côte d'Azur;04;15;Valensole;10;8709;8895
+93;Provence-Alpes-Côte d'Azur;05;01;L'Argentière-la-Bessée;8;6593;6808
+93;Provence-Alpes-Côte d'Azur;05;02;Briançon-1;10;8724;8989
+93;Provence-Alpes-Côte d'Azur;05;03;Briançon-2;4;10995;11310
+93;Provence-Alpes-Côte d'Azur;05;04;Chorges;17;11025;11286
+93;Provence-Alpes-Côte d'Azur;05;05;Embrun;8;11136;11643
+93;Provence-Alpes-Côte d'Azur;05;06;Gap-1;1;10426;10736
+93;Provence-Alpes-Côte d'Azur;05;07;Gap-2;1;10395;10973
+93;Provence-Alpes-Côte d'Azur;05;08;Gap-3;1;10238;10524
+93;Provence-Alpes-Côte d'Azur;05;09;Gap-4;1;9572;9943
+93;Provence-Alpes-Côte d'Azur;05;10;Guillestre;15;7968;8172
+93;Provence-Alpes-Côte d'Azur;05;11;Laragne-Montéglin;11;7747;7927
+93;Provence-Alpes-Côte d'Azur;05;12;Saint-Bonnet-en-Champsaur;25;11251;11627
+93;Provence-Alpes-Côte d'Azur;05;13;Serres;37;7554;7726
+93;Provence-Alpes-Côte d'Azur;05;14;Tallard;19;10684;10974
+93;Provence-Alpes-Côte d'Azur;05;15;Veynes;8;6912;7153
+93;Provence-Alpes-Côte d'Azur;06;01;Antibes-1;2;38512;38812
+93;Provence-Alpes-Côte d'Azur;06;02;Antibes-2;1;30268;30552
+93;Provence-Alpes-Côte d'Azur;06;03;Antibes-3;2;36100;36872
+93;Provence-Alpes-Côte d'Azur;06;04;Beausoleil;7;33398;33782
+93;Provence-Alpes-Côte d'Azur;06;05;Cagnes-sur-Mer-1;1;43514;43878
+93;Provence-Alpes-Côte d'Azur;06;06;Cagnes-sur-Mer-2;3;44843;45258
+93;Provence-Alpes-Côte d'Azur;06;07;Cannes-1;2;48084;48505
+93;Provence-Alpes-Côte d'Azur;06;08;Cannes-2;1;40706;41215
+93;Provence-Alpes-Côte d'Azur;06;09;Le Cannet;2;47624;48294
+93;Provence-Alpes-Côte d'Azur;06;10;Contes;20;37274;37736
+93;Provence-Alpes-Côte d'Azur;06;11;Grasse-1;19;44001;44856
+93;Provence-Alpes-Côte d'Azur;06;12;Grasse-2;2;39580;40473
+93;Provence-Alpes-Côte d'Azur;06;13;Mandelieu-la-Napoule;5;39941;40489
+93;Provence-Alpes-Côte d'Azur;06;14;Menton;6;47721;48427
+93;Provence-Alpes-Côte d'Azur;06;15;Nice-1;1;42190;42596
+93;Provence-Alpes-Côte d'Azur;06;16;Nice-2;1;48257;48617
+93;Provence-Alpes-Côte d'Azur;06;17;Nice-3;4;42504;42934
+93;Provence-Alpes-Côte d'Azur;06;18;Nice-4;1;42187;42593
+93;Provence-Alpes-Côte d'Azur;06;19;Nice-5;1;46232;46533
+93;Provence-Alpes-Côte d'Azur;06;20;Nice-6;1;41425;42024
+93;Provence-Alpes-Côte d'Azur;06;21;Nice-7;3;40829;41055
+93;Provence-Alpes-Côte d'Azur;06;22;Nice-8;1;39192;39335
+93;Provence-Alpes-Côte d'Azur;06;23;Nice-9;1;33800;34081
+93;Provence-Alpes-Côte d'Azur;06;24;Tourrette-Levens;28;36074;36988
+93;Provence-Alpes-Côte d'Azur;06;25;Valbonne;12;37821;39086
+93;Provence-Alpes-Côte d'Azur;06;26;Vence;47;37588;38208
+93;Provence-Alpes-Côte d'Azur;06;27;Villeneuve-Loubet;4;34618;35276
+84;Auvergne-Rhône-Alpes;07;01;Annonay-1;7;20146;20851
+84;Auvergne-Rhône-Alpes;07;02;Annonay-2;10;16279;16752
+84;Auvergne-Rhône-Alpes;07;03;Aubenas-1;15;17601;18243
+84;Auvergne-Rhône-Alpes;07;04;Aubenas-2;15;20996;21867
+84;Auvergne-Rhône-Alpes;07;05;Bourg-Saint-Andéol;9;18917;19333
+84;Auvergne-Rhône-Alpes;07;06;Haut-Eyrieux;44;17926;18478
+84;Auvergne-Rhône-Alpes;07;07;Guilherand-Granges;5;21787;22301
+84;Auvergne-Rhône-Alpes;07;08;Haut-Vivarais;31;21512;21935
+84;Auvergne-Rhône-Alpes;07;09;Le Pouzin;13;16799;17152
+84;Auvergne-Rhône-Alpes;07;10;Privas;15;20680;21388
+84;Auvergne-Rhône-Alpes;07;11;Sarras;19;16171;16525
+84;Auvergne-Rhône-Alpes;07;12;Berg-Helvie;19;21753;22295
+84;Auvergne-Rhône-Alpes;07;13;Haute-Ardèche;40;14013;14320
+84;Auvergne-Rhône-Alpes;07;14;Tournon-sur-Rhône;13;21120;21886
+84;Auvergne-Rhône-Alpes;07;15;Vallon-Pont-d'Arc;30;21058;21536
+84;Auvergne-Rhône-Alpes;07;16;Les Cévennes Ardéchoises;35;18865;19264
+84;Auvergne-Rhône-Alpes;07;17;Rhône-Eyrieux;17;22655;23101
+44;Grand Est;08;01;Attigny;79;12068;12410
+44;Grand Est;08;02;Bogny-sur-Meuse;12;15024;15349
+44;Grand Est;08;03;Carignan;38;16080;16388
+44;Grand Est;08;04;Charleville-Mézières-1;8;15082;15382
+44;Grand Est;08;05;Charleville-Mézières-2;6;16305;16637
+44;Grand Est;08;06;Charleville-Mézières-3;2;15629;16224
+44;Grand Est;08;07;Charleville-Mézières-4;2;14989;15210
+44;Grand Est;08;08;Château-Porcien;47;15794;16075
+44;Grand Est;08;09;Givet;12;14242;14575
+44;Grand Est;08;10;Nouvion-sur-Meuse;32;14074;14402
+44;Grand Est;08;11;Rethel;18;14111;14487
+44;Grand Est;08;12;Revin;7;12010;12240
+44;Grand Est;08;13;Rocroi;33;15346;15676
+44;Grand Est;08;14;Sedan-1;9;13426;13701
+44;Grand Est;08;15;Sedan-2;8;10718;10975
+44;Grand Est;08;16;Sedan-3;8;12415;12787
+44;Grand Est;08;17;Signy-l'Abbaye;71;15583;15892
+44;Grand Est;08;18;Villers-Semeuse;11;14347;14822
+44;Grand Est;08;19;Vouziers;51;13339;13698
+76;Occitanie;09;01;Haute-Ariège;47;6416;6581
+76;Occitanie;09;02;Arize-Lèze;27;10880;11046
+76;Occitanie;09;03;Couserans Est;37;9570;9773
+76;Occitanie;09;04;Couserans Ouest;29;10867;11342
+76;Occitanie;09;05;Foix;6;13515;14022
+76;Occitanie;09;06;Mirepoix;35;13271;13634
+76;Occitanie;09;07;Pamiers-1;15;12466;12767
+76;Occitanie;09;08;Pamiers-2;8;14940;15380
+76;Occitanie;09;09;Pays d'Olmes;23;12247;12549
+76;Occitanie;09;10;Portes d'Ariège;16;13685;14016
+76;Occitanie;09;11;Portes du Couserans;28;9565;9792
+76;Occitanie;09;12;Sabarthès;29;11333;11575
+76;Occitanie;09;13;Val d'Ariège;28;14532;14862
+44;Grand Est;10;01;Aix-en-Othe;36;17840;18118
+44;Grand Est;10;02;Arcis-sur-Aube;47;14932;15242
+44;Grand Est;10;03;Bar-sur-Aube;48;13469;13864
+44;Grand Est;10;04;Bar-sur-Seine;46;16509;17001
+44;Grand Est;10;05;Brienne-le-Château;53;14121;14380
+44;Grand Est;10;06;Creney-près-Troyes;33;17684;18252
+44;Grand Est;10;07;Nogent-sur-Seine;23;16791;17097
+44;Grand Est;10;08;Les Riceys;57;14486;15108
+44;Grand Est;10;09;Romilly-sur-Seine;6;18593;18996
+44;Grand Est;10;10;Saint-André-les-Vergers;5;24159;24875
+44;Grand Est;10;11;Saint-Lyé;33;16310;16655
+44;Grand Est;10;12;Troyes-1;1;20863;21166
+44;Grand Est;10;13;Troyes-2;3;20806;21289
+44;Grand Est;10;14;Troyes-3;2;20640;21106
+44;Grand Est;10;15;Troyes-4;4;21579;21890
+44;Grand Est;10;16;Troyes-5;1;18684;19050
+44;Grand Est;10;17;Vendeuvre-sur-Barse;37;22776;23277
+76;Occitanie;11;01;La Piège au Razès;72;20227;20724
+76;Occitanie;11;02;Carcassonne-1;1;15093;15580
+76;Occitanie;11;03;Carcassonne-2;9;21582;22295
+76;Occitanie;11;04;Carcassonne-3;7;21840;22254
+76;Occitanie;11;05;Le Bassin chaurien;22;23253;24065
+76;Occitanie;11;06;Les Basses Plaines de l'Aude;6;21041;21429
+76;Occitanie;11;07;Les Corbières;54;16217;16499
+76;Occitanie;11;08;Le Lézignanais;10;17027;17338
+76;Occitanie;11;09;La Région Limouxine;35;19749;20473
+76;Occitanie;11;10;La Malepère à la Montagne Noire;27;17397;18072
+76;Occitanie;11;11;Narbonne-1;5;26118;26519
+76;Occitanie;11;12;Narbonne-2;3;21814;22368
+76;Occitanie;11;13;Narbonne-3;1;18509;18916
+76;Occitanie;11;14;La Haute-Vallée de l'Aude;82;17817;18199
+76;Occitanie;11;15;Le Haut-Minervois;23;15793;16071
+76;Occitanie;11;16;Le Sud-Minervois;18;24208;24627
+76;Occitanie;11;17;Les Corbières Méditerranée;11;23445;23788
+76;Occitanie;11;18;La Montagne d'Alaric;29;15993;16341
+76;Occitanie;11;19;La Vallée de l'Orbiel;22;16947;17323
+76;Occitanie;12;01;Aubrac et Carladez;21;10090;10309
+76;Occitanie;12;02;Aveyron et Tarn;17;10581;10952
+76;Occitanie;12;03;Causse-Comtal;7;12054;12396
+76;Occitanie;12;04;Causses-Rougiers;43;12327;12683
+76;Occitanie;12;05;Ceor-Ségala;18;13863;14314
+76;Occitanie;12;06;Enne et Alzou;11;13209;13675
+76;Occitanie;12;07;Lot et Dourdou;11;13044;13478
+76;Occitanie;12;08;Lot et Montbazinois;16;11837;12130
+76;Occitanie;12;09;Lot et Palanges;13;10406;10676
+76;Occitanie;12;10;Lot et Truyère;14;10101;10399
+76;Occitanie;12;11;Millau-1;4;14850;15411
+76;Occitanie;12;12;Millau-2;6;14024;14341
+76;Occitanie;12;13;Monts du Réquistanais;14;10721;11069
+76;Occitanie;12;14;Nord-Lévezou;4;13554;13935
+76;Occitanie;12;15;Raspes et Lévezou;22;10870;11179
+76;Occitanie;12;16;Rodez-1;1;12117;13120
+76;Occitanie;12;17;Rodez-2;2;12513;13478
+76;Occitanie;12;18;Rodez-Onet;2;13794;14432
+76;Occitanie;12;19;Saint-Affrique;11;12642;13388
+76;Occitanie;12;20;Tarn et Causses;18;10361;10693
+76;Occitanie;12;21;Vallon;10;12878;13274
+76;Occitanie;12;22;Villefranche-de-Rouergue;3;13013;13602
+76;Occitanie;12;23;Villeneuvois et Villefranchois;20;10746;11014
+93;Provence-Alpes-Côte d'Azur;13;01;Aix-en-Provence-1;1;73278;75340
+93;Provence-Alpes-Côte d'Azur;13;02;Aix-en-Provence-2;1;71855;72996
+93;Provence-Alpes-Côte d'Azur;13;03;Allauch;10;73377;74288
+93;Provence-Alpes-Côte d'Azur;13;04;Arles;3;61022;61912
+93;Provence-Alpes-Côte d'Azur;13;05;Aubagne;3;62767;63403
+93;Provence-Alpes-Côte d'Azur;13;06;Berre-l'Étang;9;71150;72066
+93;Provence-Alpes-Côte d'Azur;13;07;Châteaurenard;15;74489;75633
+93;Provence-Alpes-Côte d'Azur;13;08;La Ciotat;7;72019;72958
+93;Provence-Alpes-Côte d'Azur;13;09;Gardanne;5;64361;65277
+93;Provence-Alpes-Côte d'Azur;13;10;Istres;3;65133;66083
+93;Provence-Alpes-Côte d'Azur;13;11;Marignane;7;84076;84873
+93;Provence-Alpes-Côte d'Azur;13;12;Marseille-1;1;76160;76596
+93;Provence-Alpes-Côte d'Azur;13;13;Marseille-2;1;71225;71465
+93;Provence-Alpes-Côte d'Azur;13;14;Marseille-3;1;62923;63193
+93;Provence-Alpes-Côte d'Azur;13;15;Marseille-4;1;60389;60632
+93;Provence-Alpes-Côte d'Azur;13;16;Marseille-5;1;67642;68081
+93;Provence-Alpes-Côte d'Azur;13;17;Marseille-6;1;72240;72713
+93;Provence-Alpes-Côte d'Azur;13;18;Marseille-7;1;81447;82249
+93;Provence-Alpes-Côte d'Azur;13;19;Marseille-8;1;70713;71182
+93;Provence-Alpes-Côte d'Azur;13;20;Marseille-9;1;74721;75749
+93;Provence-Alpes-Côte d'Azur;13;21;Marseille-10;1;78075;78793
+93;Provence-Alpes-Côte d'Azur;13;22;Marseille-11;1;77169;77696
+93;Provence-Alpes-Côte d'Azur;13;23;Marseille-12;1;78027;78746
+93;Provence-Alpes-Côte d'Azur;13;24;Martigues;2;65225;65868
+93;Provence-Alpes-Côte d'Azur;13;25;Pélissanne;13;59354;60733
+93;Provence-Alpes-Côte d'Azur;13;26;Salon-de-Provence-1;15;65775;66884
+93;Provence-Alpes-Côte d'Azur;13;27;Salon-de-Provence-2;4;71080;72206
+93;Provence-Alpes-Côte d'Azur;13;28;Trets;18;72698;74270
+93;Provence-Alpes-Côte d'Azur;13;29;Vitrolles;4;64720;65769
+28;Normandie;14;01;Aunay-sur-Odon;29;25396;25800
+28;Normandie;14;02;Bayeux;34;28983;29634
+28;Normandie;14;03;Bretteville-l'Orgueilleuse;26;28093;28740
+28;Normandie;14;04;Cabourg;34;29714;30215
+28;Normandie;14;05;Caen-1;5;28286;28766
+28;Normandie;14;06;Caen-2;6;30392;30798
+28;Normandie;14;07;Caen-3;2;26459;27463
+28;Normandie;14;08;Caen-4;1;26982;27413
+28;Normandie;14;09;Caen-5;5;27397;27786
+28;Normandie;14;10;Condé-sur-Noireau;9;23543;24134
+28;Normandie;14;11;Courseulles-sur-Mer;21;28370;29002
+28;Normandie;14;12;Évrecy;28;34194;34626
+28;Normandie;14;13;Falaise;57;26924;27526
+28;Normandie;14;14;Hérouville-Saint-Clair;2;29531;29858
+28;Normandie;14;15;Honfleur-Deauville;17;29411;30060
+28;Normandie;14;16;Ifs;4;31542;32071
+28;Normandie;14;17;Lisieux;10;26202;26985
+28;Normandie;14;18;Livarot;12;21807;22418
+28;Normandie;14;19;Mézidon-Canon;39;24058;24554
+28;Normandie;14;20;Ouistreham;11;34683;35242
+28;Normandie;14;21;Pont-l'Évêque;47;28361;29131
+28;Normandie;14;22;Thury-Harcourt;42;24516;24905
+28;Normandie;14;23;Trévières;59;26543;26973
+28;Normandie;14;24;Troarn;24;30372;30797
+28;Normandie;14;25;Vire;9;23146;24167
+84;Auvergne-Rhône-Alpes;15;01;Arpajon-sur-Cère;14;11139;11454
+84;Auvergne-Rhône-Alpes;15;02;Aurillac-1;2;10101;10353
+84;Auvergne-Rhône-Alpes;15;03;Aurillac-2;1;9499;10339
+84;Auvergne-Rhône-Alpes;15;04;Aurillac-3;1;10328;10625
+84;Auvergne-Rhône-Alpes;15;05;Mauriac;20;10593;10980
+84;Auvergne-Rhône-Alpes;15;06;Maurs;18;11334;11732
+84;Auvergne-Rhône-Alpes;15;07;Murat;22;8049;8268
+84;Auvergne-Rhône-Alpes;15;08;Naucelles;16;10361;10636
+84;Auvergne-Rhône-Alpes;15;09;Neuvéglise-sur-Truyère;27;8653;8874
+84;Auvergne-Rhône-Alpes;15;10;Riom-ès-Montagnes;23;7738;7955
+84;Auvergne-Rhône-Alpes;15;11;Saint-Flour-1;24;8912;9218
+84;Auvergne-Rhône-Alpes;15;12;Saint-Flour-2;17;9329;9865
+84;Auvergne-Rhône-Alpes;15;13;Saint-Paul-des-Landes;22;8623;8839
+84;Auvergne-Rhône-Alpes;15;14;Vic-sur-Cère;23;10931;11203
+84;Auvergne-Rhône-Alpes;15;15;Ydes;19;9102;9323
+75;Nouvelle-Aquitaine;16;01;Angoulême-1;2;19002;19530
+75;Nouvelle-Aquitaine;16;02;Angoulême-2;2;18885;19579
+75;Nouvelle-Aquitaine;16;03;Angoulême-3;2;22921;23956
+75;Nouvelle-Aquitaine;16;04;Boëme-Echelle;13;18210;18549
+75;Nouvelle-Aquitaine;16;05;Boixe-et-Manslois;37;17531;17796
+75;Nouvelle-Aquitaine;16;06;Charente-Bonnieure;32;16888;17438
+75;Nouvelle-Aquitaine;16;07;Charente-Champagne;22;16778;17191
+75;Nouvelle-Aquitaine;16;08;Charente-Nord;46;18225;18673
+75;Nouvelle-Aquitaine;16;09;Charente-Sud;40;19921;20467
+75;Nouvelle-Aquitaine;16;10;Charente-Vienne;27;18458;18940
+75;Nouvelle-Aquitaine;16;11;Cognac-1;8;16286;16736
+75;Nouvelle-Aquitaine;16;12;Cognac-2;7;17766;18157
+75;Nouvelle-Aquitaine;16;13;La Couronne;4;15699;16198
+75;Nouvelle-Aquitaine;16;14;Gond-Pontouvre;4;20008;20514
+75;Nouvelle-Aquitaine;16;15;Jarnac;17;16065;16503
+75;Nouvelle-Aquitaine;16;16;Touvre-et-Braconne;6;18890;19325
+75;Nouvelle-Aquitaine;16;17;Tude-et-Lavalette;50;17721;18099
+75;Nouvelle-Aquitaine;16;18;Val de Nouère;23;21004;21406
+75;Nouvelle-Aquitaine;16;19;Val de Tardoire;27;21757;22193
+75;Nouvelle-Aquitaine;17;01;Aytré;4;30125;30747
+75;Nouvelle-Aquitaine;17;02;Chaniers;26;22592;23062
+75;Nouvelle-Aquitaine;17;03;Châtelaillon-Plage;8;21417;21860
+75;Nouvelle-Aquitaine;17;04;L'Île d'Oléron;8;21972;22327
+75;Nouvelle-Aquitaine;17;05;L'Île de Ré;10;17389;17709
+75;Nouvelle-Aquitaine;17;06;La Jarrie;14;26995;27528
+75;Nouvelle-Aquitaine;17;07;Jonzac;44;20611;21257
+75;Nouvelle-Aquitaine;17;08;Lagord;6;26119;26766
+75;Nouvelle-Aquitaine;17;09;Marans;20;30683;31102
+75;Nouvelle-Aquitaine;17;10;Marennes;13;21806;22235
+75;Nouvelle-Aquitaine;17;11;Matha;63;20941;21352
+75;Nouvelle-Aquitaine;17;12;Pons;39;21618;22309
+75;Nouvelle-Aquitaine;17;13;Rochefort;1;23584;24266
+75;Nouvelle-Aquitaine;17;14;La Rochelle-1;1;26574;26975
+75;Nouvelle-Aquitaine;17;15;La Rochelle-2;1;25444;26473
+75;Nouvelle-Aquitaine;17;16;La Rochelle-3;1;25187;25885
+75;Nouvelle-Aquitaine;17;17;Royan;3;27687;28411
+75;Nouvelle-Aquitaine;17;18;Saint-Jean-d'Angély;40;27584;28493
+75;Nouvelle-Aquitaine;17;19;Saint-Porchaire;20;20542;21158
+75;Nouvelle-Aquitaine;17;20;Saintes;1;25287;26694
+75;Nouvelle-Aquitaine;17;21;Saintonge Estuaire;23;20703;21109
+75;Nouvelle-Aquitaine;17;22;Saujon;9;21791;22207
+75;Nouvelle-Aquitaine;17;23;Surgères;19;28472;29057
+75;Nouvelle-Aquitaine;17;24;Thénac;25;20794;21496
+75;Nouvelle-Aquitaine;17;25;Tonnay-Charente;15;28131;28595
+75;Nouvelle-Aquitaine;17;26;La Tremblade;9;23379;23818
+75;Nouvelle-Aquitaine;17;27;Les Trois Monts;42;23931;24396
+24;Centre-Val de Loire;18;01;Aubigny-sur-Nère;15;15663;15992
+24;Centre-Val de Loire;18;02;Avord;33;18509;18932
+24;Centre-Val de Loire;18;03;Bourges-1;1;17838;18382
+24;Centre-Val de Loire;18;04;Bourges-2;1;15206;15397
+24;Centre-Val de Loire;18;05;Bourges-3;1;14442;15004
+24;Centre-Val de Loire;18;06;Bourges-4;1;17055;17823
+24;Centre-Val de Loire;18;07;Chârost;13;14030;14461
+24;Centre-Val de Loire;18;08;Châteaumeillant;38;14443;14703
+24;Centre-Val de Loire;18;09;Dun-sur-Auron;32;14955;15215
+24;Centre-Val de Loire;18;10;La Guerche-sur-l'Aubois;22;12855;13083
+24;Centre-Val de Loire;18;11;Mehun-sur-Yèvre;15;18926;19290
+24;Centre-Val de Loire;18;12;Saint-Amand-Montrond;13;15301;15721
+24;Centre-Val de Loire;18;13;Saint-Doulchard;3;15192;15565
+24;Centre-Val de Loire;18;14;Saint-Germain-du-Puy;18;15621;15921
+24;Centre-Val de Loire;18;15;Saint-Martin-d'Auxigny;15;17237;17597
+24;Centre-Val de Loire;18;16;Sancerre;36;18334;18761
+24;Centre-Val de Loire;18;17;Trouy;23;15811;16195
+24;Centre-Val de Loire;18;18;Vierzon-1;1;15102;15423
+24;Centre-Val de Loire;18;19;Vierzon-2;10;15786;16058
+75;Nouvelle-Aquitaine;19;01;Allassac;12;16151;16515
+75;Nouvelle-Aquitaine;19;02;Argentat-sur-Dordogne;30;11798;12115
+75;Nouvelle-Aquitaine;19;03;Brive-la-Gaillarde-1;1;12140;12526
+75;Nouvelle-Aquitaine;19;04;Brive-la-Gaillarde-2;1;12704;13105
+75;Nouvelle-Aquitaine;19;05;Brive-la-Gaillarde-3;3;11706;11911
+75;Nouvelle-Aquitaine;19;06;Brive-la-Gaillarde-4;1;13196;13577
+75;Nouvelle-Aquitaine;19;07;Égletons;18;10142;11062
+75;Nouvelle-Aquitaine;19;08;Haute-Dordogne;26;10060;10557
+75;Nouvelle-Aquitaine;19;09;Malemort;4;15366;15695
+75;Nouvelle-Aquitaine;19;10;Midi Corrézien;33;12116;12425
+75;Nouvelle-Aquitaine;19;11;Naves;13;11508;11971
+75;Nouvelle-Aquitaine;19;12;Plateau de Millevaches;33;10253;10642
+75;Nouvelle-Aquitaine;19;13;Saint-Pantaléon-de-Larche;13;15479;15821
+75;Nouvelle-Aquitaine;19;14;Sainte-Fortunade;20;10540;10854
+75;Nouvelle-Aquitaine;19;15;Seilhac-Monédières;21;11984;12323
+75;Nouvelle-Aquitaine;19;16;Tulle;1;14812;15475
+75;Nouvelle-Aquitaine;19;17;Ussel;11;11912;12337
+75;Nouvelle-Aquitaine;19;18;Uzerche;21;13932;14196
+75;Nouvelle-Aquitaine;19;19;L'Yssandonnais;21;14274;14734
+27;Bourgogne-Franche-Comté;21;01;Arnay-le-Duc;90;18712;19223
+27;Bourgogne-Franche-Comté;21;02;Auxonne;35;23404;23724
+27;Bourgogne-Franche-Comté;21;03;Beaune;1;20551;21310
+27;Bourgogne-Franche-Comté;21;04;Brazey-en-Plaine;38;20455;20858
+27;Bourgogne-Franche-Comté;21;05;Châtillon-sur-Seine;107;19615;20331
+27;Bourgogne-Franche-Comté;21;06;Chenôve;2;19336;19603
+27;Bourgogne-Franche-Comté;21;07;Chevigny-Saint-Sauveur;6;27253;27960
+27;Bourgogne-Franche-Comté;21;08;Dijon-1;1;25169;25764
+27;Bourgogne-Franche-Comté;21;09;Dijon-2;1;28860;29361
+27;Bourgogne-Franche-Comté;21;10;Dijon-3;1;24363;24965
+27;Bourgogne-Franche-Comté;21;11;Dijon-4;1;28411;29015
+27;Bourgogne-Franche-Comté;21;12;Dijon-5;1;26399;27030
+27;Bourgogne-Franche-Comté;21;13;Dijon-6;3;25631;26093
+27;Bourgogne-Franche-Comté;21;14;Fontaine-lès-Dijon;30;27467;27980
+27;Bourgogne-Franche-Comté;21;15;Genlis;22;22050;22462
+27;Bourgogne-Franche-Comté;21;16;Is-sur-Tille;50;19992;20305
+27;Bourgogne-Franche-Comté;21;17;Ladoix-Serrigny;38;20258;20884
+27;Bourgogne-Franche-Comté;21;18;Longvic;26;23876;24400
+27;Bourgogne-Franche-Comté;21;19;Montbard;57;17849;18255
+27;Bourgogne-Franche-Comté;21;20;Nuits-Saint-Georges;34;20758;21203
+27;Bourgogne-Franche-Comté;21;21;Saint-Apollinaire;37;27513;27988
+27;Bourgogne-Franche-Comté;21;22;Semur-en-Auxois;88;21054;21861
+27;Bourgogne-Franche-Comté;21;23;Talant;34;25148;25614
+53;Bretagne;22;01;Bégard;23;21806;22300
+53;Bretagne;22;02;Broons;26;23793;24535
+53;Bretagne;22;03;Callac;28;17708;18012
+53;Bretagne;22;04;Dinan;5;23412;24290
+53;Bretagne;22;05;Guingamp;9;26532;27785
+53;Bretagne;22;06;Lamballe;10;24562;25209
+53;Bretagne;22;07;Lannion;3;23552;24601
+53;Bretagne;22;08;Lanvallay;17;21046;21537
+53;Bretagne;22;09;Loudéac;10;18379;19022
+53;Bretagne;22;10;Mûr-de-Bretagne;22;18832;19279
+53;Bretagne;22;11;Paimpol;10;19065;19713
+53;Bretagne;22;12;Perros-Guirec;9;25282;26108
+53;Bretagne;22;13;Plaintel;9;19624;20150
+53;Bretagne;22;14;Plancoët;18;18996;19436
+53;Bretagne;22;15;Plélo;22;25995;26654
+53;Bretagne;22;16;Plénée-Jugon;11;19356;19734
+53;Bretagne;22;17;Pléneuf-Val-André;15;26291;26842
+53;Bretagne;22;18;Plérin;3;23757;24488
+53;Bretagne;22;19;Pleslin-Trigavou;9;19563;20067
+53;Bretagne;22;20;Plestin-les-Grèves;17;20971;21477
+53;Bretagne;22;21;Ploufragan;5;23030;23617
+53;Bretagne;22;22;Plouha;17;26633;27393
+53;Bretagne;22;23;Rostrenen;27;20266;21100
+53;Bretagne;22;24;Saint-Brieuc-1;1;21661;22385
+53;Bretagne;22;25;Saint-Brieuc-2;1;21944;22714
+53;Bretagne;22;26;Trégueux;4;25433;26063
+53;Bretagne;22;27;Tréguier;19;23093;24358
+75;Nouvelle-Aquitaine;23;01;Ahun;27;6960;7297
+75;Nouvelle-Aquitaine;23;02;Aubusson;21;9003;9288
+75;Nouvelle-Aquitaine;23;03;Auzances;35;7737;7869
+75;Nouvelle-Aquitaine;23;04;Bonnat;17;7233;7347
+75;Nouvelle-Aquitaine;23;05;Bourganeuf;16;6188;6480
+75;Nouvelle-Aquitaine;23;06;Boussac;17;6176;6269
+75;Nouvelle-Aquitaine;23;07;Dun-le-Palestel;17;7546;7740
+75;Nouvelle-Aquitaine;23;08;Évaux-les-Bains;17;6095;6201
+75;Nouvelle-Aquitaine;23;09;Felletin;19;6428;6751
+75;Nouvelle-Aquitaine;23;10;Gouzon;25;9355;9484
+75;Nouvelle-Aquitaine;23;11;Le Grand-Bourg;16;6879;7027
+75;Nouvelle-Aquitaine;23;12;Guéret-1;5;9286;9487
+75;Nouvelle-Aquitaine;23;13;Guéret-2;7;9240;9812
+75;Nouvelle-Aquitaine;23;14;Saint-Vaury;11;9430;9707
+75;Nouvelle-Aquitaine;23;15;La Souterraine;7;9061;9387
+75;Nouvelle-Aquitaine;24;01;Bergerac-1;1;18276;18790
+75;Nouvelle-Aquitaine;24;02;Bergerac-2;10;17946;18335
+75;Nouvelle-Aquitaine;24;03;Brantôme en Périgord;27;16452;16743
+75;Nouvelle-Aquitaine;24;04;Coulounieix-Chamiers;4;17299;17793
+75;Nouvelle-Aquitaine;24;05;Le Haut-Périgord Noir;31;14130;14391
+75;Nouvelle-Aquitaine;24;06;Isle-Loue-Auvézère;29;14565;14892
+75;Nouvelle-Aquitaine;24;07;Isle-Manoire;7;20269;20814
+75;Nouvelle-Aquitaine;24;08;Lalinde;46;18005;18376
+75;Nouvelle-Aquitaine;24;09;Montpon-Ménestérol;15;18887;19141
+75;Nouvelle-Aquitaine;24;10;Pays de la Force;14;17542;17892
+75;Nouvelle-Aquitaine;24;11;Pays de Montaigne et Gurson;20;14814;15062
+75;Nouvelle-Aquitaine;24;12;Périgord Central;33;14769;15042
+75;Nouvelle-Aquitaine;24;13;Périgord Vert Nontronnais;28;15082;15400
+75;Nouvelle-Aquitaine;24;14;Périgueux-1;1;15516;16367
+75;Nouvelle-Aquitaine;24;15;Périgueux-2;1;14380;15109
+75;Nouvelle-Aquitaine;24;16;Ribérac;33;14290;14729
+75;Nouvelle-Aquitaine;24;17;Saint-Astier;11;17228;17536
+75;Nouvelle-Aquitaine;24;18;Sarlat-la-Canéda;13;16085;16651
+75;Nouvelle-Aquitaine;24;19;Sud-Bergeracois;39;15238;15818
+75;Nouvelle-Aquitaine;24;20;Terrasson-Lavilledieu;26;19539;19995
+75;Nouvelle-Aquitaine;24;21;Thiviers;23;15690;16122
+75;Nouvelle-Aquitaine;24;22;Trélissac;8;17306;17710
+75;Nouvelle-Aquitaine;24;23;Vallée Dordogne;44;17769;18190
+75;Nouvelle-Aquitaine;24;24;Vallée de l'Isle;21;17112;17386
+75;Nouvelle-Aquitaine;24;25;Vallée de l'Homme;24;15034;15394
+27;Bourgogne-Franche-Comté;25;01;Audincourt;9;29352;29897
+27;Bourgogne-Franche-Comté;25;02;Baume-les-Dames;96;28643;29331
+27;Bourgogne-Franche-Comté;25;03;Bavans;71;30740;31454
+27;Bourgogne-Franche-Comté;25;04;Besançon-1;7;31292;32161
+27;Bourgogne-Franche-Comté;25;05;Besançon-2;12;29877;30623
+27;Bourgogne-Franche-Comté;25;06;Besançon-3;5;29879;30822
+27;Bourgogne-Franche-Comté;25;07;Besançon-4;7;31223;31804
+27;Bourgogne-Franche-Comté;25;08;Besançon-5;16;28810;29530
+27;Bourgogne-Franche-Comté;25;09;Besançon-6;11;30937;31787
+27;Bourgogne-Franche-Comté;25;10;Bethoncourt;11;30569;31053
+27;Bourgogne-Franche-Comté;25;11;Frasne;47;25881;26744
+27;Bourgogne-Franche-Comté;25;12;Maîche;51;24260;24783
+27;Bourgogne-Franche-Comté;25;13;Montbéliard;4;30568;31262
+27;Bourgogne-Franche-Comté;25;14;Morteau;25;27647;28667
+27;Bourgogne-Franche-Comté;25;15;Ornans;61;26291;26907
+27;Bourgogne-Franche-Comté;25;16;Pontarlier;10;27732;28916
+27;Bourgogne-Franche-Comté;25;17;Saint-Vit;62;24779;25226
+27;Bourgogne-Franche-Comté;25;18;Valdahon;58;26419;27090
+27;Bourgogne-Franche-Comté;25;19;Valentigney;15;29075;29657
+84;Auvergne-Rhône-Alpes;26;01;Bourg-de-Péage;3;29485;30157
+84;Auvergne-Rhône-Alpes;26;02;Crest;28;29025;29854
+84;Auvergne-Rhône-Alpes;26;03;Dieulefit;44;23771;24501
+84;Auvergne-Rhône-Alpes;26;04;Le Diois;62;14379;14820
+84;Auvergne-Rhône-Alpes;26;05;Drôme des collines;31;27915;29138
+84;Auvergne-Rhône-Alpes;26;06;Grignan;21;22406;22876
+84;Auvergne-Rhône-Alpes;26;07;Loriol-sur-Drôme;8;27077;27600
+84;Auvergne-Rhône-Alpes;26;08;Montélimar-1;6;28403;29306
+84;Auvergne-Rhône-Alpes;26;09;Montélimar-2;5;26323;26997
+84;Auvergne-Rhône-Alpes;26;10;Nyons et Baronnies;73;22689;23266
+84;Auvergne-Rhône-Alpes;26;11;Romans-sur-Isère;9;30777;31345
+84;Auvergne-Rhône-Alpes;26;12;Saint-Vallier;14;27506;28045
+84;Auvergne-Rhône-Alpes;26;13;Tain-l'Hermitage;14;28157;28857
+84;Auvergne-Rhône-Alpes;26;14;Le Tricastin;8;29448;30345
+84;Auvergne-Rhône-Alpes;26;15;Valence-1;3;31388;32149
+84;Auvergne-Rhône-Alpes;26;16;Valence-2;4;31246;32080
+84;Auvergne-Rhône-Alpes;26;17;Valence-3;5;32493;33271
+84;Auvergne-Rhône-Alpes;26;18;Valence-4;1;28054;28571
+84;Auvergne-Rhône-Alpes;26;19;Vercors-Monts du Matin;30;26220;26905
+28;Normandie;27;01;Les Andelys;26;27335;27943
+28;Normandie;27;02;Bernay;17;23980;24694
+28;Normandie;27;03;Beuzeville;61;31915;32381
+28;Normandie;27;04;Bourg-Achard;29;23358;23800
+28;Normandie;27;05;Grand Bourgtheroulde;25;28584;29067
+28;Normandie;27;06;Breteuil;42;23955;24447
+28;Normandie;27;07;Brionne;41;25522;26043
+28;Normandie;27;08;Conches-en-Ouche;29;21337;21781
+28;Normandie;27;09;Évreux-1;3;24125;25050
+28;Normandie;27;10;Évreux-2;12;28128;28689
+28;Normandie;27;11;Évreux-3;16;22912;23386
+28;Normandie;27;12;Gaillon;17;29073;29646
+28;Normandie;27;13;Gisors;34;30852;31358
+28;Normandie;27;14;Louviers;7;24481;25008
+28;Normandie;27;15;Le Neubourg;43;22980;23568
+28;Normandie;27;16;Pacy-sur-Eure;34;29117;29903
+28;Normandie;27;17;Pont-Audemer;26;27801;28517
+28;Normandie;27;18;Pont-de-l'Arche;20;23802;24169
+28;Normandie;27;19;Romilly-sur-Andelle;35;21860;22186
+28;Normandie;27;20;Saint-André-de-l'Eure;32;31125;31686
+28;Normandie;27;21;Val-de-Reuil;8;20781;21239
+28;Normandie;27;22;Verneuil d'Avre et d'Iton;28;28535;29525
+28;Normandie;27;23;Vernon;4;27949;28706
+24;Centre-Val de Loire;28;01;Anet;25;24914;25511
+24;Centre-Val de Loire;28;02;Auneau;32;25583;26032
+24;Centre-Val de Loire;28;03;Brou;24;22963;23485
+24;Centre-Val de Loire;28;04;Chartres-1;12;29992;30761
+24;Centre-Val de Loire;28;05;Chartres-2;15;27831;28678
+24;Centre-Val de Loire;28;06;Chartres-3;5;30787;31738
+24;Centre-Val de Loire;28;07;Châteaudun;25;31823;32812
+24;Centre-Val de Loire;28;08;Dreux-1;13;30134;30558
+24;Centre-Val de Loire;28;09;Dreux-2;14;30574;31166
+24;Centre-Val de Loire;28;10;Épernon;23;33746;34425
+24;Centre-Val de Loire;28;11;Illiers-Combray;40;26919;27784
+24;Centre-Val de Loire;28;12;Lucé;6;27156;27831
+24;Centre-Val de Loire;28;13;Nogent-le-Rotrou;30;27797;28716
+24;Centre-Val de Loire;28;14;Saint-Lubin-des-Joncherets;47;32925;33491
+24;Centre-Val de Loire;28;15;Les Villages Vovéens;57;28431;28943
+53;Bretagne;29;01;Brest-1;1;31487;31896
+53;Bretagne;29;02;Brest-2;1;36175;36681
+53;Bretagne;29;03;Brest-3;2;32232;32952
+53;Bretagne;29;04;Brest-4;4;35193;35839
+53;Bretagne;29;05;Brest-5;1;36141;37115
+53;Bretagne;29;06;Briec;18;27748;28521
+53;Bretagne;29;07;Carhaix-Plouguer;23;26340;27480
+53;Bretagne;29;08;Concarneau;6;38404;39708
+53;Bretagne;29;09;Crozon;18;32146;33313
+53;Bretagne;29;10;Douarnenez;16;33779;34648
+53;Bretagne;29;11;Fouesnant;8;36909;38105
+53;Bretagne;29;12;Guipavas;3;39928;40884
+53;Bretagne;29;13;Landerneau;9;28814;29698
+53;Bretagne;29;14;Landivisiau;19;33097;33968
+53;Bretagne;29;15;Lesneven;17;36167;37039
+53;Bretagne;29;16;Moëlan-sur-Mer;8;36053;36957
+53;Bretagne;29;17;Morlaix;10;36166;37245
+53;Bretagne;29;18;Plabennec;13;41295;42206
+53;Bretagne;29;19;Plonéour-Lanvern;16;29678;30436
+53;Bretagne;29;20;Plouigneau;16;28437;29432
+53;Bretagne;29;21;Pont-de-Buis-lès-Quimerch;17;27675;28378
+53;Bretagne;29;22;Pont-l'Abbé;6;26186;27019
+53;Bretagne;29;23;Quimper-1;7;40492;41901
+53;Bretagne;29;24;Quimper-2;1;39433;40955
+53;Bretagne;29;25;Quimperlé;11;32511;33406
+53;Bretagne;29;26;Saint-Pol-de-Léon;14;31760;32697
+53;Bretagne;29;27;Saint-Renan;17;40844;41800
+94;Corse;2A;01;Ajaccio-1;1;16510;16680
+94;Corse;2A;02;Ajaccio-2;1;14241;14424
+94;Corse;2A;03;Ajaccio-3;1;17304;17479
+94;Corse;2A;04;Ajaccio-4;1;13780;13978
+94;Corse;2A;05;Ajaccio-5;4;17495;17819
+94;Corse;2A;06;Bavella;6;14198;14424
+94;Corse;2A;07;Grand Sud;8;13455;13692
+94;Corse;2A;08;Gravona-Prunelli;15;16801;17080
+94;Corse;2A;09;Sartenais-Valinco;25;11419;11676
+94;Corse;2A;10;Sevi-Sorru-Cinarca;33;7562;7696
+94;Corse;2A;11;Taravo-Ornano;34;15742;16010
+94;Corse;2B;01;Bastia-1;2;13257;13500
+94;Corse;2B;02;Bastia-2;1;13416;13626
+94;Corse;2B;03;Bastia-3;1;15290;15362
+94;Corse;2B;04;Bastia-4;2;15476;15860
+94;Corse;2B;05;Biguglia-Nebbio;14;14200;14405
+94;Corse;2B;06;Borgo;3;15034;15230
+94;Corse;2B;07;Calvi;14;12572;12784
+94;Corse;2B;08;Cap Corse;22;12618;12864
+94;Corse;2B;09;Casinca-Fumalto;25;12512;12653
+94;Corse;2B;10;Castagniccia;37;10366;10513
+94;Corse;2B;11;Corte;8;9711;9873
+94;Corse;2B;12;Fiumorbo-Castello;14;8968;9093
+94;Corse;2B;13;Ghisonaccia;20;9617;9722
+94;Corse;2B;14;Golo-Morosaglia;55;8745;8831
+94;Corse;2B;15;L'île-Rousse;21;10151;10364
+76;Occitanie;30;01;Aigues-Mortes;7;35177;35618
+76;Occitanie;30;02;Alès-1;8;32371;33087
+76;Occitanie;30;03;Alès-2;15;31236;31693
+76;Occitanie;30;04;Alès-3;14;28166;28648
+76;Occitanie;30;05;Bagnols-sur-Cèze;11;28756;29411
+76;Occitanie;30;06;Beaucaire;7;37268;37714
+76;Occitanie;30;07;Calvisson;28;35998;36573
+76;Occitanie;30;08;La Grand-Combe;28;21337;21860
+76;Occitanie;30;09;Marguerittes;7;37943;38763
+76;Occitanie;30;10;Nîmes-1;1;36585;37309
+76;Occitanie;30;11;Nîmes-2;1;37262;37589
+76;Occitanie;30;12;Nîmes-3;1;36788;37342
+76;Occitanie;30;13;Nîmes-4;1;37419;38033
+76;Occitanie;30;14;Pont-Saint-Esprit;24;26302;26856
+76;Occitanie;30;15;Quissac;44;27279;27721
+76;Occitanie;30;16;Redessan;21;33308;34001
+76;Occitanie;30;17;Roquemaure;11;27193;27704
+76;Occitanie;30;18;Rousson;29;31648;32188
+76;Occitanie;30;19;Saint-Gilles;9;36843;37449
+76;Occitanie;30;20;Uzès;31;32229;33093
+76;Occitanie;30;21;Vauvert;10;40678;41180
+76;Occitanie;30;22;Le Vigan;44;22290;22905
+76;Occitanie;30;23;Villeneuve-lès-Avignon;5;34361;35322
+76;Occitanie;31;01;Auterive;47;53749;54686
+76;Occitanie;31;02;Bagnères-de-Luchon;131;33284;34431
+76;Occitanie;31;03;Blagnac;6;55529;56453
+76;Occitanie;31;04;Castanet-Tolosan;15;47096;48306
+76;Occitanie;31;05;Castelginest;10;56860;57512
+76;Occitanie;31;06;Cazères;91;43839;44705
+76;Occitanie;31;07;Escalquens;35;45460;46487
+76;Occitanie;31;08;Léguevin;35;56596;57901
+76;Occitanie;31;09;Muret;9;56145;57207
+76;Occitanie;31;10;Pechbonnieu;26;43210;44135
+76;Occitanie;31;11;Plaisance-du-Touch;10;50521;51679
+76;Occitanie;31;12;Portet-sur-Garonne;12;50793;51598
+76;Occitanie;31;13;Revel;59;41864;42789
+76;Occitanie;31;14;Saint-Gaudens;61;35468;36511
+76;Occitanie;31;15;Toulouse-1;1;58525;59222
+76;Occitanie;31;16;Toulouse-2;1;57673;58145
+76;Occitanie;31;17;Toulouse-3;1;52393;53048
+76;Occitanie;31;18;Toulouse-4;1;52872;53410
+76;Occitanie;31;19;Toulouse-5;1;46019;46323
+76;Occitanie;31;20;Toulouse-6;1;58222;58609
+76;Occitanie;31;21;Toulouse-7;4;60860;61843
+76;Occitanie;31;22;Toulouse-8;2;75135;75904
+76;Occitanie;31;23;Toulouse-9;3;55918;56706
+76;Occitanie;31;24;Toulouse-10;10;59455;60625
+76;Occitanie;31;25;Toulouse-11;2;49863;50584
+76;Occitanie;31;26;Tournefeuille;3;57511;58505
+76;Occitanie;31;27;Villemur-sur-Tarn;19;45179;45966
+76;Occitanie;32;01;Adour-Gersoise;34;9777;10113
+76;Occitanie;32;02;Armagnac-Ténarèze;15;10435;10668
+76;Occitanie;32;03;Astarac-Gimone;43;9230;9770
+76;Occitanie;32;04;Auch-1;6;11000;11733
+76;Occitanie;32;05;Auch-2;14;10077;10537
+76;Occitanie;32;06;Auch-3;10;12240;12507
+76;Occitanie;32;07;Baïse-Armagnac;15;11516;11834
+76;Occitanie;32;08;Fezensac;33;9044;9224
+76;Occitanie;32;09;Fleurance-Lomagne;33;13022;13407
+76;Occitanie;32;10;Gascogne-Auscitaine;22;9391;9681
+76;Occitanie;32;11;Gimone-Arrats;36;13780;14163
+76;Occitanie;32;12;Grand-Bas-Armagnac;40;13345;13796
+76;Occitanie;32;13;L'Isle-Jourdain;10;15614;16003
+76;Occitanie;32;14;Lectoure-Lomagne;26;9542;10047
+76;Occitanie;32;15;Mirande-Astarac;43;12396;12977
+76;Occitanie;32;16;Pardiac-Rivière-Basse;43;9517;9846
+76;Occitanie;32;17;Val de Save;40;11451;11795
+75;Nouvelle-Aquitaine;33;01;Andernos-les-Bains;6;53930;54880
+75;Nouvelle-Aquitaine;33;02;Bordeaux-1;1;46284;46748
+75;Nouvelle-Aquitaine;33;03;Bordeaux-2;1;50058;51028
+75;Nouvelle-Aquitaine;33;04;Bordeaux-3;1;48342;49148
+75;Nouvelle-Aquitaine;33;05;Bordeaux-4;1;63268;63821
+75;Nouvelle-Aquitaine;33;06;Bordeaux-5;1;53006;53512
+75;Nouvelle-Aquitaine;33;07;Le Bouscat;2;43293;43757
+75;Nouvelle-Aquitaine;33;08;La Brède;13;45223;46259
+75;Nouvelle-Aquitaine;33;09;Cenon;3;47383;47779
+75;Nouvelle-Aquitaine;33;10;Les Coteaux de Dordogne;51;37352;37958
+75;Nouvelle-Aquitaine;33;11;Créon;23;50490;51400
+75;Nouvelle-Aquitaine;33;12;L'Entre-Deux-Mers;57;38182;38886
+75;Nouvelle-Aquitaine;33;13;L'Estuaire;38;41635;42420
+75;Nouvelle-Aquitaine;33;14;Gujan-Mestras;4;46160;46995
+75;Nouvelle-Aquitaine;33;15;Les Landes des Graves;25;47229;47944
+75;Nouvelle-Aquitaine;33;16;Le Libournais-Fronsadais;24;54529;55569
+75;Nouvelle-Aquitaine;33;17;Lormont;5;45511;46041
+75;Nouvelle-Aquitaine;33;18;Mérignac-1;2;50380;50959
+75;Nouvelle-Aquitaine;33;19;Mérignac-2;3;49960;50587
+75;Nouvelle-Aquitaine;33;20;Le Nord-Gironde;26;53293;53987
+75;Nouvelle-Aquitaine;33;21;Le Nord-Libournais;38;48563;49451
+75;Nouvelle-Aquitaine;33;22;Le Nord-Médoc;28;41092;41737
+75;Nouvelle-Aquitaine;33;23;Pessac-1;3;55615;56413
+75;Nouvelle-Aquitaine;33;24;Pessac-2;2;58438;59085
+75;Nouvelle-Aquitaine;33;25;Les Portes du Médoc;5;61064;62203
+75;Nouvelle-Aquitaine;33;26;La Presqu'île;9;53096;53660
+75;Nouvelle-Aquitaine;33;27;Le Réolais et Les Bastides;89;45658;46532
+75;Nouvelle-Aquitaine;33;28;Saint-Médard-en-Jalles;3;49444;50323
+75;Nouvelle-Aquitaine;33;29;Le Sud-Gironde;50;40886;41930
+75;Nouvelle-Aquitaine;33;30;Le Sud-Médoc;22;55371;56102
+75;Nouvelle-Aquitaine;33;31;Talence;2;50575;51608
+75;Nouvelle-Aquitaine;33;32;La Teste-de-Buch;2;37798;38444
+75;Nouvelle-Aquitaine;33;33;Villenave-d'Ornon;2;60641;61141
+76;Occitanie;34;01;Agde;5;51317;52026
+76;Occitanie;34;02;Béziers-1;6;41187;41847
+76;Occitanie;34;03;Béziers-2;3;43134;43736
+76;Occitanie;34;04;Béziers-3;9;46053;47007
+76;Occitanie;34;05;Cazouls-lès-Béziers;28;42826;43595
+76;Occitanie;34;06;Clermont-l'Hérault;40;44809;45736
+76;Occitanie;34;07;Le Crès;11;45725;46426
+76;Occitanie;34;08;Frontignan;6;45857;46374
+76;Occitanie;34;09;Gignac;28;40294;41014
+76;Occitanie;34;10;Lattes;5;52227;52937
+76;Occitanie;34;11;Lodève;54;36830;37690
+76;Occitanie;34;12;Lunel;14;50939;51565
+76;Occitanie;34;13;Mauguio;8;44890;45389
+76;Occitanie;34;14;Mèze;18;41670;42339
+76;Occitanie;34;15;Montpellier-1;2;53973;54431
+76;Occitanie;34;16;Montpellier-2;1;55147;55627
+76;Occitanie;34;17;Montpellier-3;1;53213;54229
+76;Occitanie;34;18;Montpellier-4;1;64077;64504
+76;Occitanie;34;19;Montpellier-5;1;52716;53314
+76;Occitanie;34;20;Montpellier - Castelnau-le-Lez;5;63927;65185
+76;Occitanie;34;21;Pézenas;15;37060;37931
+76;Occitanie;34;22;Pignan;8;44504;45099
+76;Occitanie;34;23;Saint-Gély-du-Fesc;20;44815;45945
+76;Occitanie;34;24;Saint-Pons-de-Thomières;59;34575;35385
+76;Occitanie;34;25;Sète;1;43858;44459
+53;Bretagne;35;01;Val-Couesnon;24;37756;38410
+53;Bretagne;35;02;Bain-de-Bretagne;20;32191;32796
+53;Bretagne;35;03;Betton;6;49759;51139
+53;Bretagne;35;04;Bruz;5;43594;44571
+53;Bretagne;35;05;Châteaugiron;11;42652;43599
+53;Bretagne;35;06;Combourg;24;33276;34048
+53;Bretagne;35;07;Dol-de-Bretagne;31;44438;45637
+53;Bretagne;35;08;Fougères-1;16;32277;33197
+53;Bretagne;35;09;Fougères-2;18;33120;33857
+53;Bretagne;35;10;La Guerche-de-Bretagne;31;41772;42834
+53;Bretagne;35;11;Guichen;15;35176;35945
+53;Bretagne;35;12;Janzé;10;41303;42075
+53;Bretagne;35;13;Liffré;9;36067;36848
+53;Bretagne;35;14;Melesse;15;37311;38066
+53;Bretagne;35;15;Montauban-de-Bretagne;22;34474;35316
+53;Bretagne;35;16;Montfort-sur-Meu;15;38465;39259
+53;Bretagne;35;17;Redon;15;36364;37762
+53;Bretagne;35;18;Rennes-1;1;40588;41356
+53;Bretagne;35;19;Rennes-2;1;42446;43595
+53;Bretagne;35;20;Rennes-3;2;43683;44195
+53;Bretagne;35;21;Rennes-4;1;36348;36955
+53;Bretagne;35;22;Rennes-5;2;46759;47676
+53;Bretagne;35;23;Rennes-6;2;46750;47642
+53;Bretagne;35;24;Le Rheu;9;43750;44671
+53;Bretagne;35;25;Saint-Malo-1;5;44870;46190
+53;Bretagne;35;26;Saint-Malo-2;8;44634;45977
+53;Bretagne;35;27;Vitré;22;39675;40781
+24;Centre-Val de Loire;36;01;Ardentes;12;17326;17888
+24;Centre-Val de Loire;36;02;Argenton-sur-Creuse;20;17808;18259
+24;Centre-Val de Loire;36;03;Le Blanc;27;18226;18718
+24;Centre-Val de Loire;36;04;Buzançais;20;20367;20881
+24;Centre-Val de Loire;36;05;Châteauroux-1;2;16746;17218
+24;Centre-Val de Loire;36;06;Châteauroux-2;1;16276;16945
+24;Centre-Val de Loire;36;07;Châteauroux-3;1;17709;18257
+24;Centre-Val de Loire;36;08;La Châtre;34;15843;16197
+24;Centre-Val de Loire;36;09;Issoudun;6;13708;14052
+24;Centre-Val de Loire;36;10;Levroux;34;16753;17044
+24;Centre-Val de Loire;36;11;Neuvy-Saint-Sépulchre;25;15104;15398
+24;Centre-Val de Loire;36;12;Saint-Gaultier;34;16243;16567
+24;Centre-Val de Loire;36;13;Valençay;28;17207;17589
+24;Centre-Val de Loire;37;01;Amboise;14;27702;28378
+24;Centre-Val de Loire;37;02;Ballan-Miré;7;25481;25849
+24;Centre-Val de Loire;37;03;Bléré;17;26412;26911
+24;Centre-Val de Loire;37;04;Château-Renault;35;38433;39186
+24;Centre-Val de Loire;37;05;Chinon;27;35251;36125
+24;Centre-Val de Loire;37;06;Descartes;38;24296;24777
+24;Centre-Val de Loire;37;07;Joué-lès-Tours;1;38444;38856
+24;Centre-Val de Loire;37;08;Langeais;29;35327;35871
+24;Centre-Val de Loire;37;09;Loches;28;24977;25893
+24;Centre-Val de Loire;37;10;Montlouis-sur-Loire;5;35403;36005
+24;Centre-Val de Loire;37;11;Monts;10;37714;38397
+24;Centre-Val de Loire;37;12;Saint-Cyr-sur-Loire;5;36774;37937
+24;Centre-Val de Loire;37;13;Sainte-Maure-de-Touraine;43;26874;27305
+24;Centre-Val de Loire;37;14;Saint-Pierre-des-Corps;2;30962;31509
+24;Centre-Val de Loire;37;15;Tours-1;1;41158;42098
+24;Centre-Val de Loire;37;16;Tours-2;1;32527;33002
+24;Centre-Val de Loire;37;17;Tours-3;1;30986;31772
+24;Centre-Val de Loire;37;18;Tours-4;1;32416;32971
+24;Centre-Val de Loire;37;19;Vouvray;10;28942;29476
+84;Auvergne-Rhône-Alpes;38;01;Bièvre;44;45015;46085
+84;Auvergne-Rhône-Alpes;38;02;Bourgoin-Jallieu;14;54679;55923
+84;Auvergne-Rhône-Alpes;38;03;Chartreuse-Guiers;23;35986;36760
+84;Auvergne-Rhône-Alpes;38;04;Charvieu-Chavagneux;24;56593;57472
+84;Auvergne-Rhône-Alpes;38;05;Échirolles;3;47583;47926
+84;Auvergne-Rhône-Alpes;38;06;Fontaine-Seyssinet;4;39207;39745
+84;Auvergne-Rhône-Alpes;38;07;Fontaine-Vercors;10;38238;39215
+84;Auvergne-Rhône-Alpes;38;08;Le Grand-Lemps;30;36562;37353
+84;Auvergne-Rhône-Alpes;38;09;Grenoble-1;1;45895;46728
+84;Auvergne-Rhône-Alpes;38;10;Grenoble-2;8;46699;47282
+84;Auvergne-Rhône-Alpes;38;11;Grenoble-3;1;48541;49293
+84;Auvergne-Rhône-Alpes;38;12;Grenoble-4;1;43759;44201
+84;Auvergne-Rhône-Alpes;38;13;Le Haut-Grésivaudan;24;43697;44727
+84;Auvergne-Rhône-Alpes;38;14;L'Isle-d'Abeau;13;52982;54012
+84;Auvergne-Rhône-Alpes;38;15;Matheysine-Trièves;70;29326;30132
+84;Auvergne-Rhône-Alpes;38;16;Meylan;8;44943;46369
+84;Auvergne-Rhône-Alpes;38;17;Morestel;23;38760;39599
+84;Auvergne-Rhône-Alpes;38;18;Le Moyen Grésivaudan;15;44764;46095
+84;Auvergne-Rhône-Alpes;38;19;Oisans-Romanche;30;33001;33715
+84;Auvergne-Rhône-Alpes;38;20;Le Pont-de-Claix;12;46738;47404
+84;Auvergne-Rhône-Alpes;38;21;Roussillon;27;47125;47893
+84;Auvergne-Rhône-Alpes;38;22;Saint-Martin-d'Hères;4;47928;48322
+84;Auvergne-Rhône-Alpes;38;23;Le Sud Grésivaudan;44;41250;42273
+84;Auvergne-Rhône-Alpes;38;24;La Tour-du-Pin;17;37408;38423
+84;Auvergne-Rhône-Alpes;38;25;Tullins;13;39164;39873
+84;Auvergne-Rhône-Alpes;38;26;La Verpillière;16;46367;47129
+84;Auvergne-Rhône-Alpes;38;27;Vienne-1;10;42629;43168
+84;Auvergne-Rhône-Alpes;38;28;Vienne-2;18;49506;50513
+84;Auvergne-Rhône-Alpes;38;29;Voiron;10;46821;48486
+27;Bourgogne-Franche-Comté;39;01;Arbois;36;11790;12295
+27;Bourgogne-Franche-Comté;39;02;Authume;45;13743;14131
+27;Bourgogne-Franche-Comté;39;03;Bletterans;58;17453;17827
+27;Bourgogne-Franche-Comté;39;04;Champagnole;32;16584;17314
+27;Bourgogne-Franche-Comté;39;05;Dole-1;5;18591;19155
+27;Bourgogne-Franche-Comté;39;06;Dole-2;7;17242;17849
+27;Bourgogne-Franche-Comté;39;07;Lons-le-Saunier-1;9;14363;15253
+27;Bourgogne-Franche-Comté;39;08;Lons-le-Saunier-2;12;14741;15347
+27;Bourgogne-Franche-Comté;39;09;Moirans-en-Montagne;50;14410;14870
+27;Bourgogne-Franche-Comté;39;10;Mont-sous-Vaudrey;39;16762;17373
+27;Bourgogne-Franche-Comté;39;11;Morez;7;15698;16253
+27;Bourgogne-Franche-Comté;39;12;Poligny;42;17374;18197
+27;Bourgogne-Franche-Comté;39;13;Saint-Amour;33;13537;14004
+27;Bourgogne-Franche-Comté;39;14;Saint-Claude;6;11007;11310
+27;Bourgogne-Franche-Comté;39;15;Saint-Laurent-en-Grandvaux;66;15968;16442
+27;Bourgogne-Franche-Comté;39;16;Coteaux du Lizon;20;11765;12188
+27;Bourgogne-Franche-Comté;39;17;Tavaux;29;18171;18520
+75;Nouvelle-Aquitaine;40;01;Adour Armagnac;35;23796;24824
+75;Nouvelle-Aquitaine;40;02;Chalosse Tursan;50;25966;26568
+75;Nouvelle-Aquitaine;40;03;Côte d'Argent;16;24625;25144
+75;Nouvelle-Aquitaine;40;04;Coteau de Chalosse;50;25737;26436
+75;Nouvelle-Aquitaine;40;05;Dax-1;11;25576;26494
+75;Nouvelle-Aquitaine;40;06;Dax-2;10;30081;31379
+75;Nouvelle-Aquitaine;40;07;Grands Lacs;13;34157;34940
+75;Nouvelle-Aquitaine;40;08;Haute Lande Armagnac;47;22406;23145
+75;Nouvelle-Aquitaine;40;09;Marensin Sud;12;31770;32474
+75;Nouvelle-Aquitaine;40;10;Mont-de-Marsan-1;10;25654;26751
+75;Nouvelle-Aquitaine;40;11;Mont-de-Marsan-2;9;28221;29262
+75;Nouvelle-Aquitaine;40;12;Orthe et Arrigans;24;23854;24523
+75;Nouvelle-Aquitaine;40;13;Pays morcenais tarusate;23;27079;27625
+75;Nouvelle-Aquitaine;40;14;Pays Tyrossais;11;36598;37578
+75;Nouvelle-Aquitaine;40;15;Seignanx;8;28170;28825
+24;Centre-Val de Loire;41;01;La Beauce;34;24530;25015
+24;Centre-Val de Loire;41;02;Blois-1;1;20840;21030
+24;Centre-Val de Loire;41;03;Blois-2;6;23506;24359
+24;Centre-Val de Loire;41;04;Blois-3;11;20788;21771
+24;Centre-Val de Loire;41;05;Chambord;23;25692;26180
+24;Centre-Val de Loire;41;06;Montoire-sur-le-Loir;46;21935;22556
+24;Centre-Val de Loire;41;07;Montrichard;14;21047;21577
+24;Centre-Val de Loire;41;08;Onzain;21;20047;20604
+24;Centre-Val de Loire;41;09;Le Perche;46;22852;23308
+24;Centre-Val de Loire;41;10;Romorantin-Lanthenay;6;20097;20609
+24;Centre-Val de Loire;41;11;Saint-Aignan;16;18827;19191
+24;Centre-Val de Loire;41;12;Selles-sur-Cher;17;21294;21652
+24;Centre-Val de Loire;41;13;La Sologne;14;22247;22658
+24;Centre-Val de Loire;41;14;Vendôme;8;23285;24385
+24;Centre-Val de Loire;41;15;Vineuil;8;22483;23080
+84;Auvergne-Rhône-Alpes;42;01;Andrézieux-Bouthéon;15;45139;45901
+84;Auvergne-Rhône-Alpes;42;02;Boën-sur-Lignon;51;29860;30650
+84;Auvergne-Rhône-Alpes;42;03;Charlieu;31;29580;30560
+84;Auvergne-Rhône-Alpes;42;04;Le Coteau;29;32970;33926
+84;Auvergne-Rhône-Alpes;42;05;Feurs;33;38613;39526
+84;Auvergne-Rhône-Alpes;42;06;Firminy;5;30715;31074
+84;Auvergne-Rhône-Alpes;42;07;Montbrison;31;41817;43238
+84;Auvergne-Rhône-Alpes;42;08;Le Pilat;35;35708;36644
+84;Auvergne-Rhône-Alpes;42;09;Renaison;36;29649;30464
+84;Auvergne-Rhône-Alpes;42;10;Rive-de-Gier;11;43763;44272
+84;Auvergne-Rhône-Alpes;42;11;Roanne-1;2;29010;29717
+84;Auvergne-Rhône-Alpes;42;12;Roanne-2;4;29487;30098
+84;Auvergne-Rhône-Alpes;42;13;Saint-Chamond;2;39587;40041
+84;Auvergne-Rhône-Alpes;42;14;Saint-Etienne-1;1;39836;40327
+84;Auvergne-Rhône-Alpes;42;15;Saint-Etienne-2;3;36498;36820
+84;Auvergne-Rhône-Alpes;42;16;Saint-Etienne-3;3;42009;42404
+84;Auvergne-Rhône-Alpes;42;17;Saint-Etienne-4;2;37019;37483
+84;Auvergne-Rhône-Alpes;42;18;Saint-Etienne-5;3;35235;35534
+84;Auvergne-Rhône-Alpes;42;19;Saint-Etienne-6;1;39714;40327
+84;Auvergne-Rhône-Alpes;42;20;Saint-Just-Saint-Rambert;18;44753;45660
+84;Auvergne-Rhône-Alpes;42;21;Sorbiers;13;34672;35350
+84;Auvergne-Rhône-Alpes;43;01;Aurec-sur-Loire;4;14742;14946
+84;Auvergne-Rhône-Alpes;43;02;Bas-en-Basset;9;13159;13437
+84;Auvergne-Rhône-Alpes;43;03;Boutières;12;12532;12785
+84;Auvergne-Rhône-Alpes;43;04;Brioude;12;13225;13940
+84;Auvergne-Rhône-Alpes;43;05;Les Deux Rivières et Vallées;5;14035;14276
+84;Auvergne-Rhône-Alpes;43;06;Emblavez-et-Meygal;14;12742;13008
+84;Auvergne-Rhône-Alpes;43;07;Gorges de l'Allier-Gévaudan;26;9250;9556
+84;Auvergne-Rhône-Alpes;43;08;Mézenc;21;11269;11530
+84;Auvergne-Rhône-Alpes;43;09;Monistrol-sur-Loire;4;14005;14577
+84;Auvergne-Rhône-Alpes;43;10;Pays de Lafayette;41;9243;9476
+84;Auvergne-Rhône-Alpes;43;11;Plateau du Haut-Velay granitique;26;9460;9672
+84;Auvergne-Rhône-Alpes;43;12;Le Puy-en-Velay-1;4;12606;13012
+84;Auvergne-Rhône-Alpes;43;13;Le Puy-en-Velay-2;6;13321;13758
+84;Auvergne-Rhône-Alpes;43;14;Le Puy-en-Velay-3;4;11302;11816
+84;Auvergne-Rhône-Alpes;43;15;Le Puy-en-Velay-4;3;11618;12184
+84;Auvergne-Rhône-Alpes;43;16;Saint-Paulien;18;10254;10482
+84;Auvergne-Rhône-Alpes;43;17;Sainte-Florine;21;11371;11621
+84;Auvergne-Rhône-Alpes;43;18;Velay volcanique;23;10919;11270
+84;Auvergne-Rhône-Alpes;43;19;Yssingeaux;7;12517;13055
+52;Pays de la Loire;44;01;Ancenis;12;46225;47271
+52;Pays de la Loire;44;02;La Baule-Escoublac;6;45097;46338
+52;Pays de la Loire;44;03;Blain;14;54490;55477
+52;Pays de la Loire;44;04;Carquefou;4;49410;50389
+52;Pays de la Loire;44;05;La Chapelle-sur-Erdre;6;52679;53842
+52;Pays de la Loire;44;06;Châteaubriant;19;33414;34405
+52;Pays de la Loire;44;07;Clisson;12;41151;42365
+52;Pays de la Loire;44;08;Guémené-Penfao;19;36616;37583
+52;Pays de la Loire;44;09;Guérande;10;49956;51197
+52;Pays de la Loire;44;10;Machecoul;13;41120;41883
+52;Pays de la Loire;44;11;Nantes-1;1;44152;45243
+52;Pays de la Loire;44;12;Nantes-2;1;41990;42823
+52;Pays de la Loire;44;13;Nantes-3;1;53323;54004
+52;Pays de la Loire;44;14;Nantes-4;1;39225;39919
+52;Pays de la Loire;44;15;Nantes-5;1;42874;43316
+52;Pays de la Loire;44;16;Nantes-6;1;47551;48287
+52;Pays de la Loire;44;17;Nantes-7;1;49693;50383
+52;Pays de la Loire;44;18;Nort-sur-Erdre;14;50422;51313
+52;Pays de la Loire;44;19;Pontchâteau;13;48974;49888
+52;Pays de la Loire;44;20;Pornic;8;38708;39526
+52;Pays de la Loire;44;21;Rezé-1;6;41896;42582
+52;Pays de la Loire;44;22;Rezé-2;1;37676;38377
+52;Pays de la Loire;44;23;Saint-Brevin-les-Pins;9;47850;49044
+52;Pays de la Loire;44;24;Saint-Herblain-1;4;59171;60105
+52;Pays de la Loire;44;25;Saint-Herblain-2;2;50280;51251
+52;Pays de la Loire;44;26;Saint-Nazaire-1;1;49781;51185
+52;Pays de la Loire;44;27;Saint-Nazaire-2;6;51304;51994
+52;Pays de la Loire;44;28;Saint-Philbert-de-Grand-Lieu;12;49670;50533
+52;Pays de la Loire;44;29;Saint-Sébastien-sur-Loire;3;42522;43596
+52;Pays de la Loire;44;30;Vallet;11;48655;49703
+52;Pays de la Loire;44;31;Vertou;5;43397;44437
+24;Centre-Val de Loire;45;01;Beaugency;13;26163;26738
+24;Centre-Val de Loire;45;02;Châlette-sur-Loing;6;32419;33414
+24;Centre-Val de Loire;45;03;Châteauneuf-sur-Loire;14;31895;32380
+24;Centre-Val de Loire;45;04;Courtenay;41;37082;37706
+24;Centre-Val de Loire;45;05;La Ferté-Saint-Aubin;8;30509;31054
+24;Centre-Val de Loire;45;06;Fleury-les-Aubrais;7;33480;34004
+24;Centre-Val de Loire;45;07;Gien;26;34238;35014
+24;Centre-Val de Loire;45;08;Lorris;38;27401;27983
+24;Centre-Val de Loire;45;09;Malesherbes;49;36922;37783
+24;Centre-Val de Loire;45;10;Meung-sur-Loire;32;36356;37026
+24;Centre-Val de Loire;45;11;Montargis;9;30098;31191
+24;Centre-Val de Loire;45;12;Olivet;3;31533;32201
+24;Centre-Val de Loire;45;13;Orléans-1;1;24780;25087
+24;Centre-Val de Loire;45;14;Orléans-2;1;26514;27269
+24;Centre-Val de Loire;45;15;Orléans-3;3;35109;35595
+24;Centre-Val de Loire;45;16;Orléans-4;1;37156;38095
+24;Centre-Val de Loire;45;17;Pithiviers;35;33255;33883
+24;Centre-Val de Loire;45;18;Saint-Jean-de-Braye;7;39620;40615
+24;Centre-Val de Loire;45;19;Saint-Jean-de-la-Ruelle;3;36073;36794
+24;Centre-Val de Loire;45;20;Saint-Jean-le-Blanc;9;28013;28754
+24;Centre-Val de Loire;45;21;Sully-sur-Loire;23;31818;32498
+76;Occitanie;46;01;Cahors-1;3;11540;11879
+76;Occitanie;46;02;Cahors-2;4;9366;10014
+76;Occitanie;46;03;Cahors-3;6;11119;11471
+76;Occitanie;46;04;Causse et Bouriane;30;9912;10095
+76;Occitanie;46;05;Causse et Vallées;44;9488;9716
+76;Occitanie;46;06;Cère et Ségala;17;10280;10537
+76;Occitanie;46;07;Figeac-1;12;10535;11137
+76;Occitanie;46;08;Figeac-2;14;10345;10723
+76;Occitanie;46;09;Gourdon;18;11470;11791
+76;Occitanie;46;10;Gramat;17;8410;8629
+76;Occitanie;46;11;Lacapelle-Marival;32;8643;8908
+76;Occitanie;46;12;Luzech;17;10032;10270
+76;Occitanie;46;13;Marches du Sud-Quercy;25;11965;12258
+76;Occitanie;46;14;Martel;16;10155;10406
+76;Occitanie;46;15;Puy-l'Evêque;25;11483;11722
+76;Occitanie;46;16;Saint-Céré;18;9519;9859
+76;Occitanie;46;17;Souillac;18;9832;10314
+75;Nouvelle-Aquitaine;47;01;Agen-1;4;16325;16745
+75;Nouvelle-Aquitaine;47;02;Agen-2;3;13788;14039
+75;Nouvelle-Aquitaine;47;03;Agen-3;1;15871;16360
+75;Nouvelle-Aquitaine;47;04;Agen-4;2;18452;18924
+75;Nouvelle-Aquitaine;47;05;L'Albret;22;16455;17156
+75;Nouvelle-Aquitaine;47;06;Le Confluent;20;14379;14761
+75;Nouvelle-Aquitaine;47;07;Les Coteaux de Guyenne;34;13367;13598
+75;Nouvelle-Aquitaine;47;08;Les Forêts de Gascogne;32;15497;15742
+75;Nouvelle-Aquitaine;47;09;Le Fumélois;19;17821;18212
+75;Nouvelle-Aquitaine;47;10;Le Haut Agenais Périgord;33;13504;13800
+75;Nouvelle-Aquitaine;47;11;Lavardac;20;13456;13791
+75;Nouvelle-Aquitaine;47;12;Le Livradais;14;15488;15820
+75;Nouvelle-Aquitaine;47;13;Marmande-1;10;18341;18900
+75;Nouvelle-Aquitaine;47;14;Marmande-2;11;17957;18407
+75;Nouvelle-Aquitaine;47;15;L'Ouest agenais;11;17538;17939
+75;Nouvelle-Aquitaine;47;16;Le Pays de Serres;23;13505;13777
+75;Nouvelle-Aquitaine;47;17;Le Sud-Est agenais;19;16871;17194
+75;Nouvelle-Aquitaine;47;18;Tonneins;13;18048;18571
+75;Nouvelle-Aquitaine;47;19;Le Val du Dropt;25;12551;12895
+75;Nouvelle-Aquitaine;47;20;Villeneuve-sur-Lot-1;2;15417;15775
+75;Nouvelle-Aquitaine;47;21;Villeneuve-sur-Lot-2;6;16640;17214
+76;Occitanie;48;01;Peyre en Aubrac;25;6689;6939
+76;Occitanie;48;02;La Canourgue;8;6003;6213
+76;Occitanie;48;03;Bourgs sur Colagne;12;6872;7090
+76;Occitanie;48;04;Le Collet-de-Dèze;23;5079;5247
+76;Occitanie;48;05;Florac Trois Rivières;9;5294;5544
+76;Occitanie;48;06;Grandrieu;19;5027;5165
+76;Occitanie;48;07;Langogne;9;4645;4892
+76;Occitanie;48;08;Marvejols;5;5666;5935
+76;Occitanie;48;09;Mende-1;1;6388;6878
+76;Occitanie;48;10;Mende-2;1;5930;6269
+76;Occitanie;48;11;Saint-Alban-sur-Limagnole;17;6345;6510
+76;Occitanie;48;12;Saint-Chély-d'Apcher;6;6191;6842
+76;Occitanie;48;13;Saint-Etienne-du-Valdonnez;18;6475;6780
+52;Pays de la Loire;49;01;Angers-1;1;43297;44179
+52;Pays de la Loire;49;02;Angers-2;3;41966;43162
+52;Pays de la Loire;49;03;Angers-3;8;41883;42518
+52;Pays de la Loire;49;04;Angers-4;4;42034;43128
+52;Pays de la Loire;49;05;Angers-5;7;40365;41003
+52;Pays de la Loire;49;06;Angers-6;13;41646;42550
+52;Pays de la Loire;49;07;Angers-7;6;44486;45479
+52;Pays de la Loire;49;08;Beaufort-en-Anjou;6;33262;34009
+52;Pays de la Loire;49;09;Beaupréau-en-Mauges;3;41194;42269
+52;Pays de la Loire;49;10;Chalonnes-sur-Loire;14;34513;35219
+52;Pays de la Loire;49;11;Chemillé-en-Anjou;7;37733;38669
+52;Pays de la Loire;49;12;Cholet-1;1;42413;43808
+52;Pays de la Loire;49;13;Cholet-2;20;44107;45354
+52;Pays de la Loire;49;14;Doué-en-Anjou;19;35018;35937
+52;Pays de la Loire;49;15;Longué-Jumelles;17;30468;31035
+52;Pays de la Loire;49;16;Mauges-sur-Loire;2;34353;35105
+52;Pays de la Loire;49;17;Les Ponts-de-Cé;8;37668;38784
+52;Pays de la Loire;49;18;Sèvremoine;6;40933;41904
+52;Pays de la Loire;49;19;Saumur;11;34679;35883
+52;Pays de la Loire;49;20;Segré-en-Anjou Bleu;11;34486;35761
+52;Pays de la Loire;49;21;Tiercé;21;41769;42501
+28;Normandie;50;01;Agon-Coutainville;20;18899;19398
+28;Normandie;50;02;Avranches;17;22294;23198
+28;Normandie;50;03;Bréhal;27;20495;21037
+28;Normandie;50;04;Bricquebec-en-Cotentin;27;17823;18238
+28;Normandie;50;05;Carentan-les-Marais;21;21529;21916
+28;Normandie;50;06;Cherbourg-en-Cotentin-1;1;16617;17237
+28;Normandie;50;07;Cherbourg-en-Cotentin-2;1;16014;16524
+28;Normandie;50;08;Cherbourg-en-Cotentin-3;10;17290;17665
+28;Normandie;50;09;Condé-sur-Vire;17;19980;20442
+28;Normandie;50;10;Coutances;16;17137;18585
+28;Normandie;50;11;Créances;19;16250;16610
+28;Normandie;50;12;Cherbourg-en-Cotentin-4;1;16301;16789
+28;Normandie;50;13;Granville;4;20835;21775
+28;Normandie;50;14;La Hague;2;16214;16662
+28;Normandie;50;15;Isigny-le-Buat;27;17274;17871
+28;Normandie;50;16;Le Mortainais;17;14468;15007
+28;Normandie;50;17;Les Pieux;28;21513;22022
+28;Normandie;50;18;Pont-Hébert;26;16110;16687
+28;Normandie;50;19;Pontorson;21;17583;18030
+28;Normandie;50;20;Quettreville-sur-Sienne;25;17550;17886
+28;Normandie;50;21;Saint-Hilaire-du-Harcouët;15;18992;19776
+28;Normandie;50;22;Saint-Lô-1;10;19319;20541
+28;Normandie;50;23;Saint-Lô-2;11;21833;22395
+28;Normandie;50;24;Cherbourg-en-Cotentin-5;4;19386;19971
+28;Normandie;50;25;Valognes;31;20597;21263
+28;Normandie;50;26;Val-de-Saire;29;17096;17456
+28;Normandie;50;27;Villedieu-les-Poêles-Rouffigny;27;15646;15975
+44;Grand Est;51;01;Argonne Suippe et Vesle;79;22473;23429
+44;Grand Est;51;02;Bourgogne;27;28655;29122
+44;Grand Est;51;03;Châlons-en-Champagne-1;4;27055;27538
+44;Grand Est;51;04;Châlons-en-Champagne-2;19;25433;26443
+44;Grand Est;51;05;Châlons-en-Champagne-3;42;25041;25572
+44;Grand Est;51;06;Dormans-Paysages de Champagne;72;24468;24944
+44;Grand Est;51;07;Épernay-1;18;26216;26775
+44;Grand Est;51;08;Épernay-2;18;25480;26087
+44;Grand Est;51;09;Fismes-Montagne de Reims;53;26643;27190
+44;Grand Est;51;10;Mourmelon-Vesle et Monts de Champagne;37;25387;25808
+44;Grand Est;51;11;Reims-1;1;26489;27175
+44;Grand Est;51;12;Reims-2;1;19910;20186
+44;Grand Est;51;13;Reims-3;1;23662;24037
+44;Grand Est;51;14;Reims-4;6;25766;26089
+44;Grand Est;51;15;Reims-5;3;24392;24709
+44;Grand Est;51;16;Reims-6;1;26586;26855
+44;Grand Est;51;17;Reims-7;1;28439;28786
+44;Grand Est;51;18;Reims-8;9;22640;22921
+44;Grand Est;51;19;Reims-9;1;23040;23698
+44;Grand Est;51;20;Sermaize-les-Bains;75;20548;20908
+44;Grand Est;51;21;Sézanne-Brie et Champagne;61;22009;22451
+44;Grand Est;51;22;Vertus-Plaine Champenoise;60;22882;23479
+44;Grand Est;51;23;Vitry-le-François-Champagne et Der;35;23641;24147
+44;Grand Est;52;01;Bologne;38;10408;10597
+44;Grand Est;52;02;Bourbonne-les-Bains;36;8830;9046
+44;Grand Est;52;03;Chalindrey;45;10741;11020
+44;Grand Est;52;04;Châteauvillain;37;8959;9132
+44;Grand Est;52;05;Chaumont-1;7;10653;10960
+44;Grand Est;52;06;Chaumont-2;5;8379;8917
+44;Grand Est;52;07;Chaumont-3;6;10013;10719
+44;Grand Est;52;08;Eurville-Bienville;17;8855;9006
+44;Grand Est;52;09;Joinville;38;10441;10685
+44;Grand Est;52;10;Langres;18;11899;12388
+44;Grand Est;52;11;Nogent;29;11921;12153
+44;Grand Est;52;12;Poissons;65;8496;8716
+44;Grand Est;52;13;Saint-Dizier-1;11;12212;12393
+44;Grand Est;52;14;Saint-Dizier-2;1;10095;10387
+44;Grand Est;52;15;Saint-Dizier-3;3;10842;11069
+44;Grand Est;52;16;Villegusien-le-Lac;54;8683;8859
+44;Grand Est;52;17;Wassy;20;11085;11410
+52;Pays de la Loire;53;01;Château-Gontier-sur-Mayenne-1;13;16269;16803
+52;Pays de la Loire;53;02;Bonchamp-lès-Laval;8;16013;16432
+52;Pays de la Loire;53;03;Château-Gontier-sur-Mayenne-2;12;21102;21781
+52;Pays de la Loire;53;04;Cossé-le-Vivien;29;21610;22125
+52;Pays de la Loire;53;05;Ernée;15;20832;21236
+52;Pays de la Loire;53;06;Évron;18;21356;21825
+52;Pays de la Loire;53;07;Gorron;27;18671;19092
+52;Pays de la Loire;53;08;L'Huisserie;9;15666;16147
+52;Pays de la Loire;53;09;Lassay-les-Châteaux;24;17833;18237
+52;Pays de la Loire;53;10;Laval-1;1;19317;20481
+52;Pays de la Loire;53;11;Laval-2;1;16279;17017
+52;Pays de la Loire;53;12;Laval-3;1;14137;14872
+52;Pays de la Loire;53;13;Loiron-Ruillé;14;17260;17617
+52;Pays de la Loire;53;14;Mayenne;8;18386;19246
+52;Pays de la Loire;53;15;Meslay-du-Maine;33;20093;20540
+52;Pays de la Loire;53;16;Saint-Berthevin;4;16398;16934
+52;Pays de la Loire;53;17;Villaines-la-Juhel;26;15840;16230
+44;Grand Est;54;01;Baccarat;91;26943;27433
+44;Grand Est;54;02;Entre Seille et Meurthe;39;29274;29622
+44;Grand Est;54;03;Grand Couronné;24;32673;33324
+44;Grand Est;54;04;Jarny;34;36424;36988
+44;Grand Est;54;05;Jarville-la-Malgrange;12;34707;35288
+44;Grand Est;54;06;Laxou;2;28891;29384
+44;Grand Est;54;07;Longwy;8;34153;34769
+44;Grand Est;54;08;Lunéville-1;26;33403;34024
+44;Grand Est;54;09;Lunéville-2;54;34159;34635
+44;Grand Est;54;10;Meine au Saintois;98;28144;28571
+44;Grand Est;54;11;Mont-Saint-Martin;32;31187;31697
+44;Grand Est;54;12;Nancy-1;1;35946;36529
+44;Grand Est;54;13;Nancy-2;1;32959;33433
+44;Grand Est;54;14;Nancy-3;1;36153;36542
+44;Grand Est;54;15;Neuves-Maisons;14;26119;26511
+44;Grand Est;54;16;Le Nord-Toulois;56;26388;26881
+44;Grand Est;54;17;Pays de Briey;37;36916;37651
+44;Grand Est;54;18;Pont-à-Mousson;24;34672;35134
+44;Grand Est;54;19;Saint-Max;5;36474;37359
+44;Grand Est;54;20;Toul;15;30820;31299
+44;Grand Est;54;21;Val de Lorraine Sud;5;29625;29958
+44;Grand Est;54;22;Vandœuvre-lès-Nancy;1;29942;30223
+44;Grand Est;54;23;Villerupt;14;27788;28198
+44;Grand Est;55;01;Ancerville;25;12920;13249
+44;Grand Est;55;02;Bar-le-Duc-1;13;12074;12458
+44;Grand Est;55;03;Bar-le-Duc-2;5;11193;11635
+44;Grand Est;55;04;Belleville-sur-Meuse;27;9314;9566
+44;Grand Est;55;05;Bouligny;26;9088;9240
+44;Grand Est;55;06;Clermont-en-Argonne;50;8897;9108
+44;Grand Est;55;07;Commercy;14;11950;12315
+44;Grand Est;55;08;Dieue-sur-Meuse;62;12568;12833
+44;Grand Est;55;09;Étain;42;9928;10138
+44;Grand Est;55;10;Ligny-en-Barrois;40;11969;12309
+44;Grand Est;55;11;Montmédy;45;9563;9870
+44;Grand Est;55;12;Revigny-sur-Ornain;28;11267;11541
+44;Grand Est;55;13;Saint-Mihiel;34;11864;12163
+44;Grand Est;55;14;Stenay;35;8635;8930
+44;Grand Est;55;15;Vaucouleurs;48;12302;12590
+44;Grand Est;55;16;Verdun-1;2;10032;10673
+44;Grand Est;55;17;Verdun-2;5;10519;10917
+53;Bretagne;56;01;Auray;7;33435;34387
+53;Bretagne;56;02;Gourin;29;33189;34366
+53;Bretagne;56;03;Grand-Champ;17;37833;38814
+53;Bretagne;56;04;Guer;23;39557;40754
+53;Bretagne;56;05;Guidel;11;41838;42821
+53;Bretagne;56;06;Hennebont;6;43426;44554
+53;Bretagne;56;07;Lanester;2;30044;30721
+53;Bretagne;56;08;Lorient-1;1;29276;30267
+53;Bretagne;56;09;Lorient-2;2;30204;30752
+53;Bretagne;56;10;Moréac;23;34394;35288
+53;Bretagne;56;11;Muzillac;15;34501;35145
+53;Bretagne;56;12;Ploemeur;3;34867;35987
+53;Bretagne;56;13;Ploërmel;29;39266;40707
+53;Bretagne;56;14;Pluvigner;11;37356;38265
+53;Bretagne;56;15;Pontivy;15;42813;44476
+53;Bretagne;56;16;Questembert;16;35198;35993
+53;Bretagne;56;17;Quiberon;16;36698;37679
+53;Bretagne;56;18;Séné;10;39017;39901
+53;Bretagne;56;19;Vannes-1;1;32453;33769
+53;Bretagne;56;20;Vannes-2;10;39694;40946
+53;Bretagne;56;21;Vannes-3;6;34625;35508
+44;Grand Est;57;01;Algrange;16;41198;41756
+44;Grand Est;57;02;Bitche;46;33840;34681
+44;Grand Est;57;03;Boulay-Moselle;31;32703;33225
+44;Grand Est;57;04;Bouzonville;54;34117;34770
+44;Grand Est;57;05;Les Coteaux de Moselle;27;35462;36257
+44;Grand Est;57;06;Fameck;5;41063;41479
+44;Grand Est;57;07;Faulquemont;61;39593;40358
+44;Grand Est;57;08;Forbach;7;39903;40466
+44;Grand Est;57;09;Freyming-Merlebach;11;31541;31932
+44;Grand Est;57;10;Hayange;9;41045;41502
+44;Grand Est;57;11;Metz-1;1;37634;38199
+44;Grand Est;57;12;Metz-2;1;40543;41267
+44;Grand Est;57;13;Metz-3;1;40312;40869
+44;Grand Est;57;14;Metzervisse;27;38102;38753
+44;Grand Est;57;15;Montigny-lès-Metz;6;45155;45989
+44;Grand Est;57;16;Le Pays Messin;49;41297;42387
+44;Grand Est;57;17;Phalsbourg;56;32586;33459
+44;Grand Est;57;18;Rombas;14;45395;45886
+44;Grand Est;57;19;Saint-Avold;10;38824;39593
+44;Grand Est;57;20;Sarralbe;48;33251;33912
+44;Grand Est;57;21;Sarrebourg;46;30424;31134
+44;Grand Est;57;22;Sarreguemines;20;44330;45303
+44;Grand Est;57;23;Le Saulnois;135;29962;30982
+44;Grand Est;57;24;Le Sillon Mosellan;7;45381;45971
+44;Grand Est;57;25;Stiring-Wendel;14;36861;37444
+44;Grand Est;57;26;Thionville;2;46365;47180
+44;Grand Est;57;27;Yutz;24;49656;50573
+27;Bourgogne-Franche-Comté;58;01;La Charité-sur-Loire;28;14282;14490
+27;Bourgogne-Franche-Comté;58;02;Château-Chinon;40;12396;12945
+27;Bourgogne-Franche-Comté;58;03;Clamecy;46;13501;14054
+27;Bourgogne-Franche-Comté;58;04;Corbigny;45;10084;10425
+27;Bourgogne-Franche-Comté;58;05;Cosne-Cours-sur-Loire;7;13825;14128
+27;Bourgogne-Franche-Comté;58;06;Decize;9;10716;11001
+27;Bourgogne-Franche-Comté;58;07;Fourchambault;4;12358;12667
+27;Bourgogne-Franche-Comté;58;08;Guérigny;32;14081;14410
+27;Bourgogne-Franche-Comté;58;09;Imphy;9;9924;10091
+27;Bourgogne-Franche-Comté;58;10;Luzy;32;12023;12218
+27;Bourgogne-Franche-Comté;58;11;Nevers-1;2;11366;11827
+27;Bourgogne-Franche-Comté;58;12;Nevers-2;4;11222;11434
+27;Bourgogne-Franche-Comté;58;13;Nevers-3;4;11408;11785
+27;Bourgogne-Franche-Comté;58;14;Nevers-4;1;10176;10569
+27;Bourgogne-Franche-Comté;58;15;Pouilly-sur-Loire;29;14509;14803
+27;Bourgogne-Franche-Comté;58;16;Saint-Pierre-le-Moûtier;17;10055;10227
+27;Bourgogne-Franche-Comté;58;17;Varennes-Vauzelles;3;12526;12786
+32;Hauts-de-France;59;01;Aniche;26;59900;60447
+32;Hauts-de-France;59;02;Annœullin;24;77916;78776
+32;Hauts-de-France;59;03;Anzin;6;51892;52181
+32;Hauts-de-France;59;04;Armentières;11;66027;66779
+32;Hauts-de-France;59;05;Aulnoye-Aymeries;39;51490;52279
+32;Hauts-de-France;59;06;Aulnoy-lez-Valenciennes;20;53613;54157
+32;Hauts-de-France;59;07;Avesnes-sur-Helpe;52;58761;59702
+32;Hauts-de-France;59;08;Bailleul;23;52737;53673
+32;Hauts-de-France;59;09;Cambrai;27;56452;57445
+32;Hauts-de-France;59;10;Le Cateau-Cambrésis;56;52418;53210
+32;Hauts-de-France;59;11;Caudry;33;51338;51996
+32;Hauts-de-France;59;12;Coudekerque-Branche;9;49277;50061
+32;Hauts-de-France;59;13;Croix;5;75839;76679
+32;Hauts-de-France;59;14;Denain;18;69793;70247
+32;Hauts-de-France;59;15;Douai;7;62170;63327
+32;Hauts-de-France;59;16;Dunkerque-1;1;50678;51146
+32;Hauts-de-France;59;17;Dunkerque-2;5;49726;50781
+32;Hauts-de-France;59;18;Faches-Thumesnil;12;78007;78732
+32;Hauts-de-France;59;19;Fourmies;46;53291;54067
+32;Hauts-de-France;59;20;Grande-Synthe;14;59175;59874
+32;Hauts-de-France;59;21;Hazebrouck;16;58566;59545
+32;Hauts-de-France;59;22;Lambersart;8;70264;71164
+32;Hauts-de-France;59;23;Lille-1;5;75036;75685
+32;Hauts-de-France;59;24;Lille-2;4;68444;69568
+32;Hauts-de-France;59;25;Lille-3;2;71767;72237
+32;Hauts-de-France;59;26;Lille-4;3;69680;70217
+32;Hauts-de-France;59;27;Lille-5;1;74043;74728
+32;Hauts-de-France;59;28;Lille-6;10;78548;79257
+32;Hauts-de-France;59;29;Marly;17;63517;64025
+32;Hauts-de-France;59;30;Maubeuge;14;64169;64779
+32;Hauts-de-France;59;31;Orchies;16;54194;54906
+32;Hauts-de-France;59;32;Roubaix-1;1;76149;76461
+32;Hauts-de-France;59;33;Roubaix-2;3;72955;73361
+32;Hauts-de-France;59;34;Saint-Amand-les-Eaux;19;57944;58505
+32;Hauts-de-France;59;35;Sin-le-Noble;15;68828;69630
+32;Hauts-de-France;59;36;Templeuve;32;79790;81614
+32;Hauts-de-France;59;37;Tourcoing-1;4;66724;67134
+32;Hauts-de-France;59;38;Tourcoing-2;1;76421;77011
+32;Hauts-de-France;59;39;Valenciennes;2;54505;55112
+32;Hauts-de-France;59;40;Villeneuve-d'Ascq;5;72315;73096
+32;Hauts-de-France;59;41;Wormhout;45;53987;55102
+32;Hauts-de-France;60;01;Beauvais-1;8;41163;42033
+32;Hauts-de-France;60;02;Beauvais-2;26;46767;48086
+32;Hauts-de-France;60;03;Chantilly;10;42060;43282
+32;Hauts-de-France;60;04;Chaumont-en-Vexin;64;46498;47425
+32;Hauts-de-France;60;05;Clermont;20;39085;39919
+32;Hauts-de-France;60;06;Compiègne-1;20;41827;42908
+32;Hauts-de-France;60;07;Compiègne-2;17;47188;48580
+32;Hauts-de-France;60;08;Creil;2;40876;41250
+32;Hauts-de-France;60;09;Crépy-en-Valois;25;34419;35138
+32;Hauts-de-France;60;10;Estrées-Saint-Denis;71;42972;43879
+32;Hauts-de-France;60;11;Grandvilliers;100;40285;41023
+32;Hauts-de-France;60;12;Méru;14;47313;47939
+32;Hauts-de-France;60;13;Montataire;15;36881;37470
+32;Hauts-de-France;60;14;Mouy;35;37317;38043
+32;Hauts-de-France;60;15;Nanteuil-le-Haudouin;46;32597;33251
+32;Hauts-de-France;60;16;Nogent-sur-Oise;6;38211;38789
+32;Hauts-de-France;60;17;Noyon;42;32593;33279
+32;Hauts-de-France;60;18;Pont-Sainte-Maxence;22;31980;32563
+32;Hauts-de-France;60;19;Saint-Just-en-Chaussée;84;44246;45154
+32;Hauts-de-France;60;20;Senlis;14;32440;33629
+32;Hauts-de-France;60;21;Thourotte;40;32701;33518
+28;Normandie;61;01;L'Aigle;7;12616;12998
+28;Normandie;61;02;Alençon-1;2;16055;16659
+28;Normandie;61;03;Alençon-2;2;14461;14757
+28;Normandie;61;04;Argentan-1;15;13035;13416
+28;Normandie;61;05;Argentan-2;21;13711;14061
+28;Normandie;61;06;Athis-Val de Rouvre;30;15046;15614
+28;Normandie;61;07;Bagnoles de l’Orne Normandie;12;13162;13480
+28;Normandie;61;08;Bretoncelles;12;11268;11529
+28;Normandie;61;09;Ceton;18;12692;12984
+28;Normandie;61;10;Damigny;16;13649;13971
+28;Normandie;61;11;Domfront en Poiraie;13;14904;15260
+28;Normandie;61;12;La Ferté Macé;13;14623;15231
+28;Normandie;61;13;Flers-1;13;15616;15989
+28;Normandie;61;14;Flers-2;7;15119;15560
+28;Normandie;61;15;Magny-le-Désert;35;12740;12992
+28;Normandie;61;16;Mortagne-au-Perche;33;13575;14128
+28;Normandie;61;17;Écouves;37;10943;11204
+28;Normandie;61;18;Rai;26;12302;12628
+28;Normandie;61;19;Sées;21;11169;11771
+28;Normandie;61;20;Tourouvre au Perche;23;12807;13061
+28;Normandie;61;21;Vimoutiers;32;10449;10715
+32;Hauts-de-France;62;01;Aire-sur-la-Lys;17;29504;30026
+32;Hauts-de-France;62;02;Arras-1;13;36062;36688
+32;Hauts-de-France;62;03;Arras-2;12;36242;37039
+32;Hauts-de-France;62;04;Arras-3;16;32148;32683
+32;Hauts-de-France;62;05;Auchel;9;35594;35801
+32;Hauts-de-France;62;06;Auxi-le-Château;84;34413;35014
+32;Hauts-de-France;62;07;Avesnes-le-Comte;108;38396;39517
+32;Hauts-de-France;62;08;Avion;4;39090;39361
+32;Hauts-de-France;62;09;Bapaume;75;36087;36913
+32;Hauts-de-France;62;10;Berck;31;34979;35888
+32;Hauts-de-France;62;11;Béthune;7;41653;42148
+32;Hauts-de-France;62;12;Beuvry;13;40455;41166
+32;Hauts-de-France;62;13;Boulogne-sur-Mer-1;7;35284;35780
+32;Hauts-de-France;62;14;Boulogne-sur-Mer-2;5;39843;40433
+32;Hauts-de-France;62;15;Brebières;33;32490;32920
+32;Hauts-de-France;62;16;Bruay-la-Buissière;12;35552;36069
+32;Hauts-de-France;62;17;Bully-les-Mines;12;44559;45032
+32;Hauts-de-France;62;18;Calais-1;11;36583;37105
+32;Hauts-de-France;62;19;Calais-2;26;38620;39221
+32;Hauts-de-France;62;20;Calais-3;1;43428;43753
+32;Hauts-de-France;62;21;Carvin;3;36432;36671
+32;Hauts-de-France;62;22;Desvres;52;45550;46491
+32;Hauts-de-France;62;23;Douvrin;14;41921;42286
+32;Hauts-de-France;62;24;Étaples;15;30961;31654
+32;Hauts-de-France;62;25;Fruges;52;31436;32351
+32;Hauts-de-France;62;26;Harnes;6;43244;43508
+32;Hauts-de-France;62;27;Hénin-Beaumont-1;4;35307;35574
+32;Hauts-de-France;62;28;Hénin-Beaumont-2;6;45462;45874
+32;Hauts-de-France;62;29;Lens;3;41204;41468
+32;Hauts-de-France;62;30;Liévin;4;39340;39858
+32;Hauts-de-France;62;31;Lillers;22;38960;39497
+32;Hauts-de-France;62;32;Longuenesse;7;32582;33486
+32;Hauts-de-France;62;33;Lumbres;60;32532;33231
+32;Hauts-de-France;62;34;Marck;16;38346;38865
+32;Hauts-de-France;62;35;Nœux-les-Mines;13;41534;41898
+32;Hauts-de-France;62;36;Outreau;11;36965;37531
+32;Hauts-de-France;62;37;Saint-Omer;16;35882;36945
+32;Hauts-de-France;62;38;Saint-Pol-sur-Ternoise;87;33043;33681
+32;Hauts-de-France;62;39;Wingles;9;43595;43874
+84;Auvergne-Rhône-Alpes;63;01;Aigueperse;24;21970;22338
+84;Auvergne-Rhône-Alpes;63;02;Ambert;30;18025;18549
+84;Auvergne-Rhône-Alpes;63;03;Aubière;3;21400;21784
+84;Auvergne-Rhône-Alpes;63;04;Beaumont;3;20687;21148
+84;Auvergne-Rhône-Alpes;63;05;Billom;23;20970;21375
+84;Auvergne-Rhône-Alpes;63;06;Brassac-les-Mines;57;23473;24060
+84;Auvergne-Rhône-Alpes;63;07;Cébazat;5;19349;19646
+84;Auvergne-Rhône-Alpes;63;08;Chamalières;2;21635;22326
+84;Auvergne-Rhône-Alpes;63;09;Châtel-Guyon;8;23599;24082
+84;Auvergne-Rhône-Alpes;63;10;Clermont-Ferrand-1;1;22359;22494
+84;Auvergne-Rhône-Alpes;63;11;Clermont-Ferrand-2;1;25004;25457
+84;Auvergne-Rhône-Alpes;63;12;Clermont-Ferrand-3;1;24810;25082
+84;Auvergne-Rhône-Alpes;63;13;Clermont-Ferrand-4;1;22324;22616
+84;Auvergne-Rhône-Alpes;63;14;Clermont-Ferrand-5;1;27279;27881
+84;Auvergne-Rhône-Alpes;63;15;Clermont-Ferrand-6;1;26089;27066
+84;Auvergne-Rhône-Alpes;63;16;Cournon-d'Auvergne;2;25832;26257
+84;Auvergne-Rhône-Alpes;63;17;Gerzat;4;17734;17909
+84;Auvergne-Rhône-Alpes;63;18;Issoire;10;21599;22152
+84;Auvergne-Rhône-Alpes;63;19;Lezoux;14;19212;19516
+84;Auvergne-Rhône-Alpes;63;20;Maringues;20;18073;18365
+84;Auvergne-Rhône-Alpes;63;21;Les Martres-de-Veyre;11;22238;22628
+84;Auvergne-Rhône-Alpes;63;22;Les Monts du Livradois;38;17619;18119
+84;Auvergne-Rhône-Alpes;63;23;Orcines;23;17972;18586
+84;Auvergne-Rhône-Alpes;63;24;Pont-du-Château;3;24294;25110
+84;Auvergne-Rhône-Alpes;63;25;Riom;5;24208;25051
+84;Auvergne-Rhône-Alpes;63;26;Saint-Éloy-les-Mines;35;15990;16505
+84;Auvergne-Rhône-Alpes;63;27;Saint-Georges-de-Mons;28;19023;19375
+84;Auvergne-Rhône-Alpes;63;28;Saint-Ours;40;16865;17337
+84;Auvergne-Rhône-Alpes;63;29;Le Sancy;43;19275;19709
+84;Auvergne-Rhône-Alpes;63;30;Thiers;13;22509;23092
+84;Auvergne-Rhône-Alpes;63;31;Vic-le-Comte;19;20736;21130
+75;Nouvelle-Aquitaine;64;01;Anglet;1;24182;24923
+75;Nouvelle-Aquitaine;64;02;Artix et Pays de Soubestre;55;27689;28401
+75;Nouvelle-Aquitaine;64;03;Baïgura et Mondarrain;10;25141;25768
+75;Nouvelle-Aquitaine;64;04;Bayonne-1;2;21471;22038
+75;Nouvelle-Aquitaine;64;05;Bayonne-2;2;28355;28766
+75;Nouvelle-Aquitaine;64;06;Bayonne-3;1;26232;26973
+75;Nouvelle-Aquitaine;64;07;Biarritz;1;25787;26508
+75;Nouvelle-Aquitaine;64;08;Billère et Coteaux de Jurançon;5;22397;22934
+75;Nouvelle-Aquitaine;64;09;Le Cœur de Béarn;47;26844;27549
+75;Nouvelle-Aquitaine;64;10;Hendaye-Côte Basque-Sud;3;28613;29263
+75;Nouvelle-Aquitaine;64;11;Lescar, Gave et Terres du Pont-Long;7;30210;31042
+75;Nouvelle-Aquitaine;64;12;Montagne Basque;66;25159;26439
+75;Nouvelle-Aquitaine;64;13;Nive-Adour;10;27577;28195
+75;Nouvelle-Aquitaine;64;14;Oloron-Sainte-Marie-1;33;19891;20661
+75;Nouvelle-Aquitaine;64;15;Oloron-Sainte-Marie-2;34;21853;22451
+75;Nouvelle-Aquitaine;64;16;Orthez et Terres des Gaves et du Sel;40;26709;27811
+75;Nouvelle-Aquitaine;64;17;Ouzom, Gave et Rives du Neez;18;22093;22741
+75;Nouvelle-Aquitaine;64;18;Pau-1;1;25736;26118
+75;Nouvelle-Aquitaine;64;19;Pau-2;2;23877;24287
+75;Nouvelle-Aquitaine;64;20;Pau-3;3;20282;21024
+75;Nouvelle-Aquitaine;64;21;Pau-4;2;20673;21044
+75;Nouvelle-Aquitaine;64;22;Pays de Bidache, Amikuze et Ostibarre;52;21459;21980
+75;Nouvelle-Aquitaine;64;23;Pays de Morlaàs et du Montanérès;44;23676;24396
+75;Nouvelle-Aquitaine;64;24;Saint-Jean-de-Luz;4;28708;29484
+75;Nouvelle-Aquitaine;64;25;Terres des Luys et Coteaux du Vic-Bilh;72;26406;27232
+75;Nouvelle-Aquitaine;64;26;Ustaritz-Vallées de Nive et Nivelle;9;32511;33350
+75;Nouvelle-Aquitaine;64;27;Vallées de l'Ousse et du Lagoin;29;29090;30040
+76;Occitanie;65;01;Aureilhan;3;16015;16399
+76;Occitanie;65;02;Bordères-sur-l'Echez;7;14472;14843
+76;Occitanie;65;03;Les Coteaux;77;11865;12342
+76;Occitanie;65;04;La Haute-Bigorre;14;14764;15272
+76;Occitanie;65;05;Lourdes-1;12;11544;11825
+76;Occitanie;65;06;Lourdes-2;28;10482;10683
+76;Occitanie;65;07;Moyen Adour;15;15008;15404
+76;Occitanie;65;08;Neste, Aure et Louron;61;12337;12639
+76;Occitanie;65;09;Ossun;17;13211;13481
+76;Occitanie;65;10;Tarbes-1;1;13901;14157
+76;Occitanie;65;11;Tarbes-2;1;14145;14306
+76;Occitanie;65;12;Tarbes-3;1;14712;15358
+76;Occitanie;65;13;Val d'Adour-Rustan-Madiranais;43;11906;12176
+76;Occitanie;65;14;La Vallée de l'Arros et des Baïses;70;12175;12449
+76;Occitanie;65;15;La Vallée de la Barousse;52;15356;15759
+76;Occitanie;65;16;La Vallée des Gaves;48;15501;16029
+76;Occitanie;65;17;Vic-en-Bigorre;22;12173;12587
+76;Occitanie;66;01;Les Aspres;22;32241;32758
+76;Occitanie;66;02;Le Canigou;41;21075;21411
+76;Occitanie;66;03;La Côte Sableuse;4;31672;32221
+76;Occitanie;66;04;La Côte Salanquaise;6;37198;37589
+76;Occitanie;66;05;La Côte Vermeille;7;29282;29825
+76;Occitanie;66;06;Perpignan-1;1;28886;29167
+76;Occitanie;66;07;Perpignan-2;4;30301;30784
+76;Occitanie;66;08;Perpignan-3;2;24202;24615
+76;Occitanie;66;09;Perpignan-4;1;23864;24153
+76;Occitanie;66;10;Perpignan-5;2;27377;27703
+76;Occitanie;66;11;Perpignan-6;2;24046;24329
+76;Occitanie;66;12;La Plaine d'Illibéris;9;32011;32538
+76;Occitanie;66;13;Les Pyrénées catalanes;62;26958;28041
+76;Occitanie;66;14;Le Ribéral;7;24686;25067
+76;Occitanie;66;15;La Vallée de l'Agly;38;29016;29479
+76;Occitanie;66;16;La Vallée de la Têt;10;26818;27233
+76;Occitanie;66;17;Vallespir-Albères;13;30346;30940
+44;Grand Est;67;01;Bischwiller;21;52541;53138
+44;Grand Est;67;02;Bouxwiller;53;50131;50908
+44;Grand Est;67;03;Brumath;22;54341;55020
+44;Grand Est;67;04;Erstein;28;48137;48906
+44;Grand Est;67;05;Haguenau;14;49961;50723
+44;Grand Est;67;06;Hœnheim;10;52184;52696
+44;Grand Est;67;07;Illkirch-Graffenstaden;4;49310;50225
+44;Grand Est;67;08;Ingwiller;75;43710;44463
+44;Grand Est;67;09;Lingolsheim;13;52221;52754
+44;Grand Est;67;10;Molsheim;31;55883;56794
+44;Grand Est;67;11;Mutzig;51;46311;47185
+44;Grand Est;67;12;Obernai;25;41863;43027
+44;Grand Est;67;13;Reichshoffen;43;48848;49823
+44;Grand Est;67;14;Saverne;49;49489;50400
+44;Grand Est;67;15;Schiltigheim;2;51133;51540
+44;Grand Est;67;16;Sélestat;29;56387;57249
+44;Grand Est;67;17;Strasbourg-1;1;48109;48488
+44;Grand Est;67;18;Strasbourg-2;1;44877;45184
+44;Grand Est;67;19;Strasbourg-3;1;50667;50893
+44;Grand Est;67;20;Strasbourg-4;1;43373;43949
+44;Grand Est;67;21;Strasbourg-5;1;40527;41196
+44;Grand Est;67;22;Strasbourg-6;1;59675;60396
+44;Grand Est;67;23;Wissembourg;44;50379;51267
+44;Grand Est;68;01;Altkirch;64;47597;48719
+44;Grand Est;68;02;Brunstatt;27;41859;42891
+44;Grand Est;68;03;Cernay;31;49671;50667
+44;Grand Est;68;04;Colmar-1;2;42972;43586
+44;Grand Est;68;05;Colmar-2;13;54380;55499
+44;Grand Est;68;06;Ensisheim;38;49513;50282
+44;Grand Est;68;07;Guebwiller;18;35677;36443
+44;Grand Est;68;08;Kingersheim;8;40744;41351
+44;Grand Est;68;09;Masevaux;59;38324;39117
+44;Grand Est;68;10;Mulhouse-1;1;39968;40448
+44;Grand Est;68;11;Mulhouse-2;1;41341;41720
+44;Grand Est;68;12;Mulhouse-3;2;41787;42348
+44;Grand Est;68;13;Rixheim;12;49118;50070
+44;Grand Est;68;14;Saint-Louis;21;57787;58762
+44;Grand Est;68;15;Sainte-Marie-aux-Mines;28;43921;44982
+44;Grand Est;68;16;Wintzenheim;35;49202;50708
+44;Grand Est;68;17;Wittenheim;9;43225;43796
+84;Auvergne-Rhône-Alpes;69;00;Métrople de Lyon;59;1411571;1428062
+84;Auvergne-Rhône-Alpes;69;01;Anse;15;39283;40238
+84;Auvergne-Rhône-Alpes;69;02;L'Arbresle;26;38059;39182
+84;Auvergne-Rhône-Alpes;69;03;Belleville-en-Beaujolais;27;36232;37079
+84;Auvergne-Rhône-Alpes;69;04;Val d'Oingt;23;29602;30340
+84;Auvergne-Rhône-Alpes;69;05;Brignais;6;40252;41002
+84;Auvergne-Rhône-Alpes;69;06;Genas;8;41700;42299
+84;Auvergne-Rhône-Alpes;69;07;Gleizé;15;32597;33487
+84;Auvergne-Rhône-Alpes;69;08;Mornant;19;42710;43628
+84;Auvergne-Rhône-Alpes;69;09;Saint-Symphorien-d'Ozon;11;38959;39577
+84;Auvergne-Rhône-Alpes;69;10;Tarare;18;28906;29592
+84;Auvergne-Rhône-Alpes;69;11;Thizy-les-Bourgs;21;26610;27236
+84;Auvergne-Rhône-Alpes;69;12;Vaugneray;18;32975;33815
+84;Auvergne-Rhône-Alpes;69;13;Villefranche-sur-Saône;1;36291;36710
+27;Bourgogne-Franche-Comté;70;01;Dampierre-sur-Salon;50;10806;11107
+27;Bourgogne-Franche-Comté;70;02;Gray;24;14118;14732
+27;Bourgogne-Franche-Comté;70;03;Héricourt-1;15;15659;15995
+27;Bourgogne-Franche-Comté;70;04;Héricourt-2;14;13418;13777
+27;Bourgogne-Franche-Comté;70;05;Jussey;65;11724;12001
+27;Bourgogne-Franche-Comté;70;06;Lure-1;21;13552;13794
+27;Bourgogne-Franche-Comté;70;07;Lure-2;22;12972;13239
+27;Bourgogne-Franche-Comté;70;08;Luxeuil-les-Bains;12;14140;14560
+27;Bourgogne-Franche-Comté;70;09;Marnay;50;15257;15556
+27;Bourgogne-Franche-Comté;70;10;Mélisey;33;10933;11148
+27;Bourgogne-Franche-Comté;70;11;Port-sur-Saône;46;14136;14407
+27;Bourgogne-Franche-Comté;70;12;Rioz;52;16499;16905
+27;Bourgogne-Franche-Comté;70;13;Saint-Loup-sur-Semouse;23;15211;15665
+27;Bourgogne-Franche-Comté;70;14;Scey-sur-Saône-et-Saint-Albin;44;12460;12698
+27;Bourgogne-Franche-Comté;70;15;Vesoul-1;12;16650;17098
+27;Bourgogne-Franche-Comté;70;16;Vesoul-2;13;15916;16667
+27;Bourgogne-Franche-Comté;70;17;Villersexel;47;11862;12189
+27;Bourgogne-Franche-Comté;71;01;Autun-1;28;18791;19501
+27;Bourgogne-Franche-Comté;71;02;Autun-2;27;16836;17774
+27;Bourgogne-Franche-Comté;71;03;Blanzy;17;18659;19062
+27;Bourgogne-Franche-Comté;71;04;Chagny;27;19695;20422
+27;Bourgogne-Franche-Comté;71;05;Chalon-sur-Saône-1;6;19602;20008
+27;Bourgogne-Franche-Comté;71;06;Chalon-sur-Saône-2;1;21040;21827
+27;Bourgogne-Franche-Comté;71;07;Chalon-sur-Saône-3;2;19262;19980
+27;Bourgogne-Franche-Comté;71;08;La Chapelle-de-Guinchay;32;23706;24361
+27;Bourgogne-Franche-Comté;71;09;Charolles;32;15217;15988
+27;Bourgogne-Franche-Comté;71;10;Chauffailles;39;19343;19819
+27;Bourgogne-Franche-Comté;71;11;Cluny;49;15915;16462
+27;Bourgogne-Franche-Comté;71;12;Le Creusot-1;3;16967;17234
+27;Bourgogne-Franche-Comté;71;13;Le Creusot-2;5;16016;16275
+27;Bourgogne-Franche-Comté;71;14;Cuiseaux;28;20348;20721
+27;Bourgogne-Franche-Comté;71;15;Digoin;15;18402;18846
+27;Bourgogne-Franche-Comté;71;16;Gergy;28;17486;17884
+27;Bourgogne-Franche-Comté;71;17;Givry;41;20060;20892
+27;Bourgogne-Franche-Comté;71;18;Gueugnon;20;14257;14622
+27;Bourgogne-Franche-Comté;71;19;Hurigny;28;22544;23313
+27;Bourgogne-Franche-Comté;71;20;Louhans;20;20870;21362
+27;Bourgogne-Franche-Comté;71;21;Mâcon-1;3;23943;24514
+27;Bourgogne-Franche-Comté;71;22;Mâcon-2;2;20423;20966
+27;Bourgogne-Franche-Comté;71;23;Montceau-les-Mines;2;18762;19092
+27;Bourgogne-Franche-Comté;71;24;Ouroux-sur-Saône;15;16455;16871
+27;Bourgogne-Franche-Comté;71;25;Paray-le-Monial;22;20323;21106
+27;Bourgogne-Franche-Comté;71;26;Pierre-de-Bresse;33;16416;16693
+27;Bourgogne-Franche-Comté;71;27;Saint-Rémy;9;22519;23075
+27;Bourgogne-Franche-Comté;71;28;Saint-Vallier;5;18107;18449
+27;Bourgogne-Franche-Comté;71;29;Tournus;31;19529;20187
+52;Pays de la Loire;72;01;Bonnétable;23;29841;30342
+52;Pays de la Loire;72;02;Changé;8;29358;30161
+52;Pays de la Loire;72;03;Château-du-Loir;24;23745;24441
+52;Pays de la Loire;72;04;Écommoy;10;28214;28667
+52;Pays de la Loire;72;05;La Ferté-Bernard;24;24774;25417
+52;Pays de la Loire;72;06;La Flèche;12;24978;26241
+52;Pays de la Loire;72;07;Loué;43;29017;29656
+52;Pays de la Loire;72;08;Le Lude;22;28071;28519
+52;Pays de la Loire;72;09;Mamers;44;26528;27495
+52;Pays de la Loire;72;10;Le Mans-1;2;22867;23527
+52;Pays de la Loire;72;11;Le Mans-2;5;25505;26029
+52;Pays de la Loire;72;12;Le Mans-3;1;29286;30161
+52;Pays de la Loire;72;13;Le Mans-4;2;29433;30011
+52;Pays de la Loire;72;14;Le Mans-5;1;24315;24855
+52;Pays de la Loire;72;15;Le Mans-6;2;28375;28716
+52;Pays de la Loire;72;16;Le Mans-7;7;26837;27197
+52;Pays de la Loire;72;17;Sablé-sur-Sarthe;16;27843;28666
+52;Pays de la Loire;72;18;Saint-Calais;36;26323;26953
+52;Pays de la Loire;72;19;Savigné-l'Évêque;15;23895;24266
+52;Pays de la Loire;72;20;Sillé-le-Guillaume;48;30165;30781
+52;Pays de la Loire;72;21;La Suze-sur-Sarthe;15;27042;27505
+84;Auvergne-Rhône-Alpes;73;01;Aix-les-Bains-1;10;28653;29327
+84;Auvergne-Rhône-Alpes;73;02;Aix-les-Bains-2;3;27635;28202
+84;Auvergne-Rhône-Alpes;73;03;Albertville-1;9;19600;20162
+84;Auvergne-Rhône-Alpes;73;04;Albertville-2;15;24209;24825
+84;Auvergne-Rhône-Alpes;73;05;Bourg-Saint-Maurice;12;25149;26049
+84;Auvergne-Rhône-Alpes;73;06;Bugey savoyard;30;20073;20469
+84;Auvergne-Rhône-Alpes;73;07;Chambéry-1;2;23041;23774
+84;Auvergne-Rhône-Alpes;73;08;Chambéry-2;2;22154;22754
+84;Auvergne-Rhône-Alpes;73;09;Chambéry-3;2;26130;26666
+84;Auvergne-Rhône-Alpes;73;10;Modane;16;14047;14653
+84;Auvergne-Rhône-Alpes;73;11;Montmélian;27;25010;25589
+84;Auvergne-Rhône-Alpes;73;12;La Motte-Servolex;8;27048;27986
+84;Auvergne-Rhône-Alpes;73;13;Moûtiers;18;25537;26606
+84;Auvergne-Rhône-Alpes;73;14;Le Pont-de-Beauvoisin;27;21192;21616
+84;Auvergne-Rhône-Alpes;73;15;La Ravoire;5;23786;24860
+84;Auvergne-Rhône-Alpes;73;16;Saint-Alban-Leysse;24;24528;25195
+84;Auvergne-Rhône-Alpes;73;17;Saint-Jean-de-Maurienne;26;21931;22608
+84;Auvergne-Rhône-Alpes;73;18;Saint-Pierre-d'Albigny;25;19228;19646
+84;Auvergne-Rhône-Alpes;73;19;Ugine;16;17483;18140
+84;Auvergne-Rhône-Alpes;74;01;Annecy-1;9;49917;51103
+84;Auvergne-Rhône-Alpes;74;02;Annecy-2;2;40719;42026
+84;Auvergne-Rhône-Alpes;74;03;Annecy-3;8;57433;59337
+84;Auvergne-Rhône-Alpes;74;04;Annemasse;3;51770;52352
+84;Auvergne-Rhône-Alpes;74;05;Bonneville;20;55670;57183
+84;Auvergne-Rhône-Alpes;74;06;Cluses;16;53217;54447
+84;Auvergne-Rhône-Alpes;74;07;Évian-les-Bains;33;50970;52362
+84;Auvergne-Rhône-Alpes;74;08;Faverges-Seythenex;23;40184;41471
+84;Auvergne-Rhône-Alpes;74;09;Gaillard;10;40415;41324
+84;Auvergne-Rhône-Alpes;74;10;Le Mont-Blanc;7;31065;32178
+84;Auvergne-Rhône-Alpes;74;11;La Roche-sur-Foron;27;54001;55537
+84;Auvergne-Rhône-Alpes;74;12;Rumilly;28;46339;47515
+84;Auvergne-Rhône-Alpes;74;13;Saint-Julien-en-Genevois;40;65763;67011
+84;Auvergne-Rhône-Alpes;74;14;Sallanches;9;32311;33342
+84;Auvergne-Rhône-Alpes;74;15;Sciez;25;50031;51058
+84;Auvergne-Rhône-Alpes;74;16;Annecy-4;10;54139;55631
+84;Auvergne-Rhône-Alpes;74;17;Thonon-les-Bains;12;52150;53750
+28;Normandie;76;01;Barentin;21;40760;41379
+28;Normandie;76;02;Bois-Guillaume;19;45566;46508
+28;Normandie;76;03;Bolbec;20;39028;39618
+28;Normandie;76;04;Canteleu;6;27728;28285
+28;Normandie;76;05;Caudebec-lès-Elbeuf;7;35789;36062
+28;Normandie;76;06;Darnétal;15;38387;38949
+28;Normandie;76;07;Dieppe-1;17;31660;32610
+28;Normandie;76;08;Dieppe-2;22;38304;39052
+28;Normandie;76;09;Elbeuf;6;30848;31262
+28;Normandie;76;10;Eu;40;34158;34849
+28;Normandie;76;11;Fécamp;35;38709;39382
+28;Normandie;76;12;Gournay-en-Bray;67;35859;36770
+28;Normandie;76;13;Le Grand-Quevilly;2;34656;35081
+28;Normandie;76;14;Le Havre-1;1;38316;38713
+28;Normandie;76;15;Le Havre-2;3;34331;34745
+28;Normandie;76;16;Le Havre-3;4;36846;37066
+28;Normandie;76;17;Le Havre-4;1;35094;35349
+28;Normandie;76;18;Le Havre-5;1;31984;32579
+28;Normandie;76;19;Le Havre-6;2;36079;36694
+28;Normandie;76;20;Luneray;72;35128;35806
+28;Normandie;76;21;Le Mesnil-Esnard;42;46040;47105
+28;Normandie;76;22;Mont-Saint-Aignan;2;30011;30461
+28;Normandie;76;23;Neufchâtel-en-Bray;69;33833;34728
+28;Normandie;76;24;Notre-Dame-de-Bondeville;21;42929;43454
+28;Normandie;76;25;Port-Jérôme-sur-Seine;21;30952;31531
+28;Normandie;76;26;Octeville-sur-Mer;31;36110;36827
+28;Normandie;76;27;Le Petit-Quevilly;2;29628;30086
+28;Normandie;76;28;Rouen-1;1;38916;39545
+28;Normandie;76;29;Rouen-2;1;35377;36021
+28;Normandie;76;30;Rouen-3;1;38028;38368
+28;Normandie;76;31;Saint-Étienne-du-Rouvray;2;33611;33850
+28;Normandie;76;32;Saint-Romain-de-Colbosc;38;33885;34509
+28;Normandie;76;33;Saint-Valery-en-Caux;71;35746;36568
+28;Normandie;76;34;Sotteville-lès-Rouen;2;28422;28724
+28;Normandie;76;35;Yvetot;53;42915;43996
+11;Île-de-France;77;01;Champs-sur-Marne;4;57993;58340
+11;Île-de-France;77;02;Chelles;1;55154;55448
+11;Île-de-France;77;03;Claye-Souilly;30;55347;55883
+11;Île-de-France;77;04;Combs-la-Ville;5;74060;74759
+11;Île-de-France;77;05;Coulommiers;50;64182;65146
+11;Île-de-France;77;06;La Ferté-sous-Jouarre;47;61906;62851
+11;Île-de-France;77;07;Fontainebleau;34;63614;65159
+11;Île-de-France;77;08;Fontenay-Trésigny;33;53180;53777
+11;Île-de-France;77;09;Lagny-sur-Marne;14;70736;71500
+11;Île-de-France;77;10;Meaux;1;55750;56229
+11;Île-de-France;77;11;Melun;9;64938;65663
+11;Île-de-France;77;12;Mitry-Mory;19;63350;63773
+11;Île-de-France;77;13;Montereau-Fault-Yonne;21;69165;70514
+11;Île-de-France;77;14;Nangis;46;60430;61167
+11;Île-de-France;77;15;Nemours;50;58779;59713
+11;Île-de-France;77;16;Ozoir-la-Ferrière;12;63036;63752
+11;Île-de-France;77;17;Pontault-Combault;3;68127;68449
+11;Île-de-France;77;18;Provins;81;57921;59355
+11;Île-de-France;77;19;Saint-Fargeau-Ponthierry;6;51030;51481
+11;Île-de-France;77;20;Savigny-le-Temple;6;71530;72142
+11;Île-de-France;77;21;Serris;24;72520;73346
+11;Île-de-France;77;22;Torcy;5;53289;53806
+11;Île-de-France;77;23;Villeparisis;6;55160;55476
+11;Île-de-France;78;01;Aubergenville;40;70910;72515
+11;Île-de-France;78;02;Bonnières-sur-Seine;69;59776;60716
+11;Île-de-France;78;03;Chatou;5;77993;79938
+11;Île-de-France;78;04;Le Chesnay;5;71684;73173
+11;Île-de-France;78;05;Conflans-Sainte-Honorine;4;63678;64361
+11;Île-de-France;78;06;Houilles;3;62970;63792
+11;Île-de-France;78;07;Limay;20;57071;57715
+11;Île-de-France;78;08;Mantes-la-Jolie;5;81105;81657
+11;Île-de-France;78;09;Maurepas;16;69942;71400
+11;Île-de-France;78;10;Montigny-le-Bretonneux;2;61753;62673
+11;Île-de-France;78;11;Les Mureaux;10;60003;60463
+11;Île-de-France;78;12;Plaisir;4;57244;57965
+11;Île-de-France;78;13;Poissy;3;77357;77920
+11;Île-de-France;78;14;Rambouillet;36;79127;80894
+11;Île-de-France;78;15;Saint-Cyr-l'École;6;61463;62672
+11;Île-de-France;78;16;Saint-Germain-en-Laye;6;75325;78041
+11;Île-de-France;78;17;Sartrouville;3;82420;83521
+11;Île-de-France;78;18;Trappes;3;64655;65092
+11;Île-de-France;78;19;Verneuil-sur-Seine;13;73374;75389
+11;Île-de-France;78;20;Versailles-1;1;64177;65869
+11;Île-de-France;78;21;Versailles-2;6;76180;77455
+75;Nouvelle-Aquitaine;79;01;Autize-Egray;26;22684;23125
+75;Nouvelle-Aquitaine;79;02;Bressuire;5;24165;25258
+75;Nouvelle-Aquitaine;79;03;Celles-sur-Belle;22;22956;23430
+75;Nouvelle-Aquitaine;79;04;Cerizay;18;26141;26711
+75;Nouvelle-Aquitaine;79;05;Frontenay-Rohan-Rohan;13;18562;19112
+75;Nouvelle-Aquitaine;79;06;La Gâtine;38;23455;24105
+75;Nouvelle-Aquitaine;79;07;Mauléon;10;23638;24218
+75;Nouvelle-Aquitaine;79;08;Melle;26;20543;21231
+75;Nouvelle-Aquitaine;79;09;Mignon-et-Boutonne;30;18712;19119
+75;Nouvelle-Aquitaine;79;10;Niort-1;1;20217;20769
+75;Nouvelle-Aquitaine;79;11;Niort-2;1;19041;19723
+75;Nouvelle-Aquitaine;79;12;Niort-3;1;19935;20535
+75;Nouvelle-Aquitaine;79;13;Parthenay;11;20514;21139
+75;Nouvelle-Aquitaine;79;14;La Plaine Niortaise;10;25719;26447
+75;Nouvelle-Aquitaine;79;15;Saint-Maixent-l'École;13;26156;26785
+75;Nouvelle-Aquitaine;79;16;Thouars;5;18387;18851
+75;Nouvelle-Aquitaine;79;17;Le Val de Thouet;28;24053;24592
+32;Hauts-de-France;80;01;Abbeville-1;24;24349;24943
+32;Hauts-de-France;80;02;Abbeville-2;25;24213;24568
+32;Hauts-de-France;80;03;Ailly-sur-Noye;52;21653;22120
+32;Hauts-de-France;80;04;Ailly-sur-Somme;44;24169;24456
+32;Hauts-de-France;80;05;Albert;65;28229;28664
+32;Hauts-de-France;80;06;Amiens-1;1;27756;27913
+32;Hauts-de-France;80;07;Amiens-2;11;22412;22729
+32;Hauts-de-France;80;08;Amiens-3;8;26683;26888
+32;Hauts-de-France;80;09;Amiens-4;7;26326;26769
+32;Hauts-de-France;80;10;Amiens-5;3;25182;25669
+32;Hauts-de-France;80;11;Amiens-6;6;27945;29257
+32;Hauts-de-France;80;12;Amiens-7;5;28281;28773
+32;Hauts-de-France;80;13;Corbie;40;24319;24629
+32;Hauts-de-France;80;14;Doullens;44;20233;20647
+32;Hauts-de-France;80;15;Flixecourt;24;20739;21043
+32;Hauts-de-France;80;16;Friville-Escarbotin;24;26328;26810
+32;Hauts-de-France;80;17;Gamaches;36;23263;23697
+32;Hauts-de-France;80;18;Ham;63;28824;29280
+32;Hauts-de-France;80;19;Moreuil;41;21639;21887
+32;Hauts-de-France;80;20;Péronne;60;27052;27595
+32;Hauts-de-France;80;21;Poix-de-Picardie;79;20627;21018
+32;Hauts-de-France;80;22;Roye;62;25510;25868
+32;Hauts-de-France;80;23;Rue;55;24827;25312
+76;Occitanie;81;01;Albi-1;1;15988;16739
+76;Occitanie;81;02;Albi-2;6;19076;19638
+76;Occitanie;81;03;Albi-3;9;18657;19207
+76;Occitanie;81;04;Albi-4;3;18695;19030
+76;Occitanie;81;05;Carmaux-1 Le Ségala;33;17585;17899
+76;Occitanie;81;06;Carmaux-2 Vallée du Cérou;40;18115;18615
+76;Occitanie;81;07;Castres-1;1;17828;18360
+76;Occitanie;81;08;Castres-2;7;15288;15859
+76;Occitanie;81;09;Castres-3;2;15118;15611
+76;Occitanie;81;10;Les Deux Rives;18;14639;15019
+76;Occitanie;81;11;Gaillac;3;17727;18115
+76;Occitanie;81;12;Graulhet;7;17456;17777
+76;Occitanie;81;13;Le Haut Dadou;25;17545;17866
+76;Occitanie;81;14;Les Hautes Terres d'Oc;24;12846;13167
+76;Occitanie;81;15;Lavaur Cocagne;23;18057;18688
+76;Occitanie;81;16;Mazamet-1;9;17257;17617
+76;Occitanie;81;17;Mazamet-2 Vallée du Thoré;12;16798;17453
+76;Occitanie;81;18;La Montagne noire;15;15384;15853
+76;Occitanie;81;19;Le Pastel;15;17425;17815
+76;Occitanie;81;20;Plaine de l'Agoût;27;16055;16487
+76;Occitanie;81;21;Les Portes du Tarn;10;17814;18292
+76;Occitanie;81;22;Saint-Juéry;6;15072;15411
+76;Occitanie;81;23;Vignobles et Bastides;25;19419;19825
+76;Occitanie;82;01;Aveyron-Lère;6;19624;20052
+76;Occitanie;82;02;Beaumont-de-Lomagne;32;13628;14060
+76;Occitanie;82;03;Castelsarrasin;6;21270;21715
+76;Occitanie;82;04;Garonne-Lomagne-Brulhois;29;13474;13721
+76;Occitanie;82;05;Moissac;3;14665;15010
+76;Occitanie;82;06;Montauban-1;1;19963;20373
+76;Occitanie;82;07;Montauban-2;1;20019;20633
+76;Occitanie;82;08;Montauban-3;1;21390;21826
+76;Occitanie;82;09;Montech;9;21545;21965
+76;Occitanie;82;10;Pays de Serres Sud-Quercy;24;13022;13342
+76;Occitanie;82;11;Quercy-Aveyron;15;14883;15187
+76;Occitanie;82;12;Quercy-Rouergue;25;13647;14035
+76;Occitanie;82;13;Tarn-Tescou-Quercy vert;15;19500;19899
+76;Occitanie;82;14;Valence;17;13341;13670
+76;Occitanie;82;15;Verdun-sur-Garonne;13;20698;20993
+93;Provence-Alpes-Côte d'Azur;83;01;Brignoles;12;40460;41262
+93;Provence-Alpes-Côte d'Azur;83;02;La Crau;6;52002;52837
+93;Provence-Alpes-Côte d'Azur;83;03;Draguignan;2;45380;46425
+93;Provence-Alpes-Côte d'Azur;83;04;Flayosc;34;33680;34327
+93;Provence-Alpes-Côte d'Azur;83;05;Fréjus;1;43030;43641
+93;Provence-Alpes-Côte d'Azur;83;06;La Garde;3;45300;45925
+93;Provence-Alpes-Côte d'Azur;83;07;Garéoult;12;39674;40294
+93;Provence-Alpes-Côte d'Azur;83;08;Hyères;1;47048;47943
+93;Provence-Alpes-Côte d'Azur;83;09;Le Luc;11;39747;40358
+93;Provence-Alpes-Côte d'Azur;83;10;Ollioules;4;41574;42294
+93;Provence-Alpes-Côte d'Azur;83;11;Roquebrune-sur-Argens;11;51265;52075
+93;Provence-Alpes-Côte d'Azur;83;12;Saint-Cyr-sur-Mer;9;46825;47620
+93;Provence-Alpes-Côte d'Azur;83;13;Saint-Maximin-la-Sainte-Baume;19;51396;52506
+93;Provence-Alpes-Côte d'Azur;83;14;Saint-Raphaël;3;50239;51146
+93;Provence-Alpes-Côte d'Azur;83;15;Sainte-Maxime;10;54775;55730
+93;Provence-Alpes-Côte d'Azur;83;16;La Seyne-sur-Mer-1;1;53151;53722
+93;Provence-Alpes-Côte d'Azur;83;17;La Seyne-sur-Mer-2;3;50523;51344
+93;Provence-Alpes-Côte d'Azur;83;18;Solliès-Pont;6;44040;44665
+93;Provence-Alpes-Côte d'Azur;83;19;Toulon-1;1;51943;52307
+93;Provence-Alpes-Côte d'Azur;83;20;Toulon-2;1;45879;46286
+93;Provence-Alpes-Côte d'Azur;83;21;Toulon-3;3;55039;55818
+93;Provence-Alpes-Côte d'Azur;83;22;Toulon-4;1;53933;54597
+93;Provence-Alpes-Côte d'Azur;83;23;Vidauban;5;39808;40700
+93;Provence-Alpes-Côte d'Azur;84;01;Apt;27;31161;31788
+93;Provence-Alpes-Côte d'Azur;84;02;Avignon-1;1;30434;30846
+93;Provence-Alpes-Côte d'Azur;84;03;Avignon-2;1;32162;32924
+93;Provence-Alpes-Côte d'Azur;84;04;Avignon-3;2;37333;37967
+93;Provence-Alpes-Côte d'Azur;84;05;Bollène;9;31275;31895
+93;Provence-Alpes-Côte d'Azur;84;06;Carpentras;3;37534;38396
+93;Provence-Alpes-Côte d'Azur;84;07;Cavaillon;2;31150;31661
+93;Provence-Alpes-Côte d'Azur;84;08;Cheval-Blanc;14;31525;32124
+93;Provence-Alpes-Côte d'Azur;84;09;L'Isle-sur-la-Sorgue;5;33828;34605
+93;Provence-Alpes-Côte d'Azur;84;10;Monteux;7;36464;37052
+93;Provence-Alpes-Côte d'Azur;84;11;Orange;3;36817;37624
+93;Provence-Alpes-Côte d'Azur;84;12;Pernes-les-Fontaines;21;34521;35342
+93;Provence-Alpes-Côte d'Azur;84;13;Pertuis;15;39729;40580
+93;Provence-Alpes-Côte d'Azur;84;14;Le Pontet;5;37885;38593
+93;Provence-Alpes-Côte d'Azur;84;15;Sorgues;5;37759;38238
+93;Provence-Alpes-Côte d'Azur;84;16;Vaison-la-Romaine;29;28247;28934
+93;Provence-Alpes-Côte d'Azur;84;17;Valréas;4;13645;14044
+52;Pays de la Loire;85;01;Aizenay;11;47959;48921
+52;Pays de la Loire;85;02;Challans;15;48071;49261
+52;Pays de la Loire;85;03;Chantonnay;16;44060;45333
+52;Pays de la Loire;85;04;La Châtaigneraie;39;31247;31984
+52;Pays de la Loire;85;05;Fontenay-le-Comte;28;43100;44535
+52;Pays de la Loire;85;06;Les Herbiers;14;44402;45698
+52;Pays de la Loire;85;07;L'île-d'Yeu;1;4850;4988
+52;Pays de la Loire;85;08;Luçon;21;32227;33230
+52;Pays de la Loire;85;09;Mareuil-sur-Lay-Dissais;27;33443;34188
+52;Pays de la Loire;85;10;Montaigu;13;47272;48476
+52;Pays de la Loire;85;11;Mortagne-sur-Sèvre;15;39722;40963
+52;Pays de la Loire;85;12;La Roche-sur-Yon-1;5;42308;44602
+52;Pays de la Loire;85;13;La Roche-sur-Yon-2;4;42736;44070
+52;Pays de la Loire;85;14;Les Sables-d'Olonne;1;45030;46463
+52;Pays de la Loire;85;15;Saint-Hilaire-de-Riez;13;48155;49139
+52;Pays de la Loire;85;16;Saint-Jean-de-Monts;14;41333;42227
+52;Pays de la Loire;85;17;Talmont-Saint-Hilaire;22;49527;50325
+75;Nouvelle-Aquitaine;86;01;Chasseneuil-du-Poitou;13;22940;23340
+75;Nouvelle-Aquitaine;86;02;Châtellerault-1;8;25539;26144
+75;Nouvelle-Aquitaine;86;03;Châtellerault-2;21;25265;25814
+75;Nouvelle-Aquitaine;86;04;Châtellerault-3;10;21512;21990
+75;Nouvelle-Aquitaine;86;05;Chauvigny;15;21682;22102
+75;Nouvelle-Aquitaine;86;06;Civray;30;18220;18680
+75;Nouvelle-Aquitaine;86;07;Jaunay-Marigny;6;24777;25281
+75;Nouvelle-Aquitaine;86;08;Loudun;49;26575;27366
+75;Nouvelle-Aquitaine;86;09;Lusignan;15;19219;19784
+75;Nouvelle-Aquitaine;86;10;Lussac-les-Châteaux;25;18674;19108
+75;Nouvelle-Aquitaine;86;11;Migné-Auxances;15;25692;26149
+75;Nouvelle-Aquitaine;86;12;Montmorillon;26;17817;18531
+75;Nouvelle-Aquitaine;86;13;Poitiers-1;4;24067;24691
+75;Nouvelle-Aquitaine;86;14;Poitiers-2;2;27011;27957
+75;Nouvelle-Aquitaine;86;15;Poitiers-3;1;26594;27180
+75;Nouvelle-Aquitaine;86;16;Poitiers-4;2;21425;21906
+75;Nouvelle-Aquitaine;86;17;Poitiers-5;3;22473;22892
+75;Nouvelle-Aquitaine;86;18;Vivonne;16;26879;27321
+75;Nouvelle-Aquitaine;86;19;Vouneuil-sous-Biard;11;22074;22513
+75;Nouvelle-Aquitaine;87;01;Aixe-sur-Vienne;10;21098;21587
+75;Nouvelle-Aquitaine;87;02;Ambazac;15;17690;17994
+75;Nouvelle-Aquitaine;87;03;Bellac;22;16981;17307
+75;Nouvelle-Aquitaine;87;04;Châteauponsac;31;16318;16743
+75;Nouvelle-Aquitaine;87;05;Condat-sur-Vienne;12;19208;19529
+75;Nouvelle-Aquitaine;87;06;Couzeix;7;20473;20768
+75;Nouvelle-Aquitaine;87;07;Eymoutiers;32;19423;19739
+75;Nouvelle-Aquitaine;87;08;Limoges-1;1;18921;19193
+75;Nouvelle-Aquitaine;87;09;Limoges-2;1;15366;15513
+75;Nouvelle-Aquitaine;87;10;Limoges-3;1;16567;16747
+75;Nouvelle-Aquitaine;87;11;Limoges-4;1;16117;16265
+75;Nouvelle-Aquitaine;87;12;Limoges-5;3;18573;19273
+75;Nouvelle-Aquitaine;87;13;Limoges-6;1;17593;17943
+75;Nouvelle-Aquitaine;87;14;Limoges-7;1;13825;14009
+75;Nouvelle-Aquitaine;87;15;Limoges-8;1;15771;16096
+75;Nouvelle-Aquitaine;87;16;Limoges-9;2;16621;16855
+75;Nouvelle-Aquitaine;87;17;Panazol;2;17018;17308
+75;Nouvelle-Aquitaine;87;18;Rochechouart;22;17144;17380
+75;Nouvelle-Aquitaine;87;19;Saint-Junien;8;20519;20914
+75;Nouvelle-Aquitaine;87;20;Saint-Léonard-de-Noblat;13;16557;16852
+75;Nouvelle-Aquitaine;87;21;Saint-Yrieix-la-Perche;17;20576;21234
+44;Grand Est;88;01;La Bresse;15;22337;22945
+44;Grand Est;88;02;Bruyères;51;19766;20254
+44;Grand Est;88;03;Charmes;52;20954;21282
+44;Grand Est;88;04;Darney;81;17560;18104
+44;Grand Est;88;05;Épinal-1;8;22631;23432
+44;Grand Est;88;06;Épinal-2;9;24961;26120
+44;Grand Est;88;07;Gérardmer;16;24763;25742
+44;Grand Est;88;08;Golbey;12;25472;25973
+44;Grand Est;88;09;Mirecourt;56;17109;17902
+44;Grand Est;88;10;Neufchâteau;47;17360;17911
+44;Grand Est;88;11;Raon-l'Etape;40;23641;24268
+44;Grand Est;88;12;Remiremont;9;25132;25939
+44;Grand Est;88;13;Saint-Dié-des-Vosges-1;11;24018;24619
+44;Grand Est;88;14;Saint-Dié-des-Vosges-2;26;23546;24238
+44;Grand Est;88;15;Le Thillot;10;17727;18204
+44;Grand Est;88;16;Le Val-d'Ajol;21;19946;20573
+44;Grand Est;88;17;Vittel;45;17576;18349
+27;Bourgogne-Franche-Comté;89;01;Auxerre-1;4;13730;14350
+27;Bourgogne-Franche-Comté;89;02;Auxerre-2;7;19341;19760
+27;Bourgogne-Franche-Comté;89;03;Auxerre-3;7;14763;15411
+27;Bourgogne-Franche-Comté;89;04;Auxerre-4;3;13956;14289
+27;Bourgogne-Franche-Comté;89;05;Avallon;27;14015;14445
+27;Bourgogne-Franche-Comté;89;06;Brienon-sur-Armançon;34;16993;17335
+27;Bourgogne-Franche-Comté;89;07;Chablis;58;16468;16848
+27;Bourgogne-Franche-Comté;89;08;Charny;17;16630;16990
+27;Bourgogne-Franche-Comté;89;09;Cœur de Puisaye;24;15683;16094
+27;Bourgogne-Franche-Comté;89;10;Gâtinais en Bourgogne;24;16397;16709
+27;Bourgogne-Franche-Comté;89;11;Joigny;15;18468;19038
+27;Bourgogne-Franche-Comté;89;12;Joux-la-Ville;42;12506;12768
+27;Bourgogne-Franche-Comté;89;13;Migennes;10;16310;16592
+27;Bourgogne-Franche-Comté;89;14;Pont-sur-Yonne;10;13919;14165
+27;Bourgogne-Franche-Comté;89;15;Saint-Florentin;22;17980;18361
+27;Bourgogne-Franche-Comté;89;16;Sens-1;3;21032;21441
+27;Bourgogne-Franche-Comté;89;17;Sens-2;6;19815;20339
+27;Bourgogne-Franche-Comté;89;18;Thorigny-sur-Oreuse;17;14093;14396
+27;Bourgogne-Franche-Comté;89;19;Tonnerrois;52;15519;15992
+27;Bourgogne-Franche-Comté;89;20;Villeneuve-sur-Yonne;12;13397;13687
+27;Bourgogne-Franche-Comté;89;21;Vincelles;33;14692;15012
+27;Bourgogne-Franche-Comté;90;01;Bavilliers;5;14727;15100
+27;Bourgogne-Franche-Comté;90;02;Belfort-1;1;15529;15837
+27;Bourgogne-Franche-Comté;90;03;Belfort-2;1;16836;17129
+27;Bourgogne-Franche-Comté;90;04;Belfort-3;1;14078;14276
+27;Bourgogne-Franche-Comté;90;05;Châtenois-les-Forges;16;14743;15068
+27;Bourgogne-Franche-Comté;90;06;Delle;16;17344;17614
+27;Bourgogne-Franche-Comté;90;07;Giromagny;22;15145;15578
+27;Bourgogne-Franche-Comté;90;08;Grandvillars;33;17082;17479
+27;Bourgogne-Franche-Comté;90;09;Valdoie;8;15834;16366
+11;Île-de-France;91;01;Arpajon;16;64258;64966
+11;Île-de-France;91;02;Athis-Mons;3;60938;61454
+11;Île-de-France;91;03;Brétigny-sur-Orge;6;64417;65068
+11;Île-de-France;91;04;Corbeil-Essonnes;4;64845;65262
+11;Île-de-France;91;05;Dourdan;28;66282;67391
+11;Île-de-France;91;06;Draveil;5;52639;53391
+11;Île-de-France;91;07;Épinay-sous-Sénart;9;59452;60068
+11;Île-de-France;91;08;Étampes;44;63850;64881
+11;Île-de-France;91;09;Évry;1;66851;67317
+11;Île-de-France;91;10;Gif-sur-Yvette;12;62926;64444
+11;Île-de-France;91;11;Longjumeau;8;68780;69523
+11;Île-de-France;91;12;Massy;2;70466;70946
+11;Île-de-France;91;13;Mennecy;28;67757;68823
+11;Île-de-France;91;14;Palaiseau;3;60656;61620
+11;Île-de-France;91;15;Ris-Orangis;6;62652;63073
+11;Île-de-France;91;16;Sainte-Geneviève-des-Bois;4;67612;68216
+11;Île-de-France;91;17;Savigny-sur-Orge;3;57134;57527
+11;Île-de-France;91;18;Les Ulis;7;53715;54335
+11;Île-de-France;91;19;Vigneux-sur-Seine;3;58331;58761
+11;Île-de-France;91;20;Viry-Châtillon;2;59066;59378
+11;Île-de-France;91;21;Yerres;2;49032;49567
+11;Île-de-France;92;01;Antony;1;62760;63535
+11;Île-de-France;92;02;Asnières-sur-Seine;1;70666;71175
+11;Île-de-France;92;03;Bagneux;2;61986;62480
+11;Île-de-France;92;04;Boulogne-Billancourt-1;1;67443;68254
+11;Île-de-France;92;05;Boulogne-Billancourt-2;2;77603;78423
+11;Île-de-France;92;06;Châtenay-Malabry;3;84086;84967
+11;Île-de-France;92;07;Châtillon;2;62170;62696
+11;Île-de-France;92;08;Clamart;2;80771;81555
+11;Île-de-France;92;09;Clichy;1;63089;63346
+11;Île-de-France;92;10;Colombes-1;1;73161;73619
+11;Île-de-France;92;11;Colombes-2;3;71856;72472
+11;Île-de-France;92;12;Courbevoie-1;2;66911;67497
+11;Île-de-France;92;13;Courbevoie-2;2;76281;76796
+11;Île-de-France;92;14;Gennevilliers;2;72627;72929
+11;Île-de-France;92;15;Issy-les-Moulineaux;1;67981;68685
+11;Île-de-France;92;16;Levallois-Perret;1;66082;66653
+11;Île-de-France;92;17;Meudon;2;66589;67583
+11;Île-de-France;92;18;Montrouge;2;79302;79738
+11;Île-de-France;92;19;Nanterre-1;1;64931;65293
+11;Île-de-France;92;20;Nanterre-2;2;80657;81440
+11;Île-de-France;92;21;Neuilly-sur-Seine;1;59599;60584
+11;Île-de-France;92;22;Rueil-Malmaison;1;78317;79788
+11;Île-de-France;92;23;Saint-Cloud;5;69489;71213
+11;Île-de-France;93;01;Aubervilliers;1;88948;89139
+11;Île-de-France;93;02;Aulnay-sous-Bois;1;86969;87379
+11;Île-de-France;93;03;Bagnolet;3;89594;89912
+11;Île-de-France;93;04;Le Blanc-Mesnil;2;65514;65711
+11;Île-de-France;93;05;Bobigny;2;96144;96429
+11;Île-de-France;93;06;Bondy;3;81167;81431
+11;Île-de-France;93;07;La Courneuve;3;72031;72242
+11;Île-de-France;93;08;Drancy;1;64360;64611
+11;Île-de-France;93;09;Épinay-sur-Seine;3;66966;67164
+11;Île-de-France;93;10;Gagny;2;75568;75888
+11;Île-de-France;93;11;Livry-Gargan;2;74474;74782
+11;Île-de-France;93;12;Montreuil-1;2;92689;93113
+11;Île-de-France;93;13;Montreuil-2;1;64575;64895
+11;Île-de-France;93;14;Noisy-le-Grand;2;74715;75161
+11;Île-de-France;93;15;Pantin;2;77197;77450
+11;Île-de-France;93;16;Saint-Denis-1;1;71396;71717
+11;Île-de-France;93;17;Saint-Denis-2;2;79741;80410
+11;Île-de-France;93;18;Saint-Ouen;3;91065;91323
+11;Île-de-France;93;19;Sevran;2;89447;89703
+11;Île-de-France;93;20;Tremblay-en-France;4;76491;76915
+11;Île-de-France;93;21;Villemomble;3;65852;66364
+11;Île-de-France;94;01;Alfortville;1;44805;44966
+11;Île-de-France;94;02;Cachan;2;52228;52624
+11;Île-de-France;94;03;Champigny-sur-Marne-1;1;51313;51557
+11;Île-de-France;94;04;Champigny-sur-Marne-2;2;43716;43930
+11;Île-de-France;94;05;Charenton-le-Pont;4;64726;65217
+11;Île-de-France;94;06;Choisy-le-Roi;2;67801;68072
+11;Île-de-France;94;07;Créteil-1;1;47344;47535
+11;Île-de-France;94;08;Créteil-2;1;45902;46187
+11;Île-de-France;94;09;Fontenay-sous-Bois;2;61332;61823
+11;Île-de-France;94;10;L'Haÿ-les-Roses;2;60781;61066
+11;Île-de-France;94;11;Ivry-sur-Seine;1;63748;63998
+11;Île-de-France;94;12;Le Kremlin-Bicêtre;2;43786;44006
+11;Île-de-France;94;13;Maisons-Alfort;1;56483;56774
+11;Île-de-France;94;14;Nogent-sur-Marne;2;66627;67152
+11;Île-de-France;94;15;Orly;3;52158;52459
+11;Île-de-France;94;16;Plateau briard;8;61676;62209
+11;Île-de-France;94;17;Saint-Maur-des-Fossés-1;1;61836;62589
+11;Île-de-France;94;18;Saint-Maur-des-Fossés-2;4;68778;69358
+11;Île-de-France;94;19;Thiais;3;56321;56691
+11;Île-de-France;94;20;Villejuif;1;55208;55451
+11;Île-de-France;94;21;Villeneuve-Saint-Georges;3;55955;56158
+11;Île-de-France;94;22;Villiers-sur-Marne;3;66249;66644
+11;Île-de-France;94;23;Vincennes;2;62841;63410
+11;Île-de-France;94;24;Vitry-sur-Seine-1;1;48752;48995
+11;Île-de-France;94;25;Vitry-sur-Seine-2;1;46758;46974
+11;Île-de-France;95;01;Argenteuil-1;3;59393;59956
+11;Île-de-France;95;02;Argenteuil-2;1;63637;63890
+11;Île-de-France;95;03;Argenteuil-3;2;67139;67506
+11;Île-de-France;95;04;Cergy-1;3;64754;65281
+11;Île-de-France;95;05;Cergy-2;5;57084;57620
+11;Île-de-France;95;06;Deuil-la-Barre;4;60224;60606
+11;Île-de-France;95;07;Domont;11;61961;62698
+11;Île-de-France;95;08;Ermont;2;54274;54836
+11;Île-de-France;95;09;Fosses;24;58615;59140
+11;Île-de-France;95;10;Franconville;2;62800;63184
+11;Île-de-France;95;11;Garges-lès-Gonesse;2;57494;57668
+11;Île-de-France;95;12;Goussainville;9;58979;59416
+11;Île-de-France;95;13;Herblay;3;57543;57925
+11;Île-de-France;95;14;L'Isle-Adam;15;65469;66187
+11;Île-de-France;95;15;Montmorency;6;59583;60333
+11;Île-de-France;95;16;Pontoise;32;55546;56334
+11;Île-de-France;95;17;Saint-Ouen-l'Aumône;12;57003;57523
+11;Île-de-France;95;18;Sarcelles;1;59196;59448
+11;Île-de-France;95;19;Taverny;4;52860;53244
+11;Île-de-France;95;20;Vauréal;39;52662;53441
+11;Île-de-France;95;21;Villiers-le-Bel;7;63458;63749
+01;Guadeloupe;971;01;Les Abymes-1;1;16408;16640
+01;Guadeloupe;971;02;Les Abymes-2;1;21339;21519
+01;Guadeloupe;971;03;Les Abymes-3;2;19281;19413
+01;Guadeloupe;971;04;Baie-Mahault-1;1;19633;19899
+01;Guadeloupe;971;05;Baie-Mahault-2;2;23990;24475
+01;Guadeloupe;971;06;Basse-Terre;2;20327;20836
+01;Guadeloupe;971;07;Capesterre-Belle-Eau;1;17741;17914
+01;Guadeloupe;971;08;Le Gosier;1;22975;23288
+01;Guadeloupe;971;09;Lamentin;1;16354;16651
+01;Guadeloupe;971;10;Marie-Galante;3;10565;10794
+01;Guadeloupe;971;11;Le Moule;1;22149;22423
+01;Guadeloupe;971;12;Morne-à-l'Eau;1;16495;16692
+01;Guadeloupe;971;13;Petit-Bourg;2;19588;19894
+01;Guadeloupe;971;14;Petit-Canal;3;17822;18079
+01;Guadeloupe;971;15;Pointe-à-Pitre;1;15181;15289
+01;Guadeloupe;971;16;Saint-François;3;16618;16875
+01;Guadeloupe;971;17;Sainte-Anne;1;20641;20847
+01;Guadeloupe;971;18;Sainte-Rose-1;4;15628;15947
+01;Guadeloupe;971;19;Sainte-Rose-2;1;15135;15361
+01;Guadeloupe;971;20;Trois-Rivières;5;19958;20397
+01;Guadeloupe;971;21;Vieux-Habitants;3;16411;16762
+04;La Réunion;974;01;L'Étang-Salé;3;30152;30611
+04;La Réunion;974;02;Le Port;1;32977;33235
+04;La Réunion;974;03;La Possession;1;32985;33405
+04;La Réunion;974;04;Saint-André-1;2;33535;33846
+04;La Réunion;974;05;Saint-André-2;1;38217;38504
+04;La Réunion;974;06;Saint-André-3;3;29408;29777
+04;La Réunion;974;07;Saint-Benoît-1;2;27539;27782
+04;La Réunion;974;08;Saint-Benoît-2;3;27666;27914
+04;La Réunion;974;09;Saint-Denis-1;1;43880;44221
+04;La Réunion;974;10;Saint-Denis-2;1;33478;33872
+04;La Réunion;974;11;Saint-Denis-3;1;38783;39140
+04;La Réunion;974;12;Saint-Denis-4;1;37669;38069
+04;La Réunion;974;13;Saint-Joseph;1;27521;27764
+04;La Réunion;974;14;Saint-Leu;2;36948;37465
+04;La Réunion;974;15;Saint-Louis-1;1;29603;29910
+04;La Réunion;974;16;Saint-Louis-2;3;35982;36398
+04;La Réunion;974;17;Saint-Paul-1;1;32850;33214
+04;La Réunion;974;18;Saint-Paul-2;1;33893;34373
+04;La Réunion;974;19;Saint-Paul-3;1;36465;36969
+04;La Réunion;974;20;Saint-Pierre-1;1;35394;35764
+04;La Réunion;974;21;Saint-Pierre-2;1;38348;38775
+04;La Réunion;974;22;Saint-Pierre-3;3;34032;34518
+04;La Réunion;974;23;Sainte-Marie;1;34061;34511
+04;La Réunion;974;24;Le Tampon-1;1;40342;40740
+04;La Réunion;974;25;Le Tampon-2;1;39482;40093

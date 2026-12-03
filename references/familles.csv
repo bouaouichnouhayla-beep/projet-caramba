@@ -1,0 +1,10 @@
+nom;famille;justification;source
+Carambar;Pâtes à mâcher;Classement de la gamme usuelle au niveau du libellé générique;https://carambarco.com/service-conso/
+Krema;Pâtes à mâcher;Classement de la gamme usuelle au niveau du libellé générique;https://carambarco.com/service-conso/
+Malabar;Bubble-gums;Catégorie indiquée par le fabricant;https://carambarco.com/marques/malabar/
+Dragibus;Dragéifiés;Catégorie indiquée par le fabricant;https://www.laboutiqueharibo.fr/faq/faq.html
+Fraise tagada;Gélifiés aérés;Catégorie indiquée par le fabricant;https://www.laboutiqueharibo.fr/faq/faq.html
+Guimauve;Guimauves;Famille explicite dans le libellé du TP;d_type_bonbon.csv
+Arlequin;Bonbons acidulés;Classement selon la description de la référence originale;https://carambarco.com/produit/arlequin-original/
+Réglis;À confirmer;Libellé insuffisant pour identifier le produit exact;d_type_bonbon.csv
+Langue de chat;À confirmer;Forme décrite sans fabricant ni composition;d_type_bonbon.csv

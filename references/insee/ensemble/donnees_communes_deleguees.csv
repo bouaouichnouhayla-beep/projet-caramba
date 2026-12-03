@@ -1,0 +1,2733 @@
+DEPP;CODCOMP;COMP;DEP;CODCOM;COM;PMUN;PCAP;PTOT
+01;015;Arboys en Bugey;01;015;Arbignieu;511;13;524
+01;025;Bâgé-Dommartin;01;025;Bâgé-la-Ville;3178;75;3253
+01;033;Valserhône;01;033;Bellegarde-sur-Valserine;11326;242;11568
+01;036;Valromey-sur-Séran;01;036;Belmont-Luthézieu;608;7;615
+01;453;Arvière-en-Valromey;01;059;Brénaz;105;1;106
+01;080;Champdor-Corcelles;01;080;Champdor;441;6;447
+01;033;Valserhône;01;091;Châtillon-en-Michaille;3985;85;4070
+01;095;Nivigne et Suran;01;095;Chavannes-sur-Suran;701;8;709
+01;453;Arvière-en-Valromey;01;097;Chavornay;227;9;236
+01;080;Champdor-Corcelles;01;119;Corcelles;202;8;210
+01;262;Montluel;01;120;Cordieux;537;8;545
+01;185;Plateau d'Hauteville;01;122;Cormaranche-en-Bugey;823;65;888
+01;130;Bresse Vallons;01;130;Cras-sur-Reyssouze;1539;23;1562
+01;426;Val-Revermont;01;137;Cuisiat;588;14;602
+01;025;Bâgé-Dommartin;01;144;Dommartin;887;31;918
+01;130;Bresse Vallons;01;154;Étrez;824;21;845
+01;095;Nivigne et Suran;01;172;Germagnat;152;4;156
+01;187;Haut Valromey;01;176;Le Grand-Abergement;111;4;115
+01;338;Groslée-Saint-Benoit;01;182;Groslée;370;9;379
+01;185;Plateau d'Hauteville;01;185;Hauteville-Lompnes;3655;102;3757
+01;185;Plateau d'Hauteville;01;186;Hostiaz;86;0;86
+01;187;Haut Valromey;01;187;Hotonnes;265;8;273
+01;204;Le Poizat-Lalleyriat;01;204;Lalleyriat;253;8;261
+01;033;Valserhône;01;205;Lancrans;1067;23;1090
+01;215;Surjoux-Lhopital;01;215;Lhôpital;52;0;52
+01;453;Arvière-en-Valromey;01;218;Lochieu;85;2;87
+01;036;Valromey-sur-Séran;01;221;Lompnieu;125;1;126
+01;286;Parves et Nattages;01;271;Nattages;592;25;617
+01;286;Parves et Nattages;01;286;Parves;359;13;372
+01;187;Haut Valromey;01;292;Le Petit-Abergement;123;3;126
+01;204;Le Poizat-Lalleyriat;01;300;Le Poizat;482;7;489
+01;426;Val-Revermont;01;312;Pressiat;260;2;262
+01;245;Bohas-Meyriat-Rignat;01;324;Rignat;262;2;264
+01;338;Groslée-Saint-Benoit;01;338;Saint-Benoît;857;28;885
+01;015;Arboys en Bugey;01;340;Saint-Bois;139;4;143
+01;187;Haut Valromey;01;409;Songieu;119;6;125
+01;215;Surjoux-Lhopital;01;413;Surjoux;88;3;91
+01;036;Valromey-sur-Séran;01;414;Sutrieu;206;7;213
+01;185;Plateau d'Hauteville;01;417;Thézillieu;280;9;289
+01;426;Val-Revermont;01;426;Treffort;1690;43;1733
+01;036;Valromey-sur-Séran;01;442;Vieu;387;4;391
+01;453;Arvière-en-Valromey;01;453;Virieu-le-Petit;293;11;304
+02;018;Anizy-le-Grand;02;018;Anizy-le-Château;1948;39;1987
+02;458;Dhuys et Morin-en-Brie;02;026;Artonges;158;4;162
+02;053;Vallées en Champagne;02;053;Baulne-en-Brie;265;2;267
+02;458;Dhuys et Morin-en-Brie;02;147;La Celle-sous-Montmirail;120;1;121
+02;153;Cessières-Suzy;02;153;Cessières;428;10;438
+02;053;Vallées en Champagne;02;161;La Chapelle-Monthodon;202;4;206
+59;545;Saint-Souplet;02;285;Escaufourt;173;5;178
+02;738;Tergnier;02;300;Fargniers;3391;50;3441
+02;018;Anizy-le-Grand;02;301;Faucoucourt;332;7;339
+02;458;Dhuys et Morin-en-Brie;02;325;Fontenelle-en-Brie;201;3;204
+02;439;Les Septvallons;02;348;Glennes;206;4;210
+02;360;Villeneuve-sur-Aisne;02;360;Guignicourt;2230;32;2262
+02;018;Anizy-le-Grand;02;434;Lizy;294;7;301
+02;439;Les Septvallons;02;439;Longueval-Barbonval;493;8;501
+02;458;Dhuys et Morin-en-Brie;02;458;Marchais-en-Brie;341;9;350
+02;360;Villeneuve-sur-Aisne;02;475;Menneville;521;7;528
+02;439;Les Septvallons;02;479;Merval;134;0;134
+02;439;Les Septvallons;02;597;Perles;79;3;82
+02;738;Tergnier;02;630;Quessy;2983;44;3027
+02;439;Les Septvallons;02;646;Révillon;67;3;70
+02;053;Vallées en Champagne;02;669;Saint-Agnan;104;0;104
+02;153;Cessières-Suzy;02;733;Suzy;336;10;346
+02;439;Les Septvallons;02;771;Vauxcéré;64;0;64
+02;439;Les Septvallons;02;811;Villers-en-Prayères;134;2;136
+02;738;Tergnier;02;825;Vouël;2263;33;2296
+03;158;Haut-Bocage;03;123;Givarlais;209;5;214
+03;158;Haut-Bocage;03;153;Louroux-Hodement;352;8;360
+03;158;Haut-Bocage;03;158;Maillet;310;6;316
+03;168;Meaulne-Vitray;03;168;Meaulne;771;13;784
+03;168;Meaulne-Vitray;03;318;Vitray;135;2;137
+04;081;Esparron-de-Verdon;04;003;Albiosc;37;0;37
+04;136;La Mure-Argens;04;010;Argens;12;0;12
+04;023;Bayons;04;011;Astoin;7;0;7
+04;155;Prads-Haute-Bléone;04;029;Blégiers;69;0;69
+04;033;Ubaye-Serre-Ponçon;04;033;La Bréole;385;12;397
+04;144;La Palud-sur-Verdon;04;052;Châteauneuf-lès-Moustiers;57;0;57
+04;023;Bayons;04;082;Esparron-la-Bâtie;12;0;12
+04;120;Val d'Oronaye;04;100;Larche;57;0;57
+04;192;Saint-Michel-l'Observatoire;04;105;Lincel;220;5;225
+04;120;Val d'Oronaye;04;120;Meyronnes;61;1;62
+04;124;Montagnac-Montpezat;04;131;Montpezat;34;0;34
+04;204;Senez;04;153;Le Poil;3;1;4
+04;023;Bayons;04;165;Reynier;13;0;13
+04;033;Ubaye-Serre-Ponçon;04;198;Saint-Vincent-les-Forts;381;7;388
+05;001;Abriès-Ristolas;05;001;Abriès;292;6;298
+05;139;Dévoluy;05;002;Agnières-en-Dévoluy;276;9;285
+05;118;Val Buëch-Méouge;05;005;Antonaves;143;3;146
+05;132;Saint-Bonnet-en-Champsaur;05;020;Bénévent-et-Charbillac;289;11;300
+05;024;Valdoule;05;024;Bruis;79;3;82
+05;118;Val Buëch-Méouge;05;034;Châteauneuf-de-Chabre;375;7;382
+05;139;Dévoluy;05;042;La Cluse;52;0;52
+05;053;Garde-Colombe;05;053;Eyguians;235;6;241
+05;132;Saint-Bonnet-en-Champsaur;05;067;Les Infournas;29;0;29
+05;053;Garde-Colombe;05;069;Lagrand;232;4;236
+05;024;Valdoule;05;088;Montmorin;105;5;110
+05;118;Val Buëch-Méouge;05;118;Ribiers;822;18;840
+05;001;Abriès-Ristolas;05;120;Ristolas;91;0;91
+05;061;Gap;05;125;Romette;1625;62;1687
+05;132;Saint-Bonnet-en-Champsaur;05;132;Saint-Bonnet-en-Champsaur;1745;64;1809
+05;139;Dévoluy;05;138;Saint-Disdier;112;2;114
+05;139;Dévoluy;05;139;Saint-Étienne-en-Dévoluy;476;16;492
+05;053;Garde-Colombe;05;143;Saint-Genis;53;1;54
+05;024;Valdoule;05;150;Sainte-Marie;36;0;36
+07;011;Vallées-d'Antraigues-Asperjoc;07;011;Antraigues-sur-Volane;517;8;525
+07;011;Vallées-d'Antraigues-Asperjoc;07;016;Asperjoc;377;10;387
+07;334;Les Vans;07;043;Brahic;89;2;91
+07;031;Berrias-et-Casteljau;07;046;Casteljau;309;11;320
+07;334;Les Vans;07;057;Chassagnes;189;3;192
+07;262;Saint-Laurent-les-Bains-Laval-d'Aurelle;07;135;Laval-d'Aurelle;34;0;34
+07;334;Les Vans;07;164;Naves;554;20;574
+07;165;Belsentes;07;165;Nonières;216;8;224
+07;284;Saint-Pierre-Saint-Jean;07;246;Saint-Jean-de-Pourcharesse;75;1;76
+07;165;Belsentes;07;256;Saint-Julien-Labrousse;336;14;350
+07;262;Saint-Laurent-les-Bains-Laval-d'Aurelle;07;262;Saint-Laurent-les-Bains;138;2;140
+07;270;Saint-Martin-sur-Lavezon;07;271;Saint-Martin-l'Inférieur;179;6;185
+08;116;Bairon et ses environs;08;007;Les Alleux;77;1;78
+08;311;Mouzon;08;009;Amblimont;212;1;213
+08;437;Tailly;08;012;Andevanne;21;0;21
+08;173;Flize;08;042;Balaives-et-Butz;208;14;222
+08;437;Tailly;08;050;Barricourt;50;4;54
+08;069;Blanchefosse-et-Bay;08;051;Bay;55;0;55
+08;053;Bazeilles;08;053;Bazeilles;1925;208;2133
+08;490;Vouziers;08;068;Blaise;119;3;122
+08;491;Vrigne aux Bois;08;072;Bosseval-et-Briancourt;412;11;423
+08;173;Flize;08;079;Boutancourt;275;14;289
+08;057;Belleville-et-Châtillon-sur-Bar;08;112;Châtillon-sur-Bar;119;1;120
+08;115;Chémery-Chéhéry;08;114;Chéhéry;117;0;117
+08;115;Chémery-Chéhéry;08;115;Chémery-sur-Bar;428;4;432
+08;116;Bairon et ses environs;08;116;Le Chesne;879;15;894
+08;145;Douzy;08;145;Douzy;1918;50;1968
+08;173;Flize;08;152;Élan;75;2;77
+08;173;Flize;08;173;Flize;1164;22;1186
+08;189;Girondelle;08;177;Foulzy;65;0;65
+08;198;Grandpré;08;198;Grandpré;396;11;407
+08;366;Rocquigny;08;213;La Hardoye;71;1;72
+08;113;Chaumont-Porcien;08;258;Logny-lès-Chaumont;25;0;25
+08;116;Bairon et ses environs;08;261;Louvergny;65;1;66
+08;366;Rocquigny;08;265;Mainbresson;84;0;84
+08;366;Rocquigny;08;266;Mainbressy;132;3;135
+08;145;Douzy;08;267;Mairy;281;10;291
+08;328;Nouzonville;08;285;Meillier-Fontaine;40;2;42
+08;311;Mouzon;08;311;Mouzon;2014;39;2053
+08;362;Rethel;08;337;Pargny-Resson;226;2;228
+08;333;Olizy-Primat;08;345;Primat;37;2;39
+08;437;Tailly;08;359;Rémonville;59;1;60
+08;053;Bazeilles;08;371;Rubécourt-et-Lamécourt;156;4;160
+08;198;Grandpré;08;441;Termes;124;5;129
+08;490;Vouziers;08;443;Terron-sur-Aisne;108;9;117
+08;053;Bazeilles;08;475;Villers-Cernay;342;7;349
+08;490;Vouziers;08;490;Vouziers;3784;132;3916
+08;491;Vrigne aux Bois;08;491;Vrigne-aux-Bois;3160;65;3225
+08;490;Vouziers;08;493;Vrizy;309;6;315
+08;113;Chaumont-Porcien;08;495;Wadimont;51;1;52
+09;296;Aulos-Sinsat;09;028;Aulos;53;2;55
+09;306;Tarascon-sur-Ariège;09;036;Banat;121;3;124
+09;062;Bordes-Uchentein;09;062;Les Bordes-sur-Lez;181;5;186
+09;334;Val-de-Sos;09;135;Goulier;48;0;48
+09;334;Val-de-Sos;09;286;Sem;22;0;22
+09;296;Aulos-Sinsat;09;296;Sinsat;99;0;99
+09;334;Val-de-Sos;09;302;Suc-et-Sentenac;55;0;55
+09;062;Bordes-Uchentein;09;317;Uchentein;18;0;18
+09;334;Val-de-Sos;09;334;Vicdessos;436;64;500
+10;003;Aix-Villemaur-Pâlis;10;003;Aix-en-Othe;2418;23;2441
+10;058;Bragelogne-Beauvoir;10;036;Beauvoir-sur-Sarce;67;3;70
+10;003;Aix-Villemaur-Pâlis;10;277;Palis;644;10;654
+10;148;Ferreux-Quincey;10;311;Quincey;104;2;106
+10;003;Aix-Villemaur-Pâlis;10;415;Villemaur-sur-Vanne;484;5;489
+11;304;Quillan;11;050;Brenac;218;1;219
+11;323;Roquetaillade-et-Conilhac;11;097;Conilhac-de-la-Montagne;66;1;67
+11;131;Val-du-Faby;11;131;Fa;350;8;358
+11;080;Val de Lambronne;11;171;Gueytes-et-Labastide;31;1;32
+11;251;Val-de-Dagne;11;251;Montlaur;563;7;570
+11;251;Val-de-Dagne;11;298;Pradelles-en-Val;178;3;181
+11;323;Roquetaillade-et-Conilhac;11;323;Roquetaillade;209;1;210
+11;131;Val-du-Faby;11;329;Rouvenac;223;5;228
+11;128;Escueillens-et-Saint-Just-de-Bélengard;11;349;Saint-Just-de-Bélengard;61;1;62
+12;224;Saint Geniez d'Olt et d'Aubrac;12;014;Aurelle-Verlac;160;1;161
+12;021;Le Bas Ségala;12;021;La Bastide-l'Évêque;801;22;823
+12;270;Sévérac d'Aveyron;12;040;Buzeins;185;13;198
+12;076;Conques-en-Rouergue;12;076;Conques;243;11;254
+12;177;Palmas d'Aveyron;12;081;Coussergues;253;5;258
+12;177;Palmas d'Aveyron;12;087;Cruéjouls;402;3;405
+12;076;Conques-en-Rouergue;12;114;Grand-Vabre;374;14;388
+12;120;Laissac-Sévérac l'Église;12;120;Laissac;1728;32;1760
+12;270;Sévérac d'Aveyron;12;123;Lapanouse;754;48;802
+12;270;Sévérac d'Aveyron;12;126;Lavernhe;219;7;226
+12;257;Causse-et-Diège;12;132;Loupiac;411;11;422
+12;076;Conques-en-Rouergue;12;173;Noailhac;152;5;157
+12;177;Palmas d'Aveyron;12;177;Palmas;362;7;369
+12;270;Sévérac d'Aveyron;12;196;Recoules-Prévinquières;481;4;485
+12;076;Conques-en-Rouergue;12;218;Saint-Cyprien-sur-Dourdou;846;27;873
+12;224;Saint Geniez d'Olt et d'Aubrac;12;224;Saint-Geniez-d'Olt;2051;39;2090
+12;021;Le Bas Ségala;12;245;Saint-Salvadou;369;17;386
+12;270;Sévérac d'Aveyron;12;270;Sévérac-le-Château;2430;50;2480
+12;120;Laissac-Sévérac l'Église;12;271;Sévérac-l'Église;419;72;491
+12;021;Le Bas Ségala;12;285;Vabre-Tizac;388;16;404
+14;150;Cesny-les-Sources;14;002;Acqueville;186;7;193
+14;281;Formigny La Bataille;14;004;Aignerville;204;3;207
+14;005;Valambray;14;005;Airan;662;12;674
+14;011;Aurseulles;14;011;Anctoville;435;13;448
+14;150;Cesny-les-Sources;14;013;Angoville;24;1;25
+14;027;Les Monts d'Aunay;14;027;Aunay-sur-Odon;3188;37;3225
+14;371;Livarot-Pays-d'Auge;14;028;Auquainville;293;6;299
+14;371;Livarot-Pays-d'Auge;14;029;Les Autels-Saint-Bazile;49;0;49
+14;431;Mézidon Vallée d'Auge;14;031;Les Authieux-Papion;62;1;63
+14;035;Balleroy-sur-Drôme;14;035;Balleroy;928;54;982
+14;037;Malherbe-sur-Ajon;14;037;Banneville-sur-Ajon;438;11;449
+14;231;Beaufour-Druval;14;051;Beaufour;163;6;169
+14;061;Souleuvre en Bocage;14;052;Beaulieu;207;2;209
+14;027;Les Monts d'Aunay;14;056;Bauquay;290;6;296
+14;371;Livarot-Pays-d'Auge;14;058;Bellou;134;1;135
+14;061;Souleuvre en Bocage;14;061;Le Bény-Bocage;1069;23;1092
+14;726;Valdallière;14;065;Bernières-le-Patry;529;7;536
+14;579;Seulline;14;073;La Bigne;215;3;218
+14;005;Valambray;14;074;Billy;405;9;414
+14;410;Méry-Bissières-en-Auge;14;075;Bissières;175;1;176
+14;654;Saint-Pierre-en-Auge;14;081;Boissey;203;2;205
+14;098;Thue et Mue;14;098;Bretteville-l'Orgueilleuse;3155;44;3199
+14;654;Saint-Pierre-en-Auge;14;099;Bretteville-sur-Dives;269;5;274
+14;576;Val-de-Vie;14;105;La Brévière;115;2;117
+14;098;Thue et Mue;14;109;Brouay;488;6;494
+14;266;Feuguerolles-Bully;14;112;Bully;244;5;249
+14;726;Valdallière;14;113;Burcy;396;6;402
+14;712;Troarn;14;114;Bures-sur-Dives;391;8;399
+14;061;Souleuvre en Bocage;14;115;Bures-les-Monts;145;4;149
+14;027;Les Monts d'Aunay;14;128;Campandré-Valcongrain;89;4;93
+14;061;Souleuvre en Bocage;14;129;Campeaux;593;7;600
+14;061;Souleuvre en Bocage;14;139;Carville;346;6;352
+14;342;Isigny-sur-Mer;14;142;Castilly;309;7;316
+14;143;Caumont-sur-Aure;14;143;Caumont-l'Éventé;1346;8;1354
+14;689;Le Hom;14;144;Caumont-sur-Orne;75;1;76
+14;371;Livarot-Pays-d'Auge;14;148;Cerqueux;82;4;86
+14;150;Cesny-les-Sources;14;150;Cesny-Bois-Halbout;609;9;618
+14;658;Noues de Sienne;14;151;Champ-du-Boult;374;5;379
+14;174;Condé-en-Normandie;14;152;La Chapelle-Engerbold;100;0;100
+14;576;Val-de-Vie;14;153;La Chapelle-Haute-Grue;75;1;76
+14;570;Valorbiquet;14;154;La Chapelle-Yvon;549;4;553
+14;371;Livarot-Pays-d'Auge;14;155;Cheffreville-Tonnencourt;292;6;298
+14;726;Valdallière;14;156;Chênedollé;224;3;227
+14;098;Thue et Mue;14;157;Cheux;1406;13;1419
+14;456;Moult-Chicheboville;14;158;Chicheboville;561;10;571
+14;349;Laize-Clinchamps;14;164;Clinchamps-sur-Orne;1276;16;1292
+14;174;Condé-en-Normandie;14;174;Condé-sur-Noireau;4488;235;4723
+14;005;Valambray;14;176;Conteville;91;2;93
+14;474;Notre-Dame-d'Estrées-Corbon;14;178;Corbon;65;1;66
+14;762;Vire Normandie;14;187;Coulonces;730;39;769
+14;579;Seulline;14;188;Coulvain;394;3;397
+14;431;Mézidon Vallée d'Auge;14;189;Coupesarte;42;2;44
+14;658;Noues de Sienne;14;192;Courson;395;5;400
+14;431;Mézidon Vallée d'Auge;14;201;Crèvecœur-en-Auge;474;5;479
+14;431;Mézidon Vallée d'Auge;14;208;Croissanville;530;5;535
+14;371;Livarot-Pays-d'Auge;14;210;La Croupte;115;2;117
+14;689;Le Hom;14;213;Curcy-sur-Orne;468;9;477
+14;672;Val de Drôme;14;217;Dampierre;133;2;135
+14;027;Les Monts d'Aunay;14;219;Danvou-la-Ferrière;158;6;164
+14;726;Valdallière;14;222;Le Désert;73;0;73
+14;281;Formigny La Bataille;14;235;Écrammeville;208;4;212
+14;735;Vendeuvre;14;247;Escures-sur-Favières;353;4;357
+14;726;Valdallière;14;253;Estry;345;7;352
+14;061;Souleuvre en Bocage;14;255;Étouvy;283;6;289
+14;371;Livarot-Pays-d'Auge;14;259;Familly;116;5;121
+14;061;Souleuvre en Bocage;14;264;La Ferrière-Harang;313;4;317
+14;371;Livarot-Pays-d'Auge;14;265;Fervaques;718;14;732
+14;011;Aurseulles;14;267;Feuguerolles-sur-Seulles;171;0;171
+14;005;Valambray;14;268;Fierville-Bray;476;13;489
+14;658;Noues de Sienne;14;279;Fontenermont;148;3;151
+14;281;Formigny La Bataille;14;281;Formigny;252;6;258
+14;740;La Vespière-Friardel;14;292;Friardel;248;3;251
+14;554;Le Castelet;14;294;Garcelles-Secqueville;997;6;1003
+14;658;Noues de Sienne;14;296;Le Gast;168;6;174
+14;431;Mézidon Vallée d'Auge;14;313;Grandchamp-le-Château;83;0;83
+14;061;Souleuvre en Bocage;14;317;La Graverie;1186;44;1230
+14;735;Vendeuvre;14;321;Grisy;111;0;111
+14;689;Le Hom;14;324;Hamars;461;2;463
+14;371;Livarot-Pays-d'Auge;14;330;Heurtevent;189;2;191
+14;654;Saint-Pierre-en-Auge;14;331;Hiéville;317;7;324
+14;538;Castine-en-Plaine;14;339;Hubert-Folie;392;7;399
+14;515;Port-en-Bessin-Huppain;14;340;Huppain;420;8;428
+14;342;Isigny-sur-Mer;14;342;Isigny-sur-Mer;2497;23;2520
+14;347;Dialan sur Chaîne;14;347;Jurques;683;8;691
+14;349;Laize-Clinchamps;14;349;Laize-la-Ville;840;5;845
+14;672;Val de Drôme;14;350;La Lande-sur-Drôme;66;1;67
+14;543;Rots;14;356;Lasson;562;22;584
+14;357;Terres de Druance;14;357;Lassy;315;10;325
+14;431;Mézidon Vallée d'Auge;14;359;Lécaude;129;2;131
+14;174;Condé-en-Normandie;14;361;Lénault;189;6;195
+14;371;Livarot-Pays-d'Auge;14;371;Livarot;2022;27;2049
+14;143;Caumont-sur-Aure;14;372;Livry;728;11;739
+14;475;Val d'Arry;14;373;Le Locheur;246;4;250
+14;011;Aurseulles;14;376;Longraye;233;5;238
+14;281;Formigny La Bataille;14;382;Louvières;71;1;72
+14;431;Mézidon Vallée d'Auge;14;386;Magny-la-Campagne;580;6;586
+14;431;Mézidon Vallée d'Auge;14;387;Magny-le-Freule;335;4;339
+14;762;Vire Normandie;14;388;Maisoncelles-la-Jourdan;459;25;484
+14;061;Souleuvre en Bocage;14;395;Malloué;26;0;26
+14;410;Méry-Bissières-en-Auge;14;410;Méry-Corbon;905;6;911
+14;347;Dialan sur Chaîne;14;413;Le Mesnil-Auzouf;358;4;362
+14;371;Livarot-Pays-d'Auge;14;414;Le Mesnil-Bacley;194;10;204
+14;658;Noues de Sienne;14;415;Le Mesnil-Benoist;50;1;51
+14;658;Noues de Sienne;14;416;Le Mesnil-Caussois;116;4;120
+14;658;Noues de Sienne;14;417;Mesnil-Clinchamps;943;22;965
+14;371;Livarot-Pays-d'Auge;14;418;Le Mesnil-Durand;298;5;303
+14;371;Livarot-Pays-d'Auge;14;420;Le Mesnil-Germain;260;4;264
+14;431;Mézidon Vallée d'Auge;14;422;Le Mesnil-Mauger;991;21;1012
+14;098;Thue et Mue;14;423;Le Mesnil-Patry;325;11;336
+14;371;Livarot-Pays-d'Auge;14;429;Meulles;355;4;359
+14;431;Mézidon Vallée d'Auge;14;431;Mézidon-Canon;4779;47;4826
+14;475;Val d'Arry;14;432;Missy;523;8;531
+14;654;Saint-Pierre-en-Auge;14;433;Mittois;130;7;137
+14;061;Souleuvre en Bocage;14;440;Montamy;130;3;133
+14;061;Souleuvre en Bocage;14;441;Mont-Bertrand;252;2;254
+14;726;Valdallière;14;442;Montchamp;535;10;545
+14;061;Souleuvre en Bocage;14;443;Montchauvet;381;6;387
+14;431;Mézidon Vallée d'Auge;14;444;Monteille;150;3;153
+14;654;Saint-Pierre-en-Auge;14;450;Montviette;203;1;204
+14;456;Moult-Chicheboville;14;456;Moult;2712;35;2747
+14;371;Livarot-Pays-d'Auge;14;459;Les Moutiers-Hubert;39;0;39
+14;342;Isigny-sur-Mer;14;462;Neuilly-la-Forêt;445;6;451
+14;371;Livarot-Pays-d'Auge;14;471;Notre-Dame-de-Courson;366;6;372
+14;654;Saint-Pierre-en-Auge;14;472;L'Oudon;1523;266;1789
+14;474;Notre-Dame-d'Estrées-Corbon;14;474;Notre-Dame-d'Estrées;136;2;138
+14;475;Val d'Arry;14;475;Noyers-Bocage;1245;22;1267
+14;027;Les Monts d'Aunay;14;477;Ondefontaine;320;4;324
+14;011;Aurseulles;14;479;Orbois;132;2;134
+14;342;Isigny-sur-Mer;14;481;Les Oubeaux;207;7;214
+14;654;Saint-Pierre-en-Auge;14;489;Ouville-la-Bien-Tournée;250;3;253
+14;431;Mézidon Vallée d'Auge;14;493;Percy-en-Auge;233;1;234
+14;726;Valdallière;14;503;Pierres;214;9;223
+14;150;Cesny-les-Sources;14;505;Placy;151;4;155
+14;027;Les Monts d'Aunay;14;508;Le Plessis-Grimoult;327;7;334
+14;005;Valambray;14;517;Poussy-la-Campagne;89;2;91
+14;371;Livarot-Pays-d'Auge;14;518;Préaux-Saint-Sébastien;37;3;40
+14;726;Valdallière;14;521;Presles;270;5;275
+14;174;Condé-en-Normandie;14;523;Proussy;388;12;400
+14;098;Thue et Mue;14;525;Putot-en-Bessin;427;20;447
+14;527;Belle Vie en Auge;14;527;Biéville-Quétiéville;360;3;363
+14;061;Souleuvre en Bocage;14;532;Le Reculey;279;10;289
+14;046;Bavent;14;537;Robehomme;270;0;270
+14;538;Castine-en-Plaine;14;538;Rocquancourt;1006;19;1025
+14;726;Valdallière;14;539;La Rocque;84;0;84
+14;543;Rots;14;543;Rots;1474;34;1508
+14;027;Les Monts d'Aunay;14;544;Roucamps;223;3;226
+14;762;Vire Normandie;14;545;Roullours;822;44;866
+14;726;Valdallière;14;549;Rully;217;2;219
+14;591;Aure sur Mer;14;551;Russy;199;2;201
+14;037;Malherbe-sur-Ajon;14;553;Saint-Agnan-le-Malherbe;127;2;129
+14;554;Le Castelet;14;554;Saint-Aignan-de-Cramesnil;662;4;666
+14;231;Beaufour-Druval;14;560;Saint-Aubin-Lébizay;115;3;118
+14;726;Valdallière;14;564;Saint-Charles-de-Percy;196;3;199
+14;098;Thue et Mue;14;568;Sainte-Croix-Grand-Tonne;319;6;325
+14;570;Valorbiquet;14;570;Saint-Cyr-du-Ronceray;722;16;738
+14;061;Souleuvre en Bocage;14;573;Saint-Denis-Maisoncelles;107;0;107
+14;576;Val-de-Vie;14;576;Sainte-Foy-de-Montgommery;169;2;171
+14;579;Seulline;14;579;Saint-Georges-d'Aunay;712;18;730
+14;654;Saint-Pierre-en-Auge;14;580;Saint-Georges-en-Auge;82;2;84
+14;011;Aurseulles;14;581;Saint-Germain-d'Ectot;272;4;276
+14;576;Val-de-Vie;14;583;Saint-Germain-de-Montgommery;165;8;173
+14;762;Vire Normandie;14;584;Saint-Germain-de-Tallevende-la-Lande-Vaumont;1943;104;2047
+14;174;Condé-en-Normandie;14;585;Saint-Germain-du-Crioult;958;20;978
+14;591;Aure sur Mer;14;591;Sainte-Honorine-des-Pertes;533;8;541
+14;672;Val de Drôme;14;596;Saint-Jean-des-Essartiers;209;3;212
+14;357;Terres de Druance;14;597;Saint-Jean-le-Blanc;353;7;360
+14;570;Valorbiquet;14;599;Saint-Julien-de-Mailloc;471;2;473
+14;431;Mézidon Vallée d'Auge;14;600;Saint-Julien-le-Faucon;683;9;692
+14;527;Belle Vie en Auge;14;608;Saint-Loup-de-Fribois;178;5;183
+14;658;Noues de Sienne;14;611;Saint-Manvieu-Bocage;546;18;564
+14;371;Livarot-Pays-d'Auge;14;615;Sainte-Marguerite-des-Loges;180;1;181
+14;654;Saint-Pierre-en-Auge;14;616;Sainte-Marguerite-de-Viette;334;4;338
+14;061;Souleuvre en Bocage;14;618;Sainte-Marie-Laumont;712;10;722
+14;689;Le Hom;14;628;Saint-Martin-de-Sallen;615;11;626
+14;061;Souleuvre en Bocage;14;629;Saint-Martin-des-Besaces;1193;5;1198
+14;061;Souleuvre en Bocage;14;632;Saint-Martin-Don;255;0;255
+14;371;Livarot-Pays-d'Auge;14;633;Saint-Martin-du-Mesnil-Oury;108;3;111
+14;371;Livarot-Pays-d'Auge;14;634;Saint-Michel-de-Livet;162;3;165
+14;061;Souleuvre en Bocage;14;636;Saint-Ouen-des-Besaces;450;5;455
+14;371;Livarot-Pays-d'Auge;14;638;Saint-Ouen-le-Houx;86;1;87
+14;194;Courtonne-les-Deux-Églises;14;642;Saint-Paul-de-Courtonne;305;7;312
+14;570;Valorbiquet;14;647;Saint-Pierre-de-Mailloc;494;13;507
+14;174;Condé-en-Normandie;14;653;Saint-Pierre-la-Vieille;329;1;330
+14;654;Saint-Pierre-en-Auge;14;654;Saint-Pierre-sur-Dives;3290;30;3320
+14;061;Souleuvre en Bocage;14;655;Saint-Pierre-Tarentaine;378;10;388
+14;658;Noues de Sienne;14;658;Saint-Sever-Calvados;1250;23;1273
+14;357;Terres de Druance;14;662;Saint-Vigor-des-Mézerets;242;5;247
+14;543;Rots;14;670;Secqueville-en-Bessin;412;15;427
+14;658;Noues de Sienne;14;671;Sept-Frères;367;10;377
+14;672;Val de Drôme;14;672;Sept-Vents;466;9;475
+14;011;Aurseulles;14;673;Sermentot;343;2;345
+14;228;Douvres-la-Délivrande;14;683;Tailleville;141;4;145
+14;726;Valdallière;14;686;Le Theil-Bocage;196;3;199
+14;654;Saint-Pierre-en-Auge;14;688;Thiéville;266;3;269
+14;689;Le Hom;14;689;Thury-Harcourt;2010;25;2035
+14;538;Castine-en-Plaine;14;691;Tilly-la-Campagne;252;5;257
+14;570;Valorbiquet;14;693;Tordouet;271;9;280
+14;011;Aurseulles;14;695;Torteval-Quesnay;308;12;320
+14;371;Livarot-Pays-d'Auge;14;696;Tortisambert;125;3;128
+14;475;Val d'Arry;14;702;Tournay-sur-Odon;338;9;347
+14;150;Cesny-les-Sources;14;703;Tournebu;368;6;374
+14;061;Souleuvre en Bocage;14;704;Le Tourneur;645;10;655
+14;762;Vire Normandie;14;717;Truttemer-le-Grand;599;32;631
+14;762;Vire Normandie;14;718;Truttemer-le-Petit;105;6;111
+14;143;Caumont-sur-Aure;14;722;La Vacquerie;298;6;304
+14;333;Honfleur;14;725;Vasouy;104;3;107
+14;726;Valdallière;14;726;Vassy;1701;38;1739
+14;035;Balleroy-sur-Drôme;14;727;Vaubadon;446;3;449
+14;654;Saint-Pierre-en-Auge;14;729;Vaudeloges;192;3;195
+14;762;Vire Normandie;14;730;Vaudry;1402;75;1477
+14;740;La Vespière-Friardel;14;740;La Vespière;933;15;948
+14;726;Valdallière;14;746;Viessoix;775;24;799
+14;431;Mézidon Vallée d'Auge;14;749;Vieux-Fumé;515;7;522
+14;654;Saint-Pierre-en-Auge;14;750;Vieux-Pont-en-Auge;270;7;277
+14;762;Vire Normandie;14;762;Vire;10530;566;11096
+14;342;Isigny-sur-Mer;14;763;Vouilly;152;0;152
+15;027;Puycapel;15;027;Calvinet;433;10;443
+15;141;Neussargues en Pinatelle;15;031;Celles;209;11;220
+15;141;Neussargues en Pinatelle;15;035;Chalinargues;407;4;411
+15;138;Murat;15;044;Chastel-sur-Murat;108;3;111
+15;141;Neussargues en Pinatelle;15;047;Chavagnac;99;1;100
+15;003;Ally;15;062;Drignac;75;0;75
+15;108;Val d'Arcomie;15;068;Faverolles;291;10;301
+15;181;Saint-Constant-Fournoulès;15;071;Fournoulès;61;1;62
+15;142;Neuvéglise-sur-Truyère;15;099;Lavastrie;244;6;250
+15;108;Val d'Arcomie;15;108;Loubaresse;427;10;437
+15;153;Pleaux;15;109;Loupiac;178;2;180
+15;038;Champs-sur-Tarentaine-Marchal;15;115;Marchal;78;1;79
+15;027;Puycapel;15;136;Mourjou;312;4;316
+15;138;Murat;15;138;Murat;1737;96;1833
+15;141;Neussargues en Pinatelle;15;141;Neussargues-Moissac;941;13;954
+15;142;Neuvéglise-sur-Truyère;15;142;Neuvéglise;1119;20;1139
+15;142;Neuvéglise-sur-Truyère;15;145;Oradour;242;11;253
+15;268;Le Rouget-Pers;15;150;Pers;272;8;280
+15;141;Neussargues en Pinatelle;15;171;Sainte-Anastasie;148;1;149
+15;153;Pleaux;15;177;Saint-Christophe-les-Gorges;134;5;139
+15;181;Saint-Constant-Fournoulès;15;181;Saint-Constant;516;10;526
+15;108;Val d'Arcomie;15;195;Saint-Just;191;2;193
+15;108;Val d'Arcomie;15;197;Saint-Marc;81;1;82
+15;202;Saint-Martin-Valmeroux;15;210;Saint-Rémy-de-Salers;63;2;65
+15;142;Neuvéglise-sur-Truyère;15;227;Sériers;130;3;133
+15;153;Pleaux;15;239;Tourniac;127;1;128
+15;268;Le Rouget-Pers;15;268;Le Rouget;961;18;979
+16;005;Aigre;16;005;Aigre;1083;23;1106
+16;339;Val-d'Auge;16;017;Anville;212;4;216
+16;148;Genac-Bignac;16;043;Bignac;238;7;245
+16;339;Val-d'Auge;16;051;Bonneville;136;5;141
+16;082;Boisné-La Tude;16;082;Charmant;340;4;344
+16;082;Boisné-La Tude;16;092;Chavenat;181;7;188
+16;106;Confolens;16;106;Confolens;2643;152;2795
+16;110;Courcôme;16;110;Courcôme;379;11;390
+16;253;Paizay-Naudouin-Embourie;16;126;Embourie;75;1;76
+16;204;Bellevigne;16;129;Éraville;200;4;204
+16;148;Genac-Bignac;16;148;Genac;773;7;780
+16;192;Terres-de-Haute-Charente;16;149;Genouillac;580;8;588
+16;153;Mainxe-Gondeville;16;153;Gondeville;501;4;505
+16;286;Rouillac;16;156;Gourville;661;6;667
+16;082;Boisné-La Tude;16;172;Juillaguet;152;1;153
+16;224;Montmérac;16;179;Lamérac;224;5;229
+16;192;Terres-de-Haute-Charente;16;192;Roumazières-Loubert;2485;48;2533
+16;153;Mainxe-Gondeville;16;202;Mainxe;667;18;685
+16;204;Bellevigne;16;204;Malaville;407;17;424
+16;192;Terres-de-Haute-Charente;16;214;Mazières;104;1;105
+16;224;Montmérac;16;224;Montchaude;490;13;503
+16;339;Val-d'Auge;16;228;Montigné;182;5;187
+16;233;Mosnac-Saint-Simeux;16;233;Mosnac;443;5;448
+16;204;Bellevigne;16;247;Nonaville;200;7;207
+16;192;Terres-de-Haute-Charente;16;259;La Péruse;481;45;526
+16;286;Rouillac;16;262;Plaizac;155;1;156
+16;406;Moulins-sur-Tardoire;16;274;Rancogne;354;10;364
+16;097;Cherves-Richemont;16;278;Richemont;404;38;442
+16;281;La Rochefoucauld-en-Angoumois;16;281;La Rochefoucauld;2919;60;2979
+16;286;Rouillac;16;286;Rouillac;1921;38;1959
+16;287;Roullet-Saint-Estèphe;16;313;Saint-Estèphe;890;11;901
+16;106;Confolens;16;322;Saint-Germain-de-Confolens;69;2;71
+16;028;Barbezieux-Saint-Hilaire;16;327;Saint-Hilaire;318;4;322
+16;339;Val-d'Auge;16;339;Auge-Saint-Médard;272;5;277
+16;281;La Rochefoucauld-en-Angoumois;16;344;Saint-Projet-Saint-Constant;1058;99;1157
+16;233;Mosnac-Saint-Simeux;16;351;Saint-Simeux;561;12;573
+16;286;Rouillac;16;371;Sonneville;227;4;231
+16;192;Terres-de-Haute-Charente;16;376;Suris;250;5;255
+16;204;Bellevigne;16;386;Touzac;389;6;395
+16;110;Courcôme;16;391;Tuzie;184;5;189
+16;406;Moulins-sur-Tardoire;16;406;Vilhonneur;416;5;421
+16;110;Courcôme;16;410;Villegats;214;5;219
+16;005;Aigre;16;411;Villejésus;496;16;512
+16;204;Bellevigne;16;417;Viville;102;1;103
+17;397;Saint-Savinien;17;001;Agonnay;66;0;66
+17;277;Essouvert;17;040;La Benâte;382;14;396
+17;240;Montendre;17;090;Chardes;299;3;302
+17;457;La Devise;17;103;Chervettes;182;2;184
+17;397;Saint-Savinien;17;123;Coulonge-sur-Charente;121;0;121
+17;026;Authon-Ébéon;17;144;Ébéon;48;0;48
+17;344;Saint-Hilaire-de-Villefranche;17;169;La Frédière;64;0;64
+17;219;Marennes-Hiers-Brouage;17;189;Hiers-Brouage;606;7;613
+17;219;Marennes-Hiers-Brouage;17;219;Marennes;5628;96;5724
+17;340;Saint-Pierre-La-Noue;17;272;Péré;362;5;367
+17;277;Essouvert;17;277;Saint-Denis-du-Pin;710;72;782
+17;340;Saint-Pierre-La-Noue;17;340;Saint-Germain-de-Marencennes;1174;79;1253
+17;344;Saint-Hilaire-de-Villefranche;17;344;Saint-Hilaire-de-Villefranche;1255;15;1270
+17;457;La Devise;17;352;Saint-Laurent-de-la-Barrière;111;0;111
+17;240;Montendre;17;456;Vallet;261;5;266
+17;457;La Devise;17;457;Vandré;898;16;914
+18;023;Baugy;18;023;Baugy;1444;48;1492
+18;023;Baugy;18;123;Laverdines;36;3;39
+18;023;Baugy;18;239;Saligny-le-Vif;185;3;188
+19;010;Argentat-sur-Dordogne;19;010;Argentat;2760;111;2871
+19;019;Beaulieu-sur-Dordogne;19;019;Beaulieu-sur-Dordogne;1132;19;1151
+19;019;Beaulieu-sur-Dordogne;19;032;Brivezac;152;1;153
+19;098;Lagarde-Marc-la-Tour;19;098;Lagarde-Enval;835;17;852
+19;101;Laguenne-sur-Avalouze;19;101;Laguenne;1337;44;1381
+19;123;Malemort;19;123;Malemort-sur-Corrèze;7477;157;7634
+19;098;Lagarde-Marc-la-Tour;19;127;Marc-la-Tour;136;4;140
+19;010;Argentat-sur-Dordogne;19;183;Saint-Bazile-de-la-Roche;136;1;137
+19;101;Laguenne-sur-Avalouze;19;185;Saint-Bonnet-Avalouze;205;3;208
+19;275;Ussel;19;197;Saint-Dézery;156;3;159
+19;252;Sarroux - Saint Julien;19;218;Saint-Julien-près-Bort;401;6;407
+19;252;Sarroux - Saint Julien;19;252;Sarroux;444;10;454
+19;275;Ussel;19;267;La Tourette;202;5;207
+19;123;Malemort;19;282;Venarsal;507;8;515
+21;272;Le Val-Larrey;21;073;Bierre-lès-Semur;94;1;95
+21;178;Valforêt;21;178;Clémencey;120;3;123
+21;183;Collonges-et-Premières;21;183;Collonges-lès-Premières;914;12;926
+21;452;Neuilly-Crimolois;21;213;Crimolois;1019;15;1034
+21;272;Le Val-Larrey;21;272;Flée;173;3;176
+21;327;Val-Mont;21;318;Ivry-en-Montagne;161;3;164
+21;327;Val-Mont;21;327;Jours-en-Vaux;94;1;95
+21;352;Longeault-Pluvault;21;352;Longeault;589;3;592
+21;433;Montigny-Mornay-Villeneuve-sur-Vingeanne;21;443;Mornay;81;0;81
+21;452;Neuilly-Crimolois;21;452;Neuilly-lès-Dijon;2017;19;2036
+21;304;Grancey-le-Château-Neuvelle;21;453;Neuvelle-lès-Grancey;23;0;23
+21;352;Longeault-Pluvault;21;486;Pluvault;548;13;561
+21;183;Collonges-et-Premières;21;507;Premières;141;1;142
+21;178;Valforêt;21;513;Quemigny-Poisot;186;7;193
+21;623;Tart;21;621;Tart-l'Abbaye;213;6;219
+21;623;Tart;21;623;Tart-le-Haut;1365;28;1393
+21;433;Montigny-Mornay-Villeneuve-sur-Vingeanne;21;697;La Villeneuve-sur-Vingeanne;77;2;79
+22;055;Binic-Étables-sur-Mer;22;007;Binic;3787;121;3908
+22;206;Châtelaudren-Plouagat;22;038;Châtelaudren;1010;12;1022
+22;046;Le Mené;22;046;Collinée;985;21;1006
+22;084;Jugon-les-Lacs - Commune nouvelle;22;051;Dolo;704;23;727
+22;055;Binic-Étables-sur-Mer;22;055;Étables-sur-Mer;3147;94;3241
+22;183;Plémet;22;058;La Ferrière;452;7;459
+22;046;Le Mené;22;066;Le Gouray;1284;13;1297
+22;264;La Roche-Jaudy;22;078;Hengoat;210;8;218
+22;203;Plœuc-L'Hermitage;22;080;L'Hermitage-Lorge;764;14;778
+22;084;Jugon-les-Lacs - Commune nouvelle;22;084;Jugon-les-Lacs;1816;28;1844
+22;093;Lamballe-Armor;22;093;Lamballe;12498;352;12850
+22;219;Plouguenast-Langast;22;100;Langast;577;16;593
+22;046;Le Mené;22;102;Langourla;534;9;543
+22;107;Bon Repos sur Blavet;22;107;Laniscat;763;26;789
+22;050;Dinan;22;123;Léhon;3203;131;3334
+22;093;Lamballe-Armor;22;151;Meslin;968;27;995
+22;093;Lamballe-Armor;22;154;Morieux;1012;29;1041
+22;158;Guerlédan;22;158;Mûr-de-Bretagne;2032;52;2084
+22;107;Bon Repos sur Blavet;22;167;Perret;171;5;176
+22;093;Lamballe-Armor;22;173;Planguenoual;2210;62;2272
+22;046;Le Mené;22;191;Plessala;1737;34;1771
+22;209;Beaussais-sur-Mer;22;192;Plessix-Balisson;98;4;102
+22;203;Plœuc-L'Hermitage;22;203;Plœuc-sur-Lié;3339;63;3402
+22;206;Châtelaudren-Plouagat;22;206;Plouagat;2906;43;2949
+22;209;Beaussais-sur-Mer;22;209;Ploubalay;3377;57;3434
+22;219;Plouguenast-Langast;22;219;Plouguenast;1871;43;1914
+22;264;La Roche-Jaudy;22;247;Pommerit-Jaudy;1203;538;1741
+22;264;La Roche-Jaudy;22;253;Pouldouran;170;1;171
+22;264;La Roche-Jaudy;22;264;La Roche-Derrien;1130;29;1159
+22;107;Bon Repos sur Blavet;22;290;Saint-Gelven;322;8;330
+22;046;Le Mené;22;292;Saint-Gilles-du-Mené;447;14;461
+22;046;Le Mené;22;297;Saint-Gouéno;683;14;697
+22;158;Guerlédan;22;298;Saint-Guen;407;12;419
+22;046;Le Mené;22;303;Saint-Jacut-du-Mené;726;10;736
+22;209;Beaussais-sur-Mer;22;357;Trégon;282;2;284
+23;093;Gouzon;23;094;Gouzougnat;111;4;115
+23;109;Linard-Malval;23;109;Linard;164;2;166
+23;109;Linard-Malval;23;121;Malval;47;3;50
+23;189;Saint-Dizier-Masbaraud;23;126;Masbaraud-Mérignat;352;15;367
+23;149;Parsac-Rimondeix;23;149;Parsac;624;13;637
+23;090;Gentioux-Pigerolles;23;153;Pigerolles;67;1;68
+23;149;Parsac-Rimondeix;23;161;Rimondeix;85;1;86
+23;220;Saint-Médard-la-Rochette;23;163;La Rochette;226;4;230
+23;189;Saint-Dizier-Masbaraud;23;189;Saint-Dizier-Leyrenne;781;10;791
+24;053;Boulazac Isle Manoire;24;013;Atur;1991;63;2054
+24;026;Bassillac et Auberoche;24;026;Bassillac;1882;42;1924
+24;028;Beaumontois en Périgord;24;028;Beaumont-du-Périgord;1040;21;1061
+24;253;Mareuil en Périgord;24;033;Beaussac;149;5;154
+24;035;Pays de Belvès;24;035;Belvès;1237;36;1273
+24;026;Bassillac et Auberoche;24;044;Blis-et-Born;471;3;474
+24;147;Cubjac-Auvézère-Val d'Ans;24;047;La Boissière-d'Ans;220;1;221
+24;053;Boulazac Isle Manoire;24;053;Boulazac;7133;227;7360
+24;064;Brantôme en Périgord;24;064;Brantôme en Périgord;2156;32;2188
+24;312;Sanilhac;24;065;Breuilh;270;2;272
+24;068;Le Buisson-de-Cadouin;24;072;Cadouin;310;7;317
+24;064;Brantôme en Périgord;24;079;Cantillac;191;3;194
+24;362;Val de Louyre et Caudeau;24;092;Cendrieux;577;16;593
+24;554;La Tour-Blanche-Cercles;24;093;Cercles;183;6;189
+24;253;Mareuil en Périgord;24;099;Champeaux-et-la-Chapelle-Pommier;169;1;170
+24;026;Bassillac et Auberoche;24;103;Le Change;634;9;643
+24;086;Castelnaud-la-Chapelle;24;112;La Chapelle-Péchaud;118;0;118
+24;117;Les Coteaux Périgourdins;24;117;Chavagnac;373;9;382
+24;316;Parcoul-Chenaud;24;118;Chenaud;362;9;371
+24;364;Coly-Saint-Amand;24;127;Coly;207;8;215
+24;147;Cubjac-Auvézère-Val d'Ans;24;147;Cubjac;723;9;732
+24;026;Bassillac et Auberoche;24;166;Eyliac;727;16;743
+24;064;Brantôme en Périgord;24;170;Eyvirat;284;3;287
+24;172;Les Eyzies;24;172;Les Eyzies-de-Tayac-Sireuil;840;11;851
+24;490;Saint Privat en Périgord;24;178;Festalemps;247;5;252
+24;064;Brantôme en Périgord;24;198;La Gonterie-Boulouneix;254;1;255
+24;260;Mauzac-et-Grand-Castang;24;201;Grand-Castang;95;1;96
+24;253;Mareuil en Périgord;24;203;Les Graulges;58;2;60
+24;117;Les Coteaux Périgourdins;24;204;Grèzes;199;9;208
+24;216;La Jemaye-Ponteyraud;24;216;La Jemaye;111;0;111
+24;028;Beaumontois en Périgord;24;219;Labouquerie;202;8;210
+24;259;Eyraud-Crempse-Maurens;24;233;Laveyssière;143;0;143
+24;253;Mareuil en Périgord;24;235;Léguillac-de-Cercles;279;6;285
+24;540;Sorges et Ligueux en Périgord;24;239;Ligueux;296;3;299
+24;172;Les Eyzies;24;249;Manaurie;134;3;137
+24;253;Mareuil en Périgord;24;253;Mareuil;939;21;960
+24;312;Sanilhac;24;258;Marsaneix;1130;19;1149
+24;259;Eyraud-Crempse-Maurens;24;259;Maurens;1044;21;1065
+24;026;Bassillac et Auberoche;24;270;Milhac-d'Auberoche;558;7;565
+24;253;Mareuil en Périgord;24;283;Monsec;186;3;189
+24;028;Beaumontois en Périgord;24;310;Nojals-et-Clotte;227;7;234
+24;312;Sanilhac;24;312;Notre-Dame-de-Sanilhac;3204;80;3284
+24;068;Le Buisson-de-Cadouin;24;315;Paleyrac;166;8;174
+24;316;Parcoul-Chenaud;24;316;Parcoul;427;7;434
+24;216;La Jemaye-Ponteyraud;24;333;Ponteyraud;42;3;45
+24;376;Saint Aulaye-Puymangou;24;343;Puymangou;69;0;69
+24;253;Mareuil en Périgord;24;344;Puyrenier;54;0;54
+24;362;Val de Louyre et Caudeau;24;362;Sainte-Alvère;796;7;803
+24;035;Pays de Belvès;24;363;Saint-Amand-de-Belvès;113;0;113
+24;364;Coly-Saint-Amand;24;364;Saint-Amand-de-Coly;360;12;372
+24;490;Saint Privat en Périgord;24;368;Saint-Antoine-Cumond;344;3;347
+24;026;Bassillac et Auberoche;24;369;Saint-Antoine-d'Auberoche;138;5;143
+24;376;Saint Aulaye-Puymangou;24;376;Saint-Aulaye;1357;19;1376
+24;356;Rouffignac-Saint-Cernin-de-Reilhac;24;387;Saint-Cernin-de-Reillac;129;2;131
+24;172;Les Eyzies;24;389;Saint-Cirq;123;2;125
+24;064;Brantôme en Périgord;24;391;Saint-Crépin-de-Richemont;228;4;232
+24;423;Saint-Julien-Innocence-Eulalie;24;402;Sainte-Eulalie-d'Eymet;84;0;84
+24;423;Saint-Julien-Innocence-Eulalie;24;423;Sainte-Innocence;102;1;103
+24;259;Eyraud-Crempse-Maurens;24;427;Saint-Jean-d'Eyraud;172;8;180
+24;259;Eyraud-Crempse-Maurens;24;431;Saint-Julien-de-Crempse;213;2;215
+24;423;Saint-Julien-Innocence-Eulalie;24;433;Saint-Julien-d'Eymet;124;2;126
+24;362;Val de Louyre et Caudeau;24;435;Saint-Laurent-des-Bâtons;215;3;218
+24;053;Boulazac Isle Manoire;24;439;Saint-Laurent-sur-Manoire;1033;33;1066
+24;053;Boulazac Isle Manoire;24;447;Sainte-Marie-de-Chignac;580;18;598
+24;354;La Roche-Chalais;24;467;Saint-Michel-de-Rivière;814;16;830
+24;354;La Roche-Chalais;24;469;Saint-Michel-l'Écluse-et-Léparon;627;10;637
+24;147;Cubjac-Auvézère-Val d'Ans;24;475;Saint-Pantaly-d'Ans;147;0;147
+24;490;Saint Privat en Périgord;24;490;Saint-Privat-des-Prés;524;6;530
+24;028;Beaumontois en Périgord;24;497;Sainte-Sabine-Born;373;6;379
+24;253;Mareuil en Périgord;24;503;Saint-Sulpice-de-Mareuil;110;1;111
+24;064;Brantôme en Périgord;24;530;Sencenac-Puy-de-Fourches;237;2;239
+24;540;Sorges et Ligueux en Périgord;24;540;Sorges;1294;25;1319
+24;554;La Tour-Blanche-Cercles;24;554;La Tour-Blanche;391;7;398
+24;064;Brantôme en Périgord;24;561;Valeuil;320;11;331
+24;253;Mareuil en Périgord;24;579;Vieux-Mareuil;336;8;344
+25;223;Éternoz;25;010;Alaise;42;0;42
+25;424;Les Premiers Sapins;25;028;Athose;205;3;208
+25;035;Les Auxons;25;034;Auxon-Dessous;1369;19;1388
+25;035;Les Auxons;25;035;Auxon-Dessus;1146;27;1173
+25;036;Avanne-Aveney;25;037;Aveney;384;9;393
+25;433;Orgeans-Blanchefontaine;25;064;Blanchefontaine;3;0;3
+25;434;Ornans;25;076;Bonnevaux-le-Prieuré;118;3;121
+25;424;Les Premiers Sapins;25;128;Chasnans;271;8;279
+25;156;Pays-de-Clerval;25;140;Chaux-lès-Clerval;159;4;163
+25;505;Rougemont;25;144;Chazelot;52;2;54
+25;101;Burgille;25;146;Chazoy;58;2;60
+25;101;Burgille;25;165;Cordiron;122;1;123
+25;374;Mercey-le-Grand;25;167;Cottier;95;6;101
+25;223;Éternoz;25;168;Coulans-sur-Lizon;22;0;22
+25;223;Éternoz;25;205;Doulaize;20;0;20
+25;018;Anteuil;25;272;Glainans;127;7;134
+25;417;Naisey-les-Granges;25;291;Granges-de-Vienney;29;1;30
+25;424;Les Premiers Sapins;25;302;Hautepierre-le-Châtelet;107;1;108
+25;357;Maisons-du-Bois-Lièvremont;25;337;Lièvremont;427;6;433
+25;468;Pouligney-Lusans;25;353;Lusans;173;5;178
+25;537;Scey-Maisières;25;358;Maisières-Notre-Dame;70;4;74
+25;187;Dambelin;25;363;Mambouhans;57;1;58
+25;505;Rougemont;25;396;Montferney;54;2;56
+25;275;Glère;25;407;Montursin;6;0;6
+25;505;Rougemont;25;409;Morchamps;15;0;15
+25;424;Les Premiers Sapins;25;424;Nods;567;14;581
+25;434;Ornans;25;434;Ornans;4305;101;4406
+25;438;Osselle-Routelle;25;438;Osselle;446;5;451
+25;424;Les Premiers Sapins;25;480;Rantechaux;181;2;183
+25;223;Éternoz;25;484;Refranche;18;1;19
+25;438;Osselle-Routelle;25;509;Routelle;510;10;520
+25;385;Montagney-Servigney;25;543;Servigney;51;0;51
+25;018;Anteuil;25;568;Tournedoz;22;0;22
+25;212;École-Valentin;25;581;Valentin;330;4;334
+25;424;Les Premiers Sapins;25;585;Vanclans;213;4;217
+25;078;Bouclans;25;587;Vauchamps;120;0;120
+25;275;Glère;25;606;Vernois-le-Fol;71;2;73
+26;001;Solaure en Diois;26;001;Aix-en-Diois;332;7;339
+26;086;Châtillon-en-Diois;26;086;Châtillon-en-Diois;554;10;564
+26;210;Valherbasse;26;184;Miribel;297;9;306
+26;001;Solaure en Diois;26;187;Molières-Glandaz;96;1;97
+26;210;Valherbasse;26;210;Montrigaud;496;10;506
+26;210;Valherbasse;26;297;Saint-Bonnet-de-Valclérieux;232;5;237
+26;086;Châtillon-en-Diois;26;354;Treschenu-Creyers;112;2;114
+26;179;Mercurol-Veaunes;26;366;Veaunes;356;8;364
+27;049;Mesnil-en-Ouche;27;007;Ajou;262;2;264
+27;011;Amfreville-Saint-Amand;27;011;Amfreville-la-Campagne;913;9;922
+27;022;Le Val d'Hazey;27;022;Aubevoye;4844;102;4946
+27;049;Mesnil-en-Ouche;27;041;La Barre-en-Ouche;849;20;869
+27;049;Mesnil-en-Ouche;27;049;Beaumesnil;491;41;532
+27;213;Vexin-sur-Epte;27;060;Berthenonville;244;2;246
+27;062;Les Monts du Roumois;27;062;Berville-en-Roumois;857;28;885
+27;070;Frenelles-en-Vexin;27;070;Boisemont;767;14;781
+27;085;Flancourt-Crescy-en-Roumois;27;085;Bosc-Bénard-Crescy;449;3;452
+27;049;Mesnil-en-Ouche;27;088;Bosc-Renoult-en-Ouche;138;4;142
+27;089;Thénouville;27;089;Bosc-Renoult-en-Roumois;402;4;406
+27;090;Bosroumois;27;090;Le Bosc-Roger-en-Roumois;3323;61;3384
+27;062;Les Monts du Roumois;27;092;Bosguérard-de-Marcouville;622;18;640
+27;090;Bosroumois;27;093;Bosnormand;326;4;330
+27;107;Bourneville-Sainte-Croix;27;107;Bourneville;1029;19;1048
+27;112;Breteuil;27;112;Breteuil;3096;108;3204
+27;213;Vexin-sur-Epte;27;121;Bus-Saint-Rémy;339;6;345
+27;213;Vexin-sur-Epte;27;122;Cahaignes;344;9;353
+27;213;Vexin-sur-Epte;27;128;Cantiers;224;4;228
+27;425;Nassandres sur Risle;27;131;Carsix;289;3;292
+27;685;La Vieille-Lyre;27;143;Champignolles;38;2;40
+27;112;Breteuil;27;159;Cintray;449;4;453
+27;213;Vexin-sur-Epte;27;160;Civières;218;8;226
+27;070;Frenelles-en-Vexin;27;175;Corny;392;6;398
+27;191;Clef Vallée d'Eure;27;191;La Croix-Saint-Leufroy;1101;35;1136
+27;578;Sainte-Marie-d'Attez;27;195;Dame-Marie;125;5;130
+27;213;Vexin-sur-Epte;27;197;Dampsmesnil;196;5;201
+27;198;Mesnils-sur-Iton;27;198;Mesnils-sur-Iton;4526;221;4747
+27;191;Clef Vallée d'Eure;27;211;Écardenville-sur-Eure;579;9;588
+27;213;Vexin-sur-Epte;27;213;Écos;1065;14;1079
+27;049;Mesnil-en-Ouche;27;221;Épinay;299;4;303
+27;085;Flancourt-Crescy-en-Roumois;27;223;Épreville-en-Roumois;561;5;566
+27;085;Flancourt-Crescy-en-Roumois;27;244;Flancourt-Catelon;507;14;521
+27;191;Clef Vallée d'Eure;27;250;Fontaine-Heudebourg;820;20;840
+27;425;Nassandres sur Risle;27;253;Fontaine-la-Soret;391;6;397
+27;213;Vexin-sur-Epte;27;255;Fontenay-en-Vexin;250;4;254
+27;213;Vexin-sur-Epte;27;257;Forêt-la-Folie;480;18;498
+27;213;Vexin-sur-Epte;27;262;Fourges;756;16;772
+27;263;Le Perrey;27;263;Fourmetot;709;7;716
+27;213;Vexin-sur-Epte;27;264;Fours-en-Vexin;193;4;197
+27;679;Verneuil d'Avre et d'Iton;27;265;Francheville;1213;22;1235
+27;447;Le Val-Doré;27;268;Le Fresne;327;36;363
+27;070;Frenelles-en-Vexin;27;270;Fresne-l'Archevêque;567;15;582
+27;294;Val d'Orger;27;274;Gaillardbois-Cressenville;442;7;449
+27;277;La Baronnie;27;277;Garencières;598;13;611
+27;049;Mesnil-en-Ouche;27;283;Gisay-la-Coudre;245;5;250
+27;049;Mesnil-en-Ouche;27;292;Gouttières;181;2;183
+27;294;Val d'Orger;27;294;Grainville;549;9;558
+27;049;Mesnil-en-Ouche;27;296;Granchain;222;4;226
+27;198;Mesnils-sur-Iton;27;297;Grandvilliers;322;5;327
+27;302;Le Bosc du Theil;27;302;Le Gros-Theil;1008;9;1017
+27;565;Le Lesme;27;303;Guernanville;104;4;108
+27;112;Breteuil;27;305;La Guéroulde;786;13;799
+27;213;Vexin-sur-Epte;27;308;Guitry;255;4;259
+27;062;Les Monts du Roumois;27;344;Houlbec-près-le-Gros-Theil;88;1;89
+27;049;Mesnil-en-Ouche;27;356;Jonquerets-de-Livet;337;5;342
+27;049;Mesnil-en-Ouche;27;362;Landepéreuse;385;10;395
+27;447;Le Val-Doré;27;402;Le Mesnil-Hardray;69;0;69
+27;412;Terres de Bord;27;412;Montaure;1044;26;1070
+27;198;Mesnils-sur-Iton;27;416;Buis-sur-Damville;1008;23;1031
+27;425;Nassandres sur Risle;27;425;Nassandres;1334;26;1360
+27;447;Le Val-Doré;27;447;Orvaux;502;20;522
+27;448;Pacy-sur-Eure;27;448;Pacy-sur-Eure;4553;115;4668
+27;213;Vexin-sur-Epte;27;449;Panilleuse;460;10;470
+27;425;Nassandres sur Risle;27;452;Perriers-la-Campagne;392;11;403
+27;467;Pont-Audemer;27;467;Pont-Audemer;8249;225;8474
+27;471;Porte-de-Seine;27;471;Porte-Joie;107;6;113
+27;153;Chauvincourt-Provemont;27;479;Provemont;143;3;146
+27;277;La Baronnie;27;484;Quessigny;139;2;141
+27;198;Mesnils-sur-Iton;27;491;Roman;270;5;275
+27;049;Mesnil-en-Ouche;27;499;La Roussière;215;4;219
+27;011;Amfreville-Saint-Amand;27;506;Saint-Amand-des-Hautes-Terres;283;5;288
+27;448;Pacy-sur-Eure;27;510;Saint-Aquilin-de-Pacy;503;12;515
+27;049;Mesnil-en-Ouche;27;513;Saint-Aubin-des-Hayes;148;6;154
+27;049;Mesnil-en-Ouche;27;515;Saint-Aubin-le-Guichard;292;6;298
+27;516;Treis-Sants-en-Ouche;27;516;Saint-Aubin-le-Vertueux;857;24;881
+27;022;Le Val d'Hazey;27;519;Sainte-Barbe-sur-Gaillon;316;4;320
+27;516;Treis-Sants-en-Ouche;27;523;Saint-Clair-d'Arcey;336;7;343
+27;107;Bourneville-Sainte-Croix;27;526;Sainte-Croix-sur-Aizier;295;6;301
+27;541;Le Mesnil-Saint-Jean;27;541;Saint-Georges-du-Mesnil;152;3;155
+27;467;Pont-Audemer;27;549;Saint-Germain-Village;1733;47;1780
+27;541;Le Mesnil-Saint-Jean;27;551;Saint-Jean-de-la-Léqueraye;68;3;71
+27;565;Le Lesme;27;565;Sainte-Marguerite-de-l'Autel;577;5;582
+27;049;Mesnil-en-Ouche;27;566;Sainte-Marguerite-en-Ouche;96;1;97
+27;578;Sainte-Marie-d'Attez;27;573;Saint-Nicolas-d'Attez;152;4;156
+27;302;Le Bosc du Theil;27;574;Saint-Nicolas-du-Bosc;297;4;301
+27;578;Sainte-Marie-d'Attez;27;578;Saint-Ouen-d'Attez;319;7;326
+27;263;Le Perrey;27;581;Saint-Ouen-des-Champs;297;5;302
+27;049;Mesnil-en-Ouche;27;596;Saint-Pierre-du-Mesnil;91;0;91
+27;516;Treis-Sants-en-Ouche;27;600;Saint-Quentin-des-Isles;219;3;222
+27;263;Le Perrey;27;607;Saint-Thurien;238;1;239
+27;089;Thénouville;27;626;Theillement;425;10;435
+27;049;Mesnil-en-Ouche;27;628;Thevray;303;4;307
+27;412;Terres de Bord;27;648;Tostes;447;9;456
+27;471;Porte-de-Seine;27;651;Tournedos-sur-Seine;98;1;99
+27;213;Vexin-sur-Epte;27;653;Tourny;928;32;960
+27;089;Thénouville;27;657;Touville;182;3;185
+27;679;Verneuil d'Avre et d'Iton;27;679;Verneuil-sur-Avre;6401;342;6743
+27;685;La Vieille-Lyre;27;685;La Vieille-Lyre;621;16;637
+27;022;Le Val d'Hazey;27;687;Vieux-Villez;190;3;193
+28;199;Janville-en-Beauce;28;002;Allaines-Mervilliers;299;14;313
+28;023;Bailleau-Armenonville;28;011;Armenonville-les-Gâtineaux;285;12;297
+28;015;Auneau-Bleury-Saint-Symphorien;28;015;Auneau;4807;63;4870
+28;103;Cloyes-les-Trois-Rivières;28;017;Autheuil;175;10;185
+28;018;Authon-du-Perche;28;018;Authon-du-Perche;1171;13;1184
+28;406;Éole-en-Beauce;28;020;Baignolet;111;6;117
+28;226;Maillebois;28;043;Blévy;366;6;372
+28;236;Arcisses;28;063;Brunelles;532;15;547
+28;103;Cloyes-les-Trois-Rivières;28;083;Charray;104;2;106
+28;330;Villemaury;28;101;Civry;339;2;341
+28;103;Cloyes-les-Trois-Rivières;28;103;Cloyes-sur-le-Loir;2668;52;2720
+28;236;Arcisses;28;112;Coudreceau;493;8;501
+28;226;Maillebois;28;125;Dampierre-sur-Blévy;248;5;253
+28;103;Cloyes-les-Trois-Rivières;28;133;Douy;569;9;578
+28;406;Éole-en-Beauce;28;145;Fains-la-Folie;344;6;350
+28;103;Cloyes-les-Trois-Rivières;28;150;La Ferté-Villeneuil;381;8;389
+28;331;Saintigny;28;165;Frétigny;508;10;518
+28;386;Thimert-Gâtelles;28;174;Gâtelles;398;6;404
+28;406;Éole-en-Beauce;28;179;Germignonville;224;3;227
+28;199;Janville-en-Beauce;28;199;Janville;1841;30;1871
+28;334;Saint-Denis-Lanneray;28;205;Lanneray;526;12;538
+28;330;Villemaury;28;224;Lutz-en-Dunois;370;13;383
+28;120;Crucey-Villages;28;228;Mainterne;73;0;73
+28;236;Arcisses;28;236;Margon;1156;37;1193
+28;360;Saint-Sauveur-Marville;28;238;Marville-les-Bois;368;8;376
+28;103;Cloyes-les-Trois-Rivières;28;241;Le Mée;262;7;269
+28;422;Les Villages Vovéens;28;258;Montainville;299;6;305
+28;103;Cloyes-les-Trois-Rivières;28;262;Montigny-le-Gannelon;449;13;462
+28;183;Gommerville;28;288;Orlu;37;0;37
+28;330;Villemaury;28;295;Ozoir-le-Breuil;432;14;446
+28;056;Boutigny-Prouais;28;307;Prouais;565;12;577
+28;199;Janville-en-Beauce;28;311;Le Puiset;431;6;437
+28;103;Cloyes-les-Trois-Rivières;28;318;Romilly-sur-Aigre;451;9;460
+28;422;Les Villages Vovéens;28;320;Rouvray-Saint-Florentin;206;3;209
+28;330;Villemaury;28;330;Saint-Cloud-en-Dunois;234;3;237
+28;331;Saintigny;28;331;Saint-Denis-d'Authou;465;9;474
+28;334;Saint-Denis-Lanneray;28;334;Saint-Denis-les-Ponts;1669;42;1711
+28;034;Berchères-Saint-Germain;28;338;Saint-Germain-la-Gâtine;161;1;162
+28;103;Cloyes-les-Trois-Rivières;28;340;Saint-Hilaire-sur-Yerre;559;14;573
+28;015;Auneau-Bleury-Saint-Symphorien;28;361;Bleury-Saint-Symphorien;1283;24;1307
+28;018;Authon-du-Perche;28;376;Soizé;330;3;333
+28;373;Senonches;28;381;Tardais;57;0;57
+28;279;Nogent-le-Roi;28;399;Vacheresses-les-Basses;248;10;258
+28;406;Éole-en-Beauce;28;406;Viabon;382;1;383
+28;406;Éole-en-Beauce;28;412;Villeau;186;3;189
+28;373;Senonches;28;413;La Ville-aux-Nonains;163;3;166
+28;422;Les Villages Vovéens;28;416;Villeneuve-Saint-Nicolas;138;4;142
+28;120;Crucey-Villages;28;420;Vitray-sous-Brézolles;81;0;81
+28;422;Les Villages Vovéens;28;422;Voves;3271;48;3319
+29;003;Audierne;29;003;Audierne;2151;35;2186
+29;021;Plounéour-Brignogan-plages;29;021;Brignogan-Plages;732;17;749
+29;003;Audierne;29;052;Esquibien;1541;31;1572
+29;076;Milizac-Guipronvel;29;076;Guipronvel;807;7;814
+29;241;Rosporden;29;092;Kernével;3183;70;3253
+29;266;Saint-Thégonnec Loc-Eguiner;29;127;Loc-Eguiner-Saint-Thégonnec;321;5;326
+29;227;Poullaouen;29;129;Locmaria-Berrien;226;4;230
+29;076;Milizac-Guipronvel;29;149;Milizac;3743;58;3801
+29;199;Plouigneau;29;199;Plouigneau;4904;168;5072
+29;021;Plounéour-Brignogan-plages;29;203;Plounéour-Trez;1180;32;1212
+29;199;Plouigneau;29;219;Le Ponthou;182;3;185
+29;227;Poullaouen;29;227;Poullaouen;1254;28;1282
+29;266;Saint-Thégonnec Loc-Eguiner;29;266;Saint-Thégonnec;2723;73;2796
+30;052;Bréau-Mars;30;052;Bréau-et-Salagosse;478;17;495
+30;052;Bréau-Mars;30;157;Mars;165;1;166
+31;085;Boutx;31;016;Argut-Dessus;43;0;43
+31;085;Boutx;31;154;Couledoux;38;0;38
+31;471;Saint-Béat-Lez;31;298;Lez;60;2;62
+31;412;Péguilhan;31;307;Lunax;62;1;63
+31;412;Péguilhan;31;412;Péguilhan;205;7;212
+32;426;Seissan;32;011;Artiguedieu;96;0;96
+32;344;Riscle;32;074;Cannet;54;3;57
+32;079;Castelnau d'Auzan Labarrère;32;168;Labarrère;192;6;198
+32;462;Vic-Fezensac;32;179;Lagraulas;103;3;106
+32;344;Riscle;32;344;Riscle;1775;97;1872
+33;018;Val de Virvée;33;018;Aubie-et-Espessas;1393;18;1411
+33;055;Blaignan-Prignac;33;055;Blaignan;260;2;262
+33;106;Castets et Castillon;33;106;Castets-en-Dorthe;1162;10;1172
+33;106;Castets et Castillon;33;107;Castillon-de-Castets;292;9;301
+33;380;Val-de-Livenne;33;267;Marcillac;1142;17;1159
+33;018;Val de Virvée;33;371;Saint-Antoine;429;5;434
+33;380;Val-de-Livenne;33;380;Saint-Caprais-de-Blaye;637;6;643
+33;018;Val de Virvée;33;495;Salignac;1799;19;1818
+34;246;Entre-Vignes;34;246;Saint-Christol;1358;31;1389
+34;246;Entre-Vignes;34;330;Vérargues;749;13;762
+35;004;Val-Couesnon;35;004;Antrain;1279;30;1309
+35;292;Saint-Marc-le-Blanc;35;011;Baillé;275;6;281
+35;168;Val d'Anast;35;048;Campel;456;11;467
+35;220;Piré-Chancé;35;053;Chancé;307;14;321
+35;069;Châteaugiron;35;069;Châteaugiron;8153;215;8368
+35;096;Domagné;35;074;Chaumeré;180;5;185
+35;191;Les Portes du Coglais;35;083;Coglès;647;15;662
+35;163;Luitré-Dompierre;35;100;Dompierre-du-Chemin;543;8;551
+35;004;Val-Couesnon;35;113;La Fontenelle;539;13;552
+35;308;Mesnil-Roc'h;35;147;Lanhélin;946;12;958
+35;163;Luitré-Dompierre;35;163;Luitré;1280;21;1301
+35;168;Val d'Anast;35;168;Maure-de-Bretagne;3498;70;3568
+35;184;Montauban-de-Bretagne;35;184;Montauban-de-Bretagne;5435;239;5674
+35;191;Les Portes du Coglais;35;191;Montours;1089;23;1112
+35;069;Châteaugiron;35;209;Ossé;1279;25;1304
+35;220;Piré-Chancé;35;220;Piré-sur-Seiche;2724;40;2764
+35;069;Châteaugiron;35;254;Saint-Aubin-du-Pavail;851;23;874
+35;257;Maen Roch;35;257;Saint-Brice-en-Coglès;3090;54;3144
+35;257;Maen Roch;35;267;Saint-Étienne-en-Coglès;1868;42;1910
+35;282;Rives-du-Couesnon;35;269;Saint-Georges-de-Chesné;703;12;715
+35;282;Rives-du-Couesnon;35;282;Saint-Jean-sur-Couesnon;1214;28;1242
+35;292;Saint-Marc-le-Blanc;35;292;Saint-Marc-le-Blanc;1358;33;1391
+35;282;Rives-du-Couesnon;35;293;Saint-Marc-sur-Couesnon;571;9;580
+35;184;Montauban-de-Bretagne;35;301;Saint-M'Hervon;651;7;658
+35;004;Val-Couesnon;35;303;Saint-Ouen-la-Rouërie;836;11;847
+35;308;Mesnil-Roc'h;35;308;Saint-Pierre-de-Plesguen;2974;54;3028
+35;191;Les Portes du Coglais;35;323;La Selle-en-Coglès;583;11;594
+35;004;Val-Couesnon;35;341;Tremblay;1483;34;1517
+35;308;Mesnil-Roc'h;35;344;Tressé;416;9;425
+35;282;Rives-du-Couesnon;35;348;Vendel;398;3;401
+36;070;Éguzon-Chantôme;36;039;Chantôme;81;3;84
+36;244;Villentrois-Faverolles-en-Berry;36;072;Faverolles-en-Berry;299;3;302
+36;229;Val-Fouzon;36;151;Parpeçay;218;1;219
+36;229;Val-Fouzon;36;183;Sainte-Cécile;87;0;87
+36;093;Levroux;36;201;Saint-Martin-de-Lamps;149;1;150
+36;229;Val-Fouzon;36;229;Varennes-sur-Fouzon;652;9;661
+36;244;Villentrois-Faverolles-en-Berry;36;244;Villentrois;574;3;577
+36;202;Saint-Maur;36;245;Villers-les-Ormes;457;10;467
+37;021;Beaumont-Louestault;37;021;Beaumont-la-Ronce;1276;17;1293
+37;123;Langeais;37;102;Les Essards;148;1;149
+37;232;Coteaux-sur-Loire;37;120;Ingrandes-de-Touraine;542;10;552
+37;021;Beaumont-Louestault;37;135;Louestault;443;2;445
+37;254;Tauxigny-Saint-Bauld;37;209;Saint-Bauld;192;3;195
+37;232;Coteaux-sur-Loire;37;227;Saint-Michel-sur-Loire;708;16;724
+37;232;Coteaux-sur-Loire;37;232;Saint-Patrice;650;13;663
+38;001;Les Abrets en Dauphiné;38;001;Les Abrets;3513;48;3561
+38;297;Arandon-Passins;38;014;Arandon;687;11;698
+38;479;Porte-des-Bonnevaux;38;016;Arzay;227;3;230
+38;225;Autrans-Méaudre en Vercors;38;021;Autrans;1564;42;1606
+38;022;Les Avenières Veyrins-Thuellin;38;022;Les Avenières;5667;106;5773
+38;284;Ornacieux-Balbins;38;025;Balbins;454;18;472
+38;001;Les Abrets en Dauphiné;38;028;La Bâtie-Divisin;935;19;954
+38;073;Chantepérier;38;073;Chantelouve;80;1;81
+38;479;Porte-des-Bonnevaux;38;121;Commelle;934;25;959
+38;456;Châtel-en-Trièves;38;125;Cordéac;217;4;221
+38;359;Saint Antoine l'Abbaye;38;145;Dionay;113;4;117
+38;163;Le Haut-Bréda;38;163;La Ferrière;228;4;232
+38;001;Les Abrets en Dauphiné;38;165;Fitilieu;1941;39;1980
+38;225;Autrans-Méaudre en Vercors;38;225;Méaudre;1475;61;1536
+38;139;Creys-Mépieu;38;227;Mépieu;563;5;568
+38;253;Les Deux Alpes;38;253;Mont-de-Lans;1105;22;1127
+38;439;Crêts en Belledonne;38;262;Morêtel-de-Mailles;480;5;485
+38;479;Porte-des-Bonnevaux;38;274;Nantoin;491;9;500
+38;284;Ornacieux-Balbins;38;284;Ornacieux;395;9;404
+38;292;Villages du Lac de Paladru;38;292;Paladru;1256;32;1288
+38;297;Arandon-Passins;38;297;Passins;1164;32;1196
+38;073;Chantepérier;38;302;Le Périer;115;2;117
+38;292;Villages du Lac de Paladru;38;305;Le Pin;1272;28;1300
+38;163;Le Haut-Bréda;38;306;Pinsot;159;5;164
+38;395;Plateau-des-Petites-Roches;38;367;Saint-Bernard;639;24;663
+38;395;Plateau-des-Petites-Roches;38;395;Saint-Hilaire;1243;39;1282
+38;395;Plateau-des-Petites-Roches;38;435;Saint-Pancrasse;498;10;508
+38;456;Châtel-en-Trièves;38;456;Saint-Sébastien;260;6;266
+38;479;Porte-des-Bonnevaux;38;479;Semons;364;15;379
+38;253;Les Deux Alpes;38;534;Vénosc;824;14;838
+38;022;Les Avenières Veyrins-Thuellin;38;541;Veyrins-Thuellin;2137;53;2190
+39;385;Neublans-Abergement;39;005;Abergement-Saint-Jean;84;0;84
+25;527;Saint-Vit;39;012;Antorpe;802;14;816
+39;018;Aromas;39;018;Aromas;573;18;591
+39;209;Val-d'Épy;39;036;La Balme-d'Épy;51;1;52
+39;043;Beaufort-Orbagna;39;043;Beaufort;1154;18;1172
+39;022;Asnans-Beauvoisin;39;044;Beauvoisin;204;7;211
+39;576;Val-Sonnette;39;064;Bonnaud;58;1;59
+39;485;Val Suran;39;069;Bourcia;106;1;107
+39;199;Domblans;39;075;Bréry;224;3;227
+39;339;Chassal-Molinges;39;113;Chassal;426;15;441
+39;258;Grande-Rivière Château;39;115;Château-des-Prés;208;2;210
+39;530;Thoirette-Coisia;39;158;Coisia;175;5;180
+39;491;Coteaux du Lizon;39;186;Cuttura;317;10;327
+39;190;Dampierre;39;190;Dampierre;1166;27;1193
+39;273;Montlainsia;39;195;Dessia;65;4;69
+39;209;Val-d'Épy;39;209;Val d'Épy;142;1;143
+39;329;Mièges;39;213;Esserval-Combe;27;0;27
+39;209;Val-d'Épy;39;226;Florentia;22;0;22
+39;577;Vincent-Froideville;39;243;Froideville;62;0;62
+39;198;Dole;39;256;Goux;304;11;315
+39;258;Grande-Rivière Château;39;258;Grande-Rivière;418;17;435
+39;576;Val-Sonnette;39;264;Grusse;177;8;185
+39;273;Montlainsia;39;273;Lains;79;2;81
+39;286;Lavans-lès-Saint-Claude;39;286;Lavans-lès-Saint-Claude;1786;84;1870
+39;368;Hauts de Bienne;39;294;Lézat;185;7;192
+39;485;Val Suran;39;303;Louvenne;131;1;132
+39;537;Trenal;39;309;Mallerey;72;0;72
+39;329;Mièges;39;329;Mièges;116;3;119
+39;339;Chassal-Molinges;39;339;Molinges;697;13;710
+39;329;Mièges;39;340;Molpré;29;0;29
+39;510;Septmoncel les Molunes;39;341;Les Molunes;131;4;135
+39;273;Montlainsia;39;347;Montagna-le-Templier;97;1;98
+39;368;Hauts de Bienne;39;368;Morez;4781;256;5037
+39;010;Andelot-Morval;39;369;Morval;28;0;28
+39;368;Hauts de Bienne;39;371;La Mouille;309;7;316
+39;209;Val-d'Épy;39;382;Nantey;59;3;62
+39;205;Éclans-Nenon;39;383;Nenon;118;4;122
+39;043;Beaufort-Orbagna;39;395;Orbagna;244;2;246
+39;190;Dampierre;39;414;Le Petit-Mercey;127;1;128
+39;130;Nanchez;39;417;Les Piards;184;2;186
+39;286;Lavans-lès-Saint-Claude;39;438;Ponthoux;68;3;71
+39;286;Lavans-lès-Saint-Claude;39;440;Pratz;498;21;519
+39;130;Nanchez;39;442;Prénovel;268;7;275
+39;017;Arlay;39;482;Saint-Germain-lès-Arlay;427;19;446
+39;485;Val Suran;39;485;Saint-Julien;431;9;440
+39;491;Coteaux du Lizon;39;491;Saint-Lupicin;1943;84;2027
+39;209;Val-d'Épy;39;509;Senaud;51;2;53
+39;510;Septmoncel les Molunes;39;510;Septmoncel;669;20;689
+39;530;Thoirette-Coisia;39;530;Thoirette;680;19;699
+39;537;Trenal;39;537;Trenal;384;12;396
+39;583;Vosbles-Valfin;39;542;Valfin-sur-Valouse;73;5;78
+39;576;Val-Sonnette;39;549;Vercia;297;12;309
+39;130;Nanchez;39;562;Villard-sur-Bienne;177;9;186
+39;485;Val Suran;39;564;Villechantria;119;2;121
+39;018;Aromas;39;566;Villeneuve-lès-Charnod;85;0;85
+39;576;Val-Sonnette;39;576;Vincelles;396;13;409
+39;086;Cernon;39;578;Viremont;28;1;29
+40;197;Morcenx-la-Nouvelle;40;009;Arjuzanx;209;5;214
+40;243;Rion-des-Landes;40;048;Boos;472;6;478
+40;197;Morcenx-la-Nouvelle;40;107;Garrosse;304;3;307
+40;243;Rion-des-Landes;40;243;Rion-des-Landes;2551;36;2587
+40;197;Morcenx-la-Nouvelle;40;302;Sindères;179;6;185
+41;248;Couëtron-au-Perche;41;005;Arville;93;0;93
+41;171;Oucques La Nouvelle;41;011;Baigneaux;46;1;47
+41;171;Oucques La Nouvelle;41;015;Beauvilliers;61;0;61
+41;273;Vievy-le-Rayé;41;021;La Bosse;125;2;127
+41;151;Montrichard Val de Cher;41;023;Bourré;611;12;623
+41;142;Valencisse;41;033;Chambon-sur-Cisse;685;49;734
+41;055;Valloire-sur-Cisse;41;055;Chouzy-sur-Cisse;1979;40;2019
+41;173;Beauce la Romaine;41;056;La Colombe;200;3;203
+41;059;Le Controis-en-Sologne;41;059;Contres;3598;75;3673
+41;055;Valloire-sur-Cisse;41;064;Coulanges;305;13;318
+41;070;Vallée-de-Ronsard;41;070;Couture-sur-Loir;412;9;421
+41;273;Vievy-le-Rayé;41;076;Écoman;130;1;131
+41;059;Le Controis-en-Sologne;41;082;Feings;710;12;722
+41;059;Le Controis-en-Sologne;41;092;Fougères-sur-Bièvre;782;30;812
+41;173;Beauce la Romaine;41;133;Membrolles;268;4;272
+41;142;Valencisse;41;142;Molineuf;737;19;756
+41;151;Montrichard Val de Cher;41;151;Montrichard;3108;38;3146
+41;248;Couëtron-au-Perche;41;165;Oigny;89;5;94
+41;167;Veuzain-sur-Loire;41;167;Onzain;3246;100;3346
+41;142;Valencisse;41;169;Orchaise;931;25;956
+41;059;Le Controis-en-Sologne;41;170;Ouchamps;727;26;753
+41;171;Oucques La Nouvelle;41;171;Oucques;1523;28;1551
+41;173;Beauce la Romaine;41;173;Ouzouer-le-Marché;2052;43;2095
+41;173;Beauce la Romaine;41;183;Prénouvellon;264;5;269
+41;248;Couëtron-au-Perche;41;197;Saint-Agil;276;2;278
+41;248;Couëtron-au-Perche;41;202;Saint-Avit;95;3;98
+41;171;Oucques La Nouvelle;41;210;Sainte-Gemmes;104;0;104
+41;149;Montoire-sur-le-Loir;41;227;Saint-Quentin-lès-Troo;224;5;229
+41;055;Valloire-sur-Cisse;41;240;Seillac;109;1;110
+41;173;Beauce la Romaine;41;244;Semerville;98;3;101
+41;248;Couëtron-au-Perche;41;248;Souday;489;13;502
+41;059;Le Controis-en-Sologne;41;257;Thenay;906;14;920
+41;070;Vallée-de-Ronsard;41;263;Tréhet;107;0;107
+41;173;Beauce la Romaine;41;264;Tripleville;177;3;180
+41;173;Beauce la Romaine;41;270;Verdes;429;7;436
+41;167;Veuzain-sur-Loire;41;272;Veuves;206;2;208
+42;268;Vézelin-sur-Loire;42;004;Amions;307;2;309
+42;039;Chalmazel-Jeansagnière;42;039;Chalmazel;358;2;360
+42;225;Genilac;42;080;La Cula;954;16;970
+42;268;Vézelin-sur-Loire;42;082;Dancé;172;2;174
+42;039;Chalmazel-Jeansagnière;42;114;Jeansagnière;96;3;99
+42;218;Saint-Étienne;42;190;Rochetaillée;618;7;625
+42;245;Vêtre-sur-Anzon;42;245;Saint-Julien-la-Vêtre;358;4;362
+42;279;Saint-Just-Saint-Rambert;42;250;Saint-Just-sur-Loire;6956;128;7084
+42;268;Vézelin-sur-Loire;42;268;Saint-Paul-de-Vézelin;317;5;322
+42;245;Vêtre-sur-Anzon;42;291;Saint-Thurin;227;2;229
+43;221;Saint-Privat-d'Allier;43;176;Saint-Didier-d'Allier;45;0;45
+43;090;Esplantas-Vazeilles;43;255;Vazeilles-près-Saugues;35;1;36
+44;163;Vair-sur-Loire;44;004;Anetz;2107;54;2161
+44;005;Chaumes-en-Retz;44;005;Arthon-en-Retz;4256;67;4323
+44;029;Divatte-sur-Loire;44;008;Barbechat;1319;21;1340
+44;213;Loireauxence;44;011;Belligné;1800;31;1831
+44;180;Vallons-de-l'Erdre;44;017;Bonnœuvre;553;15;568
+44;021;Villeneuve-en-Retz;44;021;Bourgneuf-en-Retz;3705;60;3765
+44;029;Divatte-sur-Loire;44;029;La Chapelle-Basse-Mer;5656;101;5757
+44;213;Loireauxence;44;034;La Chapelle-Saint-Sauveur;815;9;824
+44;005;Chaumes-en-Retz;44;040;Chéméré;2639;39;2678
+44;021;Villeneuve-en-Retz;44;059;Fresnay-en-Retz;1257;28;1285
+44;087;Machecoul-Saint-Même;44;087;Machecoul;6358;211;6569
+44;180;Vallons-de-l'Erdre;44;093;Maumusson;1057;26;1083
+44;213;Loireauxence;44;147;La Rouxière;1168;12;1180
+44;163;Vair-sur-Loire;44;163;Saint-Herblon;2657;52;2709
+44;180;Vallons-de-l'Erdre;44;180;Saint-Mars-la-Jaille;2370;42;2412
+44;087;Machecoul-Saint-Même;44;181;Saint-Même-le-Tenu;1223;25;1248
+44;180;Vallons-de-l'Erdre;44;191;Saint-Sulpice-des-Landes;668;14;682
+44;213;Loireauxence;44;213;Varades;3697;75;3772
+44;180;Vallons-de-l'Erdre;44;219;Vritz;739;8;747
+44;180;Vallons-de-l'Erdre;44;225;Freigné;1093;20;1113
+45;240;Outarville;45;003;Allainville-en-Beauce;143;1;144
+45;155;Gien;45;007;Arrabloy;564;17;581
+45;253;Pithiviers-le-Vieil;45;048;Bouzonville-en-Beauce;293;6;299
+45;051;Bray-Saint-Aignan;45;051;Bray-en-Val;1448;29;1477
+45;191;Le Malesherbois;45;057;Labrosse;96;1;97
+45;035;Boiscommun;45;090;Chemault;288;10;298
+45;191;Le Malesherbois;45;106;Coudray;388;17;405
+45;240;Outarville;45;140;Faronville;117;2;119
+45;160;Greneville-en-Beauce;45;163;Guignonville;279;4;283
+45;025;Bazoches-les-Gallerandes;45;172;Izy;298;4;302
+45;191;Le Malesherbois;45;190;Mainvilliers;263;3;266
+45;191;Le Malesherbois;45;191;Malesherbes;6038;120;6158
+45;191;Le Malesherbois;45;192;Manchecourt;758;12;770
+45;191;Le Malesherbois;45;221;Nangeville;113;1;114
+45;191;Le Malesherbois;45;236;Orveau-Bellesauve;417;12;429
+45;051;Bray-Saint-Aignan;45;267;Saint-Aignan-des-Gués;293;5;298
+45;240;Outarville;45;295;Saint-Péravy-Épreux;164;6;170
+45;162;Guigneville;45;304;Sébouville;207;8;215
+45;240;Outarville;45;318;Teillay-le-Gaudin;144;2;146
+45;118;Crottes-en-Pithiverais;45;319;Teillay-Saint-Benoît;86;1;87
+45;348;Yèvre-la-Ville;45;349;Yèvre-le-Châtel;210;6;216
+46;263;Barguelonne-en-Quercy;46;014;Bagat-en-Quercy;199;7;206
+46;138;Cœur de Causse;46;019;Beaumat;73;1;74
+46;033;Porte-du-Quercy;46;033;Le Boulvé;185;6;191
+46;311;Sousceyrac-en-Quercy;46;048;Calviac;148;0;148
+46;063;Castelnau Montratier-Sainte Alauzie;46;063;Castelnau-Montratier;1727;37;1764
+46;232;Le Vignon-en-Quercy;46;067;Cazillac;421;15;436
+46;311;Sousceyrac-en-Quercy;46;071;Comiac;211;4;215
+46;156;Bellefont-La Rauze;46;077;Cours;277;6;283
+46;083;Cressensac-Sarrazac;46;083;Cressensac;624;15;639
+46;033;Porte-du-Quercy;46;099;Fargues;153;1;154
+46;103;Saint-Paul-Flaugnac;46;103;Flaugnac;410;11;421
+46;138;Cœur de Causse;46;110;Fontanes-du-Causse;63;1;64
+46;138;Cœur de Causse;46;138;Labastide-Murat;633;16;649
+46;311;Sousceyrac-en-Quercy;46;141;Lacam-d'Ourcet;105;5;110
+46;311;Sousceyrac-en-Quercy;46;150;Lamativie;55;1;56
+46;156;Bellefont-La Rauze;46;156;Laroque-des-Arcs;503;11;514
+46;262;Lendou-en-Quercy;46;158;Lascabanes;203;2;205
+46;232;Le Vignon-en-Quercy;46;232;Les Quatre-Routes-du-Lot;585;9;594
+46;063;Castelnau Montratier-Sainte Alauzie;46;248;Sainte-Alauzie;106;1;107
+46;252;Les Pechs du Vers;46;252;Saint-Cernin;204;5;209
+46;262;Lendou-en-Quercy;46;262;Saint-Cyprien;251;9;260
+46;263;Barguelonne-en-Quercy;46;263;Saint-Daunès;218;3;221
+46;268;Saint Géry-Vers;46;268;Saint-Géry;438;13;451
+46;262;Lendou-en-Quercy;46;274;Saint-Laurent-Lolmie;179;3;182
+46;252;Les Pechs du Vers;46;275;Saint-Martin-de-Vers;108;3;111
+46;033;Porte-du-Quercy;46;278;Saint-Matré;146;1;147
+46;263;Barguelonne-en-Quercy;46;285;Saint-Pantaléon;279;7;286
+46;103;Saint-Paul-Flaugnac;46;287;Saint-Paul-de-Loubressac;593;15;608
+46;138;Cœur de Causse;46;291;Saint-Sauveur-la-Vallée;52;0;52
+46;083;Cressensac-Sarrazac;46;298;Sarrazac;494;8;502
+46;033;Porte-du-Quercy;46;300;Saux;93;0;93
+46;311;Sousceyrac-en-Quercy;46;311;Sousceyrac;812;10;822
+46;138;Cœur de Causse;46;325;Vaillac;97;2;99
+46;156;Bellefont-La Rauze;46;327;Valroufié;446;7;453
+46;268;Saint Géry-Vers;46;331;Vers;455;7;462
+47;302;Sos;47;116;Gueyze;136;3;139
+47;221;Réaup-Lisse;47;149;Lisse;203;8;211
+47;302;Sos;47;166;Meylan;51;0;51
+47;206;Pinel-Hauterive;47;268;Saint-Pierre-de-Caubel;187;1;188
+47;134;Lannes;47;322;Villeneuve-de-Mézin;74;0;74
+48;009;Peyre en Aubrac;48;009;Aumont-Aubrac;1037;19;1056
+48;034;La Canourgue;48;011;Auxillac;339;5;344
+48;027;Mont Lozère et Goulet;48;014;Bagnols-les-Bains;218;3;221
+48;027;Mont Lozère et Goulet;48;023;Belvezet;81;4;85
+48;027;Mont Lozère et Goulet;48;027;Le Bleymard;378;28;406
+48;034;La Canourgue;48;035;La Capelle;98;6;104
+48;038;Bel-Air-Val-d'Ance;48;038;Chambon-le-Château;290;4;294
+48;027;Mont Lozère et Goulet;48;040;Chasseradès;138;7;145
+48;009;Peyre en Aubrac;48;047;La Chaze-de-Peyre;295;6;301
+48;099;Bourgs sur Colagne;48;049;Chirac;1144;19;1163
+48;127;Monts-de-Randon;48;057;Estables;167;1;168
+48;009;Peyre en Aubrac;48;060;Fau-de-Peyre;189;2;191
+48;061;Florac Trois Rivières;48;061;Florac;1889;36;1925
+48;105;Naussac-Fontanes;48;062;Fontanes;163;8;171
+48;116;Pont de Montvert - Sud Mont Lozère;48;066;Fraissinet-de-Lozère;192;10;202
+48;009;Peyre en Aubrac;48;076;Javols;339;44;383
+48;126;Lachamp-Ribennes;48;078;Lachamp;177;6;183
+48;139;Saint Bonnet-Laval;48;084;Laval-Atger;153;1;154
+48;087;Prinsuéjols-Malbouzon;48;087;Malbouzon;120;4;124
+48;027;Mont Lozère et Goulet;48;093;Mas-d'Orcières;87;2;89
+48;094;Massegros Causses Gorges;48;094;Le Massegros;412;12;424
+48;099;Bourgs sur Colagne;48;099;Le Monastier-Pin-Moriès;948;29;977
+48;146;Gorges du Tarn Causses;48;101;Montbrun;80;3;83
+48;034;La Canourgue;48;102;Montjézieu;125;6;131
+48;105;Naussac-Fontanes;48;105;Naussac;206;10;216
+48;116;Pont de Montvert - Sud Mont Lozère;48;116;Le Pont-de-Montvert;313;11;324
+48;087;Prinsuéjols-Malbouzon;48;120;Prinsuéjols;145;6;151
+48;146;Gorges du Tarn Causses;48;122;Quézac;326;8;334
+48;094;Massegros Causses Gorges;48;125;Le Recoux;132;6;138
+48;126;Lachamp-Ribennes;48;126;Ribennes;181;6;187
+48;127;Monts-de-Randon;48;127;Rieutort-de-Randon;775;13;788
+48;127;Monts-de-Randon;48;133;Saint-Amans;151;2;153
+48;152;Ventalon en Cévennes;48;134;Saint-Andéol-de-Clerguemort;93;2;95
+48;139;Saint Bonnet-Laval;48;139;Saint-Bonnet-de-Montauroux;98;1;99
+48;009;Peyre en Aubrac;48;142;Sainte-Colombe-de-Peyre;188;6;194
+48;146;Gorges du Tarn Causses;48;146;Sainte-Enimie;503;22;525
+48;152;Ventalon en Cévennes;48;152;Saint-Frézal-de-Ventalon;174;3;177
+48;094;Massegros Causses Gorges;48;154;Saint-Georges-de-Lévéjac;268;5;273
+48;166;Cans et Cévennes;48;162;Saint-Julien-d'Arpaon;93;1;94
+48;027;Mont Lozère et Goulet;48;164;Saint-Julien-du-Tournel;137;5;142
+48;166;Cans et Cévennes;48;166;Saint-Laurent-de-Trèves;196;10;206
+48;116;Pont de Montvert - Sud Mont Lozère;48;172;Saint-Maurice-de-Ventalon;57;3;60
+48;094;Massegros Causses Gorges;48;180;Saint-Rome-de-Dolan;67;3;70
+48;009;Peyre en Aubrac;48;183;Saint-Sauveur-de-Peyre;243;5;248
+48;038;Bel-Air-Val-d'Ance;48;184;Saint-Symphorien;253;3;256
+48;061;Florac Trois Rivières;48;186;La Salle-Prunet;178;7;185
+48;127;Monts-de-Randon;48;189;Servières;158;5;163
+48;094;Massegros Causses Gorges;48;195;Les Vignes;81;1;82
+48;039;Chanac;48;196;Le Villard;81;0;81
+48;127;Monts-de-Randon;48;197;La Villedieu;40;0;40
+49;050;Brissac Loire Aubance;49;001;Les Alleuds;945;24;969
+49;003;Tuffalun;49;003;Ambillou-Château;933;19;952
+49;307;Loire-Authion;49;004;Andard;2743;99;2842
+49;176;Le Lion-d'Angers;49;005;Andigné;421;6;427
+49;023;Beaupréau-en-Mauges;49;006;Andrezé;1911;58;1969
+49;228;Noyant-Villages;49;013;Auverse;412;11;423
+49;331;Segré-en-Anjou Bleu;49;014;Aviré;488;23;511
+49;328;Saumur;49;016;Bagneux;4302;160;4462
+49;018;Baugé-en-Anjou;49;018;Baugé;3689;81;3770
+49;307;Loire-Authion;49;019;Bauné;1755;63;1818
+49;021;Beaufort-en-Anjou;49;021;Beaufort-en-Vallée;6691;95;6786
+49;023;Beaupréau-en-Mauges;49;023;Beaupréau;7443;229;7672
+49;244;Mauges-sur-Loire;49;024;Beausse;372;10;382
+49;163;Jarzé Villages;49;025;Beauvau;294;2;296
+49;029;Blaison-Saint-Sulpice;49;029;Blaison-Gohier;1092;23;1115
+49;018;Baugé-en-Anjou;49;031;Bocé;674;15;689
+49;307;Loire-Authion;49;032;La Bohalle;1241;45;1286
+49;218;Montrevault-sur-Èvre;49;033;La Boissière-sur-Èvre;428;9;437
+49;244;Mauges-sur-Loire;49;034;Botz-en-Mauges;792;21;813
+49;331;Segré-en-Anjou Bleu;49;037;Le Bourg-d'Iré;827;39;866
+49;244;Mauges-sur-Loire;49;039;Bourgneuf-en-Mauges;661;18;679
+49;069;Orée d'Anjou;49;040;Bouzillé;1507;25;1532
+49;307;Loire-Authion;49;042;Brain-sur-l'Authion;3373;122;3495
+49;367;Erdre-en-Anjou;49;043;Brain-sur-Longuenée;942;14;956
+49;228;Noyant-Villages;49;044;Breil;250;12;262
+49;060;Bellevigne-les-Châteaux;49;046;Brézé;1223;29;1252
+49;125;Doué-en-Anjou;49;047;Brigné;468;11;479
+49;138;Les Bois d'Anjou;49;049;Brion;1185;21;1206
+49;050;Brissac Loire Aubance;49;050;Brissac-Quincé;3092;78;3170
+49;080;Les Hauts-d'Anjou;49;051;Brissarthe;632;11;643
+49;228;Noyant-Villages;49;052;Broc;329;9;338
+49;373;Lys-Haut-Layon;49;059;Les Cerqueux-sous-Passavant;496;10;506
+49;060;Bellevigne-les-Châteaux;49;060;Chacé;1406;33;1439
+49;228;Noyant-Villages;49;062;Chalonnes-sous-le-Lude;112;1;113
+49;080;Les Hauts-d'Anjou;49;065;Champigné;2190;89;2279
+49;345;Bellevigne-en-Layon;49;066;Champ-sur-Layon;953;18;971
+49;067;Chenillé-Champteussé;49;067;Champteussé-sur-Baconne;212;6;218
+49;069;Orée d'Anjou;49;069;Champtoceaux;2557;43;2600
+49;092;Chemillé-en-Anjou;49;071;Chanzeaux;1125;33;1158
+49;023;Beaupréau-en-Mauges;49;072;La Chapelle-du-Genêt;1184;36;1220
+49;248;Ombrée d'Anjou;49;073;La Chapelle-Hullin;135;2;137
+49;092;Chemillé-en-Anjou;49;074;La Chapelle-Rousselin;777;23;800
+49;244;Mauges-sur-Loire;49;075;La Chapelle-Saint-Florent;1440;38;1478
+49;331;Segré-en-Anjou Bleu;49;077;La Chapelle-sur-Oudon;650;31;681
+49;050;Brissac Loire Aubance;49;078;Charcé-Saint-Ellier-sur-Aubance;773;20;793
+49;018;Baugé-en-Anjou;49;079;Chartrené;57;1;58
+49;080;Les Hauts-d'Anjou;49;080;Châteauneuf-sur-Sarthe;3196;35;3231
+49;331;Segré-en-Anjou Bleu;49;081;Châtelais;656;31;687
+49;218;Montrevault-sur-Èvre;49;083;Chaudron-en-Mauges;1431;29;1460
+49;163;Jarzé Villages;49;084;Chaumont-d'Anjou;287;4;291
+49;218;Montrevault-sur-Èvre;49;085;La Chaussaire;820;17;837
+49;086;Terranjou;49;086;Chavagnes;1301;27;1328
+49;228;Noyant-Villages;49;087;Chavaignes;81;3;84
+49;248;Ombrée d'Anjou;49;088;Chazé-Henry;776;19;795
+49;050;Brissac Loire Aubance;49;091;Chemellier;774;20;794
+49;092;Chemillé-en-Anjou;49;092;Chemillé;7192;207;7399
+49;220;Morannes sur Sarthe-Daumeray;49;093;Chemiré-sur-Sarthe;234;3;237
+49;261;Gennes-Val-de-Loire;49;094;Chênehutte-Trèves-Cunault;985;25;1010
+49;067;Chenillé-Champteussé;49;095;Chenillé-Changé;130;2;132
+49;080;Les Hauts-d'Anjou;49;096;Cherré;565;3;568
+49;018;Baugé-en-Anjou;49;097;Cheviré-le-Rouge;937;21;958
+49;228;Noyant-Villages;49;098;Chigné;307;3;310
+49;018;Baugé-en-Anjou;49;101;Clefs;950;21;971
+49;248;Ombrée d'Anjou;49;103;Combrée;2783;58;2841
+49;125;Doué-en-Anjou;49;104;Concourson-sur-Layon;595;14;609
+49;080;Les Hauts-d'Anjou;49;105;Contigné;748;10;758
+49;307;Loire-Authion;49;106;Corné;3119;113;3232
+49;183;Val d'Erdre-Auxence;49;108;La Cornuaille;952;19;971
+49;092;Chemillé-en-Anjou;49;111;Cossé-d'Anjou;413;12;425
+49;050;Brissac Loire Aubance;49;115;Coutures;530;13;543
+49;018;Baugé-en-Anjou;49;116;Cuon;557;12;569
+49;307;Loire-Authion;49;117;La Daguenière;1255;45;1300
+49;328;Saumur;49;118;Dampierre-sur-Loire;303;11;314
+49;220;Morannes sur Sarthe-Daumeray;49;119;Daumeray;1505;26;1531
+49;228;Noyant-Villages;49;122;Dénezé-sous-le-Lude;298;9;307
+49;125;Doué-en-Anjou;49;125;Doué-la-Fontaine;7608;176;7784
+49;069;Orée d'Anjou;49;126;Drain;2112;36;2148
+49;018;Baugé-en-Anjou;49;128;Échemiré;590;13;603
+49;345;Bellevigne-en-Layon;49;133;Faveraye-Mâchelles;649;11;660
+49;345;Bellevigne-en-Layon;49;134;Faye-d'Anjou;1399;30;1429
+49;331;Segré-en-Anjou Bleu;49;136;La Ferrière-de-Flée;344;16;360
+49;218;Montrevault-sur-Èvre;49;137;Le Fief-Sauvin;1684;34;1718
+49;138;Les Bois d'Anjou;49;138;Fontaine-Guérin;955;30;985
+49;194;Mazé-Milon;49;139;Fontaine-Milon;662;12;674
+49;125;Doué-en-Anjou;49;141;Forges;399;9;408
+49;373;Lys-Haut-Layon;49;142;La Fosse-de-Tigné;237;2;239
+49;018;Baugé-en-Anjou;49;143;Fougeré;808;18;826
+49;218;Montrevault-sur-Èvre;49;145;Le Fuilet;1891;38;1929
+49;021;Beaufort-en-Anjou;49;147;Gée;538;59;597
+49;367;Erdre-en-Anjou;49;148;Gené;495;9;504
+49;261;Gennes-Val-de-Loire;49;149;Gennes;2391;40;2431
+49;228;Noyant-Villages;49;150;Genneteil;305;3;308
+49;023;Beaupréau-en-Mauges;49;151;Gesté;2759;84;2843
+49;092;Chemillé-en-Anjou;49;153;Valanjou;2098;61;2159
+49;261;Gennes-Val-de-Loire;49;154;Grézillé;623;11;634
+49;248;Ombrée d'Anjou;49;156;Grugé-l'Hôpital;269;5;274
+49;018;Baugé-en-Anjou;49;157;Le Guédeniau;387;9;396
+49;331;Segré-en-Anjou Bleu;49;158;L'Hôtellerie-de-Flée;527;25;552
+49;174;Huillé-Lézigné;49;159;Huillé;555;9;564
+49;023;Beaupréau-en-Mauges;49;162;Jallais;3409;104;3513
+49;163;Jarzé Villages;49;163;Jarzé;1843;15;1858
+49;023;Beaupréau-en-Mauges;49;165;La Jubaudière;1277;39;1316
+49;167;Les Garennes sur Loire;49;167;Juigné-sur-Loire;2734;53;2787
+49;180;Longué-Jumelles;49;168;Jumelles;1101;16;1117
+49;092;Chemillé-en-Anjou;49;169;La Jumellière;1340;39;1379
+49;069;Orée d'Anjou;49;172;Landemont;1893;32;1925
+49;228;Noyant-Villages;49;173;Lasse;262;4;266
+49;174;Huillé-Lézigné;49;174;Lézigné;760;12;772
+49;228;Noyant-Villages;49;175;Linières-Bouton;104;2;106
+49;069;Orée d'Anjou;49;177;Liré;2510;42;2552
+49;301;Sèvremoine;49;179;Le Longeron;2119;47;2166
+49;003;Tuffalun;49;181;Louerre;466;12;478
+49;183;Val d'Erdre-Auxence;49;183;Le Louroux-Béconnais;3270;57;3327
+49;331;Segré-en-Anjou Bleu;49;184;Louvaines;442;21;463
+49;163;Jarzé Villages;49;185;Lué-en-Baugeois;328;7;335
+49;050;Brissac Loire Aubance;49;186;Luigné;276;7;283
+49;331;Segré-en-Anjou Bleu;49;187;Marans;582;28;610
+49;080;Les Hauts-d'Anjou;49;189;Marigné;688;23;711
+49;244;Mauges-sur-Loire;49;190;Le Marillais;1090;29;1119
+49;086;Terranjou;49;191;Martigné-Briand;1966;48;2014
+49;194;Mazé-Milon;49;194;Mazé;5263;93;5356
+49;200;Longuenée-en-Anjou;49;196;La Meignanne;2260;103;2363
+49;228;Noyant-Villages;49;197;Meigné-le-Vicomte;339;4;343
+49;125;Doué-en-Anjou;49;198;Meigné;301;7;308
+49;092;Chemillé-en-Anjou;49;199;Melay;1581;46;1627
+49;200;Longuenée-en-Anjou;49;200;La Membrolle-sur-Longuenée;2034;27;2061
+49;228;Noyant-Villages;49;202;Méon;215;2;217
+49;244;Mauges-sur-Loire;49;204;Le Mesnil-en-Vallée;1411;37;1448
+49;301;Sèvremoine;49;206;Montfaucon-Montigné;2239;49;2288
+49;125;Doué-en-Anjou;49;207;Montfort;105;2;107
+49;331;Segré-en-Anjou Bleu;49;208;Montguillon;215;10;225
+49;244;Mauges-sur-Loire;49;212;Montjean-sur-Loire;3029;80;3109
+49;018;Baugé-en-Anjou;49;213;Montpollin;248;5;253
+49;218;Montrevault-sur-Èvre;49;218;Montrevault;1186;24;1210
+49;092;Chemillé-en-Anjou;49;225;Neuvy-en-Mauges;811;24;835
+49;248;Ombrée d'Anjou;49;226;Noëllet;406;9;415
+49;086;Terranjou;49;227;Notre-Dame-d'Allençon;727;9;736
+49;228;Noyant-Villages;49;228;Noyant;1725;92;1817
+49;331;Segré-en-Anjou Bleu;49;229;Noyant-la-Gravoyère;1869;89;1958
+49;003;Tuffalun;49;230;Noyant-la-Plaine;353;6;359
+49;373;Lys-Haut-Layon;49;232;Nueil-sur-Layon;1312;20;1332
+49;331;Segré-en-Anjou Bleu;49;233;Nyoiseau;1185;57;1242
+49;228;Noyant-Villages;49;234;Parçay-les-Pins;807;12;819
+49;323;Verrières-en-Anjou;49;238;Pellouailles-les-Vignes;2565;40;2605
+49;023;Beaupréau-en-Mauges;49;239;Le Pin-en-Mauges;1384;42;1426
+49;200;Longuenée-en-Anjou;49;242;Le Plessis-Macé;1294;26;1320
+49;023;Beaupréau-en-Mauges;49;243;La Poitevinière;1098;34;1132
+49;244;Mauges-sur-Loire;49;244;La Pommeraye;3979;106;4085
+49;018;Baugé-en-Anjou;49;245;Pontigné;225;5;230
+49;248;Ombrée d'Anjou;49;248;Pouancé;3305;133;3438
+49;367;Erdre-en-Anjou;49;249;La Pouëze;1994;28;2022
+49;248;Ombrée d'Anjou;49;250;La Prévière;237;7;244
+49;200;Longuenée-en-Anjou;49;251;Pruillé;718;15;733
+49;218;Montrevault-sur-Èvre;49;252;Le Puiset-Doré;1176;24;1200
+49;080;Les Hauts-d'Anjou;49;254;Querré;320;9;329
+49;345;Bellevigne-en-Layon;49;256;Rablay-sur-Layon;784;16;800
+49;301;Sèvremoine;49;258;La Renaudière;1042;23;1065
+49;261;Gennes-Val-de-Loire;49;261;Les Rosiers-sur-Loire;2352;46;2398
+49;301;Sèvremoine;49;263;Roussay;1241;27;1268
+49;301;Sèvremoine;49;264;Saint-André-de-la-Marche;2909;64;2973
+49;292;Val-du-Layon;49;265;Saint-Aubin-de-Luigné;1256;23;1279
+49;092;Chemillé-en-Anjou;49;268;Sainte-Christine;783;23;806
+49;069;Orée d'Anjou;49;270;Saint-Christophe-la-Couperie;801;14;815
+49;301;Sèvremoine;49;273;Saint-Crespin-sur-Moine;1579;35;1614
+49;060;Bellevigne-les-Châteaux;49;274;Saint-Cyr-en-Bourg;853;18;871
+49;244;Mauges-sur-Loire;49;276;Saint-Florent-le-Vieil;2834;75;2909
+49;331;Segré-en-Anjou Bleu;49;277;Sainte-Gemmes-d'Andigné;1429;68;1497
+49;261;Gennes-Val-de-Loire;49;279;Saint-Georges-des-Sept-Voies;666;9;675
+49;138;Les Bois d'Anjou;49;280;Saint-Georges-du-Bois;461;7;468
+49;092;Chemillé-en-Anjou;49;281;Saint-Georges-des-Gardes;1560;45;1605
+49;125;Doué-en-Anjou;49;282;Saint-Georges-sur-Layon;759;18;777
+49;301;Sèvremoine;49;285;Saint-Germain-sur-Moine;2971;65;3036
+49;373;Lys-Haut-Layon;49;286;Saint-Hilaire-du-Bois;1358;44;1402
+49;328;Saumur;49;287;Saint-Hilaire-Saint-Florent;4013;149;4162
+49;298;Saint-Léger-de-Linières;49;289;Saint-Jean-de-Linières;1796;31;1827
+49;167;Les Garennes sur Loire;49;290;Saint-Jean-des-Mauvrets;1833;58;1891
+49;292;Val-du-Layon;49;292;Saint-Lambert-du-Lattay;2155;25;2180
+49;328;Saumur;49;293;Saint-Lambert-des-Levées;3374;125;3499
+49;244;Mauges-sur-Loire;49;295;Saint-Laurent-de-la-Plaine;1602;42;1644
+49;069;Orée d'Anjou;49;296;Saint-Laurent-des-Autels;2259;38;2297
+49;244;Mauges-sur-Loire;49;297;Saint-Laurent-du-Mottay;714;19;733
+49;298;Saint-Léger-de-Linières;49;298;Saint-Léger-des-Bois;1898;32;1930
+49;092;Chemillé-en-Anjou;49;300;Saint-Lézin;766;22;788
+49;301;Sèvremoine;49;301;Saint-Macaire-en-Mauges;6967;153;7120
+49;018;Baugé-en-Anjou;49;303;Saint-Martin-d'Arcé;833;18;851
+49;261;Gennes-Val-de-Loire;49;304;Saint-Martin-de-la-Place;1141;19;1160
+49;331;Segré-en-Anjou Bleu;49;305;Saint-Martin-du-Bois;1007;48;1055
+49;307;Loire-Authion;49;307;Saint-Mathurin-sur-Loire;2416;88;2504
+49;248;Ombrée d'Anjou;49;309;Saint-Michel-et-Chanveaux;395;6;401
+49;023;Beaupréau-en-Mauges;49;312;Saint-Philbert-en-Mauges;400;12;412
+49;218;Montrevault-sur-Èvre;49;313;Saint-Pierre-Montlimart;3323;67;3390
+49;218;Montrevault-sur-Èvre;49;314;Saint-Quentin-en-Mauges;1040;21;1061
+49;018;Baugé-en-Anjou;49;315;Saint-Quentin-lès-Beaurepaire;312;7;319
+49;218;Montrevault-sur-Èvre;49;316;Saint-Rémy-en-Mauges;1394;28;1422
+49;050;Brissac Loire Aubance;49;317;Saint-Rémy-la-Varenne;946;24;970
+49;050;Brissac Loire Aubance;49;318;Saint-Saturnin-sur-Loire;1349;34;1383
+49;331;Segré-en-Anjou Bleu;49;319;Saint-Sauveur-de-Flée;319;15;334
+49;069;Orée d'Anjou;49;320;Saint-Sauveur-de-Landemont;994;17;1011
+49;029;Blaison-Saint-Sulpice;49;322;Saint-Sulpice;201;5;206
+49;323;Verrières-en-Anjou;49;323;Saint-Sylvain-d'Anjou;4955;257;5212
+49;218;Montrevault-sur-Èvre;49;324;La Salle-et-Chapelle-Aubry;1295;26;1321
+49;092;Chemillé-en-Anjou;49;325;La Salle-de-Vihiers;986;29;1015
+49;050;Brissac Loire Aubance;49;327;Saulgé-l'Hôpital;611;15;626
+49;331;Segré-en-Anjou Bleu;49;331;Segré;6922;332;7254
+49;080;Les Hauts-d'Anjou;49;335;Sœurdres;420;5;425
+49;377;Rives-du-Loir-en-Anjou;49;337;Soucelles;2591;41;2632
+49;373;Lys-Haut-Layon;49;342;Tancoigné;313;8;321
+49;345;Bellevigne-en-Layon;49;345;Thouarcé;1966;40;2006
+49;261;Gennes-Val-de-Loire;49;346;Le Thoureil;412;19;431
+49;373;Lys-Haut-Layon;49;348;Tigné;728;17;745
+49;301;Sèvremoine;49;349;Tillières;1836;40;1876
+49;301;Sèvremoine;49;350;Torfou;2259;50;2309
+49;092;Chemillé-en-Anjou;49;351;La Tourlandry;1396;40;1436
+49;248;Ombrée d'Anjou;49;354;Le Tremblay;378;8;386
+49;373;Lys-Haut-Layon;49;356;Trémont;357;9;366
+49;069;Orée d'Anjou;49;360;La Varenne;1796;30;1826
+49;050;Brissac Loire Aubance;49;363;Vauchrétien;1555;39;1594
+49;125;Doué-en-Anjou;49;365;Les Verchers-sur-Layon;884;20;904
+49;248;Ombrée d'Anjou;49;366;Vergonnes;286;4;290
+49;367;Erdre-en-Anjou;49;367;Vern-d'Anjou;2308;33;2341
+49;018;Baugé-en-Anjou;49;372;Le Vieil-Baugé;1253;28;1281
+49;373;Lys-Haut-Layon;49;373;Vihiers;2317;49;2366
+49;023;Beaupréau-en-Mauges;49;375;Villedieu-la-Blouère;2554;78;2632
+49;183;Val d'Erdre-Auxence;49;376;Villemoisan;681;8;689
+49;377;Rives-du-Loir-en-Anjou;49;377;Villevêque;3060;53;3113
+49;373;Lys-Haut-Layon;49;379;Le Voide;671;18;689
+49;018;Baugé-en-Anjou;49;380;Vaulandry;309;7;316
+49;160;Ingrandes-Le Fresne sur Loire;49;382;Le Fresne-sur-Loire;987;23;1010
+50;041;La Hague;50;001;Acqueville;611;18;629
+50;400;Picauville;50;005;Amfreville;287;4;291
+50;550;Saint-Sauveur-Villages;50;007;Ancteville;212;1;213
+50;565;Sartilly-Baie-Bocage;50;009;Angey;287;7;294
+50;099;Carentan-les-Marais;50;010;Angoville-au-Plain;100;2;102
+50;215;Gouville-sur-Mer;50;014;Anneville-sur-Mer;241;5;246
+50;487;Saint-James;50;018;Argouges;502;2;504
+50;041;La Hague;50;020;Auderville;215;6;221
+50;236;La Haye;50;035;Baudreville;75;1;76
+50;260;Juvigny les Vallées;50;037;La Bazoge;142;7;149
+50;041;La Hague;50;041;Beaumont-Hague;1356;39;1395
+50;260;Juvigny les Vallées;50;043;Bellefontaine;140;5;145
+50;188;Folligny;50;047;La Beslière;158;4;162
+50;523;Sainte-Mère-Église;50;051;Beuzeville-au-Plain;47;1;48
+50;256;Isigny-le-Buat;50;053;Les Biards;423;10;433
+50;359;Mortain-Bocage;50;056;Bion;368;8;376
+50;041;La Hague;50;057;Biville;497;15;512
+50;215;Gouville-sur-Mer;50;061;Boisroger;259;3;262
+50;236;La Haye;50;063;Bolleville;362;6;368
+50;041;La Hague;50;073;Branville-Hague;165;5;170
+50;601;Torigny-les-Villes;50;075;Brectouville;168;2;170
+50;099;Carentan-les-Marais;50;080;Brévands;300;9;309
+50;082;Bricquebec-en-Cotentin;50;082;Bricquebec;3972;103;4075
+50;099;Carentan-les-Marais;50;089;Brucheville;138;5;143
+50;090;Buais-Les-Monts;50;090;Buais;487;7;494
+50;095;Canisy;50;095;Canisy;1047;26;1073
+50;099;Carentan-les-Marais;50;099;Carentan;5841;87;5928
+50;487;Saint-James;50;100;Carnet;496;10;506
+50;523;Sainte-Mère-Église;50;103;Carquebut;296;7;303
+50;099;Carentan-les-Marais;50;107;Catz;109;6;115
+50;256;Isigny-le-Buat;50;113;Chalandrey;304;4;308
+50;565;Sartilly-Baie-Bocage;50;116;Champcey;235;5;240
+50;431;Remilly Les Marais;50;119;Les Champs-de-Losque;198;2;200
+50;239;Thèreval;50;123;La Chapelle-en-Juger;656;14;670
+50;260;Juvigny les Vallées;50;125;Chasseguey;83;2;85
+50;523;Sainte-Mère-Église;50;127;Chef-du-Pont;671;5;676
+50;393;Percy-en-Normandie;50;128;Le Chefresne;305;5;310
+50;129;Cherbourg-en-Cotentin;50;129;Cherbourg-Octeville;35338;1064;36402
+50;260;Juvigny les Vallées;50;131;Chérencé-le-Roussel;277;9;286
+50;168;Ducey-Les Chéris;50;132;Les Chéris;256;9;265
+50;391;Grandparigny;50;133;Chèvreville;216;7;223
+50;363;Moyon Villages;50;134;Chevry;109;0;109
+50;273;Montsenelle;50;136;Coigny;167;4;171
+50;419;Quettreville-sur-Sienne;50;140;Contrières;367;9;376
+50;400;Picauville;50;153;Cretteville;204;3;207
+50;487;Saint-James;50;154;La Croix-Avranchin;439;13;452
+50;412;Port-Bail-sur-Mer;50;160;Denneville;576;11;587
+50;041;La Hague;50;163;Digulleville;257;8;265
+50;168;Ducey-Les Chéris;50;168;Ducey;2543;52;2595
+50;523;Sainte-Mère-Église;50;170;Écoquenéauville;78;6;84
+50;041;La Hague;50;171;Éculleville;27;1;28
+50;129;Cherbourg-en-Cotentin;50;173;Équeurdreville-Hainneville;16313;491;16804
+50;591;Le Teilleul;50;179;Ferrières;50;0;50
+50;041;La Hague;50;187;Flottemanville-Hague;994;30;1024
+50;436;Romagny Fontenay;50;189;Fontenay;313;7;320
+50;523;Sainte-Mère-Église;50;191;Foucarville;124;0;124
+50;197;Gavray-sur-Sienne;50;197;Gavray;1423;17;1440
+50;629;Vesly;50;201;Gerville-la-Forêt;93;1;94
+50;601;Torigny-les-Villes;50;202;Giéville;679;12;691
+50;129;Cherbourg-en-Cotentin;50;203;La Glacerie;5867;176;6043
+50;236;La Haye;50;204;Glatigny;142;4;146
+50;400;Picauville;50;212;Gourbesville;166;6;172
+50;546;Bourgvallées;50;213;Gourfaleur;459;12;471
+50;215;Gouville-sur-Mer;50;215;Gouville-sur-Mer;2044;64;2108
+50;041;La Hague;50;220;Gréville-Hague;692;21;713
+50;419;Quettreville-sur-Sienne;50;223;Guéhébert;133;0;133
+50;601;Torigny-les-Villes;50;224;Guilberville;1225;15;1240
+50;236;La Haye;50;236;La Haye-du-Puits;1462;68;1530
+50;239;Thèreval;50;239;Hébécrevon;1132;31;1163
+50;041;La Hague;50;242;Herqueville;152;5;157
+50;419;Quettreville-sur-Sienne;50;244;Hérenguerville;200;6;206
+50;591;Le Teilleul;50;245;Heussé;212;4;216
+50;409;Pont-Hébert;50;248;Le Hommet-d'Arthenay;343;172;515
+50;099;Carentan-les-Marais;50;249;Houesville;285;8;293
+50;400;Picauville;50;250;Houtteville;70;0;70
+50;591;Le Teilleul;50;254;Husson;170;6;176
+50;419;Quettreville-sur-Sienne;50;255;Hyenville;351;10;361
+50;041;La Hague;50;257;Jobourg;493;15;508
+50;260;Juvigny les Vallées;50;260;Juvigny-le-Tertre;603;12;615
+50;273;Montsenelle;50;273;Lithaire;576;8;584
+50;292;Marigny-Le-Lozon;50;280;Lozon;304;4;308
+50;410;Pontorson;50;284;Macey;108;0;108
+50;256;Isigny-le-Buat;50;286;La Mancellière;278;12;290
+50;546;Bourgvallées;50;287;La Mancellière-sur-Vire;520;14;534
+50;292;Marigny-Le-Lozon;50;292;Marigny;2383;54;2437
+50;391;Grandparigny;50;293;Martigny;276;8;284
+50;197;Gavray-sur-Sienne;50;301;Le Mesnil-Amand;160;4;164
+50;256;Isigny-le-Buat;50;306;Le Mesnil-Bœufs;184;5;189
+50;550;Saint-Sauveur-Villages;50;308;Le Mesnilbus;349;2;351
+50;188;Folligny;50;309;Le Mesnil-Drey;224;4;228
+50;546;Bourgvallées;50;313;Le Mesnil-Herman;140;1;141
+50;363;Moyon Villages;50;316;Le Mesnil-Opac;249;12;261
+50;260;Juvigny les Vallées;50;318;Le Mesnil-Rainfray;212;1;213
+50;197;Gavray-sur-Sienne;50;320;Le Mesnil-Rogues;146;2;148
+50;256;Isigny-le-Buat;50;322;Le Mesnil-Thébault;281;13;294
+50;260;Juvigny les Vallées;50;323;Le Mesnil-Tôve;232;5;237
+50;431;Remilly Les Marais;50;325;Le Mesnil-Vigot;221;4;225
+50;391;Grandparigny;50;329;Milly;327;9;336
+50;236;La Haye;50;330;Mobecq;238;7;245
+50;400;Picauville;50;333;Les Moitiers-en-Bauptois;318;5;323
+50;487;Saint-James;50;337;Montanel;338;2;340
+50;388;Orval sur Sienne;50;339;Montchaton;294;11;305
+50;236;La Haye;50;343;Montgardon;470;7;477
+50;256;Isigny-le-Buat;50;344;Montgothier;239;11;250
+50;256;Isigny-le-Buat;50;346;Montigny;237;7;244
+50;099;Carentan-les-Marais;50;348;Montmartin-en-Graignes;606;8;614
+50;215;Gouville-sur-Mer;50;354;Montsurvent;483;13;496
+50;565;Sartilly-Baie-Bocage;50;355;Montviron;340;4;344
+50;359;Mortain-Bocage;50;359;Mortain;1528;220;1748
+50;363;Moyon Villages;50;363;Moyon;1093;23;1116
+50;256;Isigny-le-Buat;50;367;Naftel;177;6;183
+50;590;Le Tanu;50;377;Noirpalu;105;0;105
+50;492;Saint-Jean-d'Elle;50;380;Notre-Dame-d'Elle;179;3;182
+50;359;Mortain-Bocage;50;381;Notre-Dame-du-Touchet;626;26;652
+50;041;La Hague;50;385;Omonville-la-Petite;135;4;139
+50;041;La Hague;50;386;Omonville-la-Rogue;444;13;457
+50;388;Orval sur Sienne;50;388;Orval;853;27;880
+50;391;Grandparigny;50;391;Parigny;1824;68;1892
+50;393;Percy-en-Normandie;50;393;Percy;2295;101;2396
+50;082;Bricquebec-en-Cotentin;50;396;Les Perques;209;5;214
+50;400;Picauville;50;400;Picauville;1907;11;1918
+50;444;Saint-Amand-Villages;50;404;Placy-Montaigu;234;2;236
+50;409;Pont-Hébert;50;409;Pont-Hébert;1581;38;1619
+50;410;Pontorson;50;410;Pontorson;3826;73;3899
+50;412;Port-Bail-sur-Mer;50;412;Portbail;1491;42;1533
+50;492;Saint-Jean-d'Elle;50;414;Précorbin;519;7;526
+50;273;Montsenelle;50;415;Prétot-Sainte-Suzanne;299;3;302
+50;129;Cherbourg-en-Cotentin;50;416;Querqueville;5036;151;5187
+50;082;Bricquebec-en-Cotentin;50;418;Quettetot;696;18;714
+50;419;Quettreville-sur-Sienne;50;419;Quettreville-sur-Sienne;1496;22;1518
+50;523;Sainte-Mère-Église;50;427;Ravenoville;254;5;259
+50;431;Remilly Les Marais;50;431;Remilly-sur-Lozon;653;6;659
+50;565;Sartilly-Baie-Bocage;50;434;La Rochelle-Normande;350;11;361
+50;436;Romagny Fontenay;50;436;Romagny;965;36;1001
+50;550;Saint-Sauveur-Villages;50;438;La Ronde-Haye;340;10;350
+50;167;Dragey-Ronthon;50;439;Ronthon;229;7;236
+50;639;Villedieu-les-Poêles-Rouffigny;50;440;Rouffigny;314;4;318
+50;492;Saint-Jean-d'Elle;50;441;Rouxeville;384;10;394
+50;444;Saint-Amand-Villages;50;444;Saint-Amand;2266;55;2321
+50;550;Saint-Sauveur-Villages;50;449;Saint-Aubin-du-Perron;258;1;259
+50;099;Carentan-les-Marais;50;458;Saint-Côme-du-Mont;498;10;508
+50;041;La Hague;50;460;Sainte-Croix-Hague;787;24;811
+50;095;Canisy;50;465;Saint-Ébremond-de-Bonfossé;719;31;750
+50;564;Terre-et-Marais;50;470;Saint-Georges-de-Bohon;419;6;425
+50;041;La Hague;50;477;Saint-Germain-des-Vaux;310;9;319
+50;484;Saint-Hilaire-du-Harcouët;50;484;Saint-Hilaire-du-Harcouët;3729;275;4004
+50;099;Carentan-les-Marais;50;485;Saint-Hilaire-Petitville;1349;27;1376
+50;487;Saint-James;50;487;Saint-James;2757;67;2824
+50;492;Saint-Jean-d'Elle;50;492;Saint-Jean-des-Baisants;1276;33;1309
+50;359;Mortain-Bocage;50;494;Saint-Jean-du-Corail;237;6;243
+50;273;Montsenelle;50;497;Saint-Jores;370;5;375
+50;493;Saint-Jean-des-Champs;50;501;Saint-Léger;94;0;94
+50;412;Port-Bail-sur-Mer;50;503;Saint-Lô-d'Ourville;489;15;504
+50;591;Le Teilleul;50;508;Sainte-Marie-du-Bois;59;5;64
+50;484;Saint-Hilaire-du-Harcouët;50;515;Saint-Martin-de-Landelles;1126;25;1151
+50;025;Avranches;50;516;Saint-Martin-des-Champs;2348;90;2438
+50;082;Bricquebec-en-Cotentin;50;520;Saint-Martin-le-Hébert;168;2;170
+50;523;Sainte-Mère-Église;50;523;Sainte-Mère-Église;1606;27;1633
+50;550;Saint-Sauveur-Villages;50;524;Saint-Michel-de-la-Pierre;219;6;225
+50;099;Carentan-les-Marais;50;534;Saint-Pellerin;358;5;363
+50;236;La Haye;50;544;Saint-Rémy-des-Landes;213;2;215
+50;546;Bourgvallées;50;545;Saint-Romphaire;760;16;776
+50;546;Bourgvallées;50;546;Saint-Samson-de-Bonfossé;881;21;902
+50;550;Saint-Sauveur-Villages;50;550;Saint-Sauveur-Lendelin;1748;116;1864
+50;090;Buais-Les-Monts;50;557;Saint-Symphorien-des-Monts;124;3;127
+50;236;La Haye;50;558;Saint-Symphorien-le-Valois;812;21;833
+50;493;Saint-Jean-des-Champs;50;561;Saint-Ursin;184;2;186
+50;564;Terre-et-Marais;50;564;Sainteny;903;23;926
+50;565;Sartilly-Baie-Bocage;50;565;Sartilly;1603;31;1634
+50;215;Gouville-sur-Mer;50;573;Servigny;202;3;205
+50;546;Bourgvallées;50;581;Soulles;487;4;491
+50;582;Sourdeval;50;582;Sourdeval;2710;58;2768
+50;197;Gavray-sur-Sienne;50;583;Sourdeval-les-Bois;227;2;229
+50;236;La Haye;50;586;Surville;197;2;199
+50;591;Le Teilleul;50;591;Le Teilleul;1183;12;1195
+50;041;La Hague;50;600;Tonneville;586;18;604
+50;601;Torigny-les-Villes;50;601;Torigni-sur-Vire;2325;26;2351
+50;129;Cherbourg-en-Cotentin;50;602;Tourlaville;15995;481;16476
+50;419;Quettreville-sur-Sienne;50;605;Trelly;652;18;670
+50;041;La Hague;50;611;Urville-Nacqueville;2019;61;2080
+50;082;Bricquebec-en-Cotentin;50;614;Le Valdécie;144;4;148
+50;041;La Hague;50;620;Vasteville;1117;34;1151
+50;550;Saint-Sauveur-Villages;50;622;Vaudrimesnil;475;12;487
+50;041;La Hague;50;623;Vauville;316;10;326
+50;582;Sourdeval;50;625;Vengeons;446;6;452
+50;487;Saint-James;50;627;Vergoncey;188;10;198
+50;410;Pontorson;50;630;Vessey;384;5;389
+50;099;Carentan-les-Marais;50;631;Les Veys;438;10;448
+50;256;Isigny-le-Buat;50;632;Vezins;261;7;268
+50;492;Saint-Jean-d'Elle;50;635;Vidouville;140;2;142
+50;099;Carentan-les-Marais;50;636;Vierville;30;4;34
+50;359;Mortain-Bocage;50;638;Villechien;170;5;175
+50;639;Villedieu-les-Poêles-Rouffigny;50;639;Villedieu-les-Poêles;3538;63;3601
+50;487;Saint-James;50;640;Villiers-le-Pré;187;5;192
+50;400;Picauville;50;642;Vindefontaine;311;8;319
+50;484;Saint-Hilaire-du-Harcouët;50;644;Virey;995;32;1027
+50;082;Bricquebec-en-Cotentin;50;646;Le Vrétot;637;18;655
+51;158;Val-des-Marais;51;021;Aulnay-aux-Planches;88;1;89
+51;158;Val-des-Marais;51;024;Aulnizeux;28;2;30
+51;030;Aÿ-Champagne;51;030;Ay;3593;53;3646
+51;030;Aÿ-Champagne;51;064;Bisseuil;603;7;610
+51;075;Bourgogne-Fresne;51;075;Bourgogne;997;24;1021
+51;171;Cormicy;51;171;Cormicy;1445;26;1471
+51;075;Bourgogne-Fresne;51;261;Fresne-lès-Reims;425;9;434
+51;612;Blancs-Coteaux;51;271;Gionges;242;75;317
+51;564;Val de Livre;51;331;Louvois;328;4;332
+51;030;Aÿ-Champagne;51;347;Mareuil-sur-Ay;1113;26;1139
+51;158;Val-des-Marais;51;383;Morains;96;1;97
+51;248;Fère-Champenoise;51;405;Normée;62;0;62
+51;612;Blancs-Coteaux;51;411;Oger;506;10;516
+52;182;Éclaron-Braucourt-Sainte-Livière;51;494;Sainte-Livière;269;3;272
+51;564;Val de Livre;51;564;Tauxières-Mutry;279;12;291
+51;611;Vert-Toulon;51;575;Toulon-la-Montagne;25;0;25
+51;612;Blancs-Coteaux;51;612;Vertus;2345;85;2430
+51;612;Blancs-Coteaux;51;651;Voipreux;239;6;245
+51;171;Cormicy;51;664;Gernicourt;42;0;42
+52;088;Ceffonds;52;010;Anglus;58;5;63
+52;140;Colombey les Deux Églises;52;018;Argentolles;38;0;38
+52;273;Larivière-Arnoncourt;52;020;Arnoncourt-sur-Apance;18;1;19
+52;497;Troisfontaines-la-Ville;52;032;Avrainville;136;3;139
+52;449;Saints-Geosmes;52;036;Balesmes-sur-Marne;236;7;243
+52;400;Le Châtelet-sur-Meuse;52;041;Beaucharmoy;47;0;47
+52;140;Colombey les Deux Églises;52;049;Biernes;41;2;43
+52;140;Colombey les Deux Églises;52;052;Blaise;81;3;84
+52;008;Andelot-Blancheville;52;054;Blancheville;102;1;103
+52;064;Bourmont-entre-Meuse-et-Mouzon;52;064;Bourmont;397;26;423
+52;182;Éclaron-Braucourt-Sainte-Livière;52;068;Braucourt;176;3;179
+52;491;Thonnance-les-Moulins;52;071;Bressoncourt;3;2;5
+52;123;Chevillon;52;073;Breuil-sur-Marne;107;1;108
+52;197;Fayl-Billot;52;077;Broncourt;62;1;63
+52;121;Chaumont;52;078;Brottes;783;43;826
+52;491;Thonnance-les-Moulins;52;080;Brouthières;8;0;8
+52;426;Rizaucourt-Buchey;52;081;Buchey;22;0;22
+52;140;Colombey les Deux Églises;52;100;Champcourt;55;0;55
+52;432;Rolampont;52;111;Charmoilles;87;4;91
+52;197;Fayl-Billot;52;112;Charmoy;83;2;85
+52;189;Le Val-d'Esnoms;52;117;Chatoillenot;120;8;128
+52;074;Breuvannes-en-Bassigny;52;139;Colombey-lès-Choiseul;98;4;102
+52;140;Colombey les Deux Églises;52;140;Colombey-les-Deux-Églises;352;16;368
+52;083;Champsevraine;52;143;Corgirnon;300;7;307
+52;269;Langres;52;144;Corlée;204;4;208
+52;189;Le Val-d'Esnoms;52;150;Courcelles-Val-d'Esnoms;120;0;120
+52;114;Châteauvillain;52;153;Créancey;187;3;190
+52;205;Foulain;52;154;Crenay;229;2;231
+52;353;Nogent;52;176;Donnemarie;60;3;63
+52;411;Rives Dervoises;52;180;Droyes;428;6;434
+52;332;Val-de-Meuse;52;186;Épinant;78;1;79
+52;187;Épizon;52;187;Épizon;138;2;140
+52;353;Nogent;52;191;Essey-les-Eaux;52;0;52
+52;114;Châteauvillain;52;192;Essey-les-Ponts;100;0;100
+52;497;Troisfontaines-la-Ville;52;202;Flornoy;82;3;85
+52;377;Parnoy-en-Bassigny;52;209;Fresnoy-en-Bassigny;122;3;125
+70;122;Champlitte;52;210;Frettes;114;4;118
+52;060;Bourbonne-les-Bains;52;215;Genrupt;58;0;58
+52;064;Bourmont-entre-Meuse-et-Mouzon;52;224;Gonaincourt;53;0;53
+52;064;Bourmont-entre-Meuse-et-Mouzon;52;225;Goncourt;229;8;237
+52;265;Bayard-sur-Marne;52;226;Gourzon;488;12;500
+52;288;Lezéville;52;236;Harméville;39;0;39
+52;140;Colombey les Deux Églises;52;238;Harricourt;47;0;47
+52;529;Villegusien-le-Lac;52;239;Heuilley-Cotton;290;7;297
+52;246;Humes-Jorquenay;52;252;Jorquenay;140;3;143
+52;251;Jonchery;52;259;Laharmand;127;4;131
+52;094;Vals-des-Tilles;52;261;Lamargelle-aux-Bois;20;0;20
+52;140;Colombey les Deux Églises;52;262;Lamothe-en-Blaisy;55;1;56
+52;173;Domremy-Landéville;52;263;Landéville;16;1;17
+52;288;Lezéville;52;268;Laneuville-au-Bois;38;0;38
+52;432;Rolampont;52;270;Lannes;177;0;177
+52;140;Colombey les Deux Églises;52;279;Lavilleneuve-aux-Fresnes;22;0;22
+52;332;Val-de-Meuse;52;281;Lécourt;56;1;57
+52;332;Val-de-Meuse;52;283;Lénizeul;90;0;90
+52;411;Rives Dervoises;52;293;Longeville-sur-la-Laines;409;11;420
+52;411;Rives Dervoises;52;296;Louze;299;12;311
+52;456;Saint-Urbain-Maconcourt;52;299;Maconcourt;42;1;43
+52;058;Bologne;52;309;Marault;247;5;252
+52;114;Châteauvillain;52;314;Marmesse;62;0;62
+52;332;Val-de-Meuse;52;317;Maulain;63;0;63
+52;074;Breuvannes-en-Bassigny;52;324;Meuvy;78;1;79
+52;388;Pierremont-sur-Amance;52;329;Montesson;37;0;37
+52;331;La Porte du Der;52;331;Montier-en-Der;1953;57;2010
+52;242;Haute-Amance;52;333;Montlandon;170;1;171
+52;469;Semoutiers-Montsaon;52;339;Montsaon;399;6;405
+52;405;Le Montsaugeonnais;52;340;Montsaugeon;83;1;84
+52;094;Vals-des-Tilles;52;345;Musseau;49;0;49
+52;064;Bourmont-entre-Meuse-et-Mouzon;52;351;Nijon;102;0;102
+52;353;Nogent;52;361;Odival;189;4;193
+52;274;Latrecey-Ormoy-sur-Aube;52;368;Ormoy-sur-Aube;54;3;57
+52;187;Épizon;52;379;Pautaines-Augeville;21;2;23
+52;292;Longeau-Percey;52;381;Percey-le-Pautel;208;6;214
+52;529;Villegusien-le-Lac;52;387;Piépape;93;1;94
+52;384;Perrogney-les-Fontaines;52;389;Pierrefontaines;28;0;28
+52;529;Villegusien-le-Lac;52;402;Prangey;189;5;194
+52;140;Colombey les Deux Églises;52;404;Pratz;15;0;15
+52;405;Le Montsaugeonnais;52;405;Prauthoy;395;11;406
+52;265;Bayard-sur-Marne;52;408;Prez-sur-Marne;216;5;221
+52;211;Froncles;52;409;Provenchères-sur-Marne;58;0;58
+52;332;Val-de-Meuse;52;410;Provenchères-sur-Meuse;236;5;241
+52;411;Rives Dervoises;52;411;Puellemontier;193;18;211
+52;050;Biesles;52;412;Le Puits-des-Mèzes;197;7;204
+52;332;Val-de-Meuse;52;417;Ravennefontaines;68;2;70
+52;332;Val-de-Meuse;52;418;Récourt;62;0;62
+52;331;La Porte du Der;52;427;Robert-Magny;329;8;337
+52;058;Bologne;52;434;Roôcourt-la-Côte;209;3;212
+52;242;Haute-Amance;52;435;Rosoy-sur-Amance;193;3;196
+52;479;Sommevoire;52;441;Rozières;66;1;67
+52;449;Saints-Geosmes;52;449;Saints-Geosmes;880;25;905
+52;031;Autreville-sur-la-Renne;52;451;Saint-Martin-sur-la-Renne;83;1;84
+52;529;Villegusien-le-Lac;52;454;Saint-Michel;106;0;106
+52;251;Jonchery;52;460;Sarcicourt;181;3;184
+52;177;Doulaincourt-Saucourt;52;462;Saucourt-sur-Rognon;142;0;142
+52;088;Ceffonds;52;466;Sauvage-Magny;52;1;53
+52;118;Chatonrupt-Sommermont;52;477;Sommermont;53;1;54
+52;123;Chevillon;52;478;Sommeville;278;4;282
+52;491;Thonnance-les-Moulins;52;481;Soulaincourt;28;0;28
+52;242;Haute-Amance;52;496;Troischamps;65;0;65
+52;432;Rolampont;52;498;Tronchoy;56;2;58
+52;031;Autreville-sur-la-Renne;52;501;Valdelancourt;91;4;95
+52;544;Voisey;52;508;Vaux-la-Douce;25;0;25
+52;405;Le Montsaugeonnais;52;509;Vaux-sous-Aubigny;710;10;720
+52;383;Perrancey-les-Vieux-Moulins;52;521;Vieux-Moulins;76;1;77
+52;060;Bourbonne-les-Bains;52;527;Villars-Saint-Marcellin;102;1;103
+52;529;Villegusien-le-Lac;52;529;Villegusien-le-Lac;305;5;310
+52;094;Vals-des-Tilles;52;530;Villemervry;28;0;28
+52;094;Vals-des-Tilles;52;531;Villemoron;48;1;49
+52;497;Troisfontaines-la-Ville;52;532;Villiers-aux-Bois;116;1;117
+52;178;Doulevant-le-Château;52;533;Villiers-aux-Chênes;60;3;63
+52;230;Gudmont-Villiers;52;537;Villiers-sur-Marne;98;2;100
+53;124;Prée-d'Anjou;53;004;Ampoigné;559;9;568
+53;029;Bierné-les-Villages;53;006;Argenton-Notre-Dame;216;4;220
+53;062;Château-Gontier-sur-Mayenne;53;014;Azé;3408;134;3542
+53;017;Val-du-Maine;53;017;Ballée;697;24;721
+53;029;Bierné-les-Villages;53;029;Bierné;678;18;696
+53;228;Blandouet-Saint Jean;53;032;Blandouet;190;2;192
+53;118;Le Housseau-Brétignolles;53;044;Brétignolles-le-Moulin;58;0;58
+53;255;Sainte-Suzanne-et-Chammes;53;050;Chammes;352;7;359
+53;062;Château-Gontier-sur-Mayenne;53;062;Château-Gontier;11852;466;12318
+53;097;Évron;53;065;Châtres-la-Forêt;790;19;809
+53;161;Montsûrs;53;092;Deux-Évailles;194;5;199
+53;017;Val-du-Maine;53;095;Épineux-le-Seguin;259;3;262
+53;097;Évron;53;097;Évron;7059;195;7254
+53;104;Gennes-Longuefuye;53;104;Gennes-sur-Glaize;1008;16;1024
+53;124;Prée-d'Anjou;53;124;Laigné;834;34;868
+53;136;La Roche-Neuville;53;136;Loigné-sur-Mayenne;947;31;978
+53;137;Loiron-Ruillé;53;137;Loiron;1740;32;1772
+53;104;Gennes-Longuefuye;53;138;Longuefuye;322;7;329
+53;161;Montsûrs;53;159;Montourtier;364;5;369
+53;161;Montsûrs;53;161;Montsûrs;1953;43;1996
+53;185;Pré-en-Pail-Saint-Samson;53;185;Pré-en-Pail;1873;79;1952
+53;137;Loiron-Ruillé;53;194;Ruillé-le-Gravelais;1005;31;1036
+53;161;Montsûrs;53;205;Saint-Céneré;471;8;479
+53;097;Évron;53;207;Saint-Christophe-du-Luat;765;15;780
+53;062;Château-Gontier-sur-Mayenne;53;215;Saint-Fort;1690;66;1756
+53;228;Blandouet-Saint Jean;53;228;Saint-Jean-sur-Erve;386;12;398
+53;029;Bierné-les-Villages;53;231;Saint-Laurent-des-Mortiers;180;5;185
+53;249;Vimartin-sur-Orthe;53;239;Saint-Martin-de-Connée;419;6;425
+53;029;Bierné-les-Villages;53;241;Saint-Michel-de-Feins;178;5;183
+53;161;Montsûrs;53;244;Saint-Ouën-des-Vallons;180;1;181
+53;249;Vimartin-sur-Orthe;53;249;Saint-Pierre-sur-Orthe;463;7;470
+53;185;Pré-en-Pail-Saint-Samson;53;252;Saint-Samson;418;8;426
+53;136;La Roche-Neuville;53;254;Saint-Sulpice;247;7;254
+53;255;Sainte-Suzanne-et-Chammes;53;255;Sainte-Suzanne;926;24;950
+53;249;Vimartin-sur-Orthe;53;274;Vimarcé;231;1;232
+54;099;Val de Briey;54;099;Briey;5619;188;5807
+54;099;Val de Briey;54;341;Mance;607;14;621
+54;099;Val de Briey;54;342;Mancieulles;1843;29;1872
+54;557;Bois-de-Haye;54;506;Sexey-les-Bois;385;6;391
+54;557;Bois-de-Haye;54;557;Velaine-en-Haye;1921;90;2011
+55;040;Beausite;55;006;Amblaincourt;15;0;15
+55;184;Euville;55;016;Aulnois-sous-Vertuzey;313;10;323
+55;388;Noyers-Auzécourt;55;019;Auzécourt;90;3;93
+55;117;Clermont-en-Argonne;55;020;Auzéville-en-Argonne;186;5;191
+55;150;Demange-Baudignécourt;55;030;Baudignécourt;62;0;62
+55;551;Vigneulles-lès-Hattonchâtel;55;052;Billy-sous-les-Côtes;118;3;121
+55;385;Nixéville-Blercourt;55;056;Blercourt;143;1;144
+55;389;Nubécourt;55;086;Bulainville;44;2;46
+55;093;Buxières-sous-les-Côtes;55;092;Buxerulles;85;1;86
+55;358;Chanteraine;55;112;Chennevières;29;0;29
+55;258;Geville;55;126;Corniéville;177;6;183
+55;518;Cousances-lès-Triconville;55;131;Cousances-au-Bois;61;0;61
+55;551;Vigneulles-lès-Hattonchâtel;55;136;Creuë;217;3;220
+55;274;Lamorville;55;151;Deuxnouds-aux-Bois;46;1;47
+55;040;Beausite;55;152;Deuxnouds-devant-Beauzée;53;2;55
+55;179;Erneville-aux-Bois;55;161;Domremy-aux-Bois;58;2;60
+55;537;Douaumont-Vaux;55;164;Douaumont;4;0;4
+55;442;Raival;55;176;Érize-la-Grande;87;0;87
+55;389;Nubécourt;55;190;Fleury-sur-Aire;87;1;88
+55;123;Les Hauts-de-Chée;55;203;Génicourt-sous-Condé;40;4;44
+55;026;Badonvilliers-Gérauvilliers;55;205;Gérauvilliers;60;1;61
+55;258;Geville;55;213;Gironville-sous-les-Côtes;190;6;196
+55;267;Lachaussée;55;223;Hadonville-lès-Lachaussée;35;0;35
+55;571;Vilosnes-Haraumont;55;230;Haraumont;52;2;54
+55;123;Les Hauts-de-Chée;55;231;Hargeville-sur-Chée;128;2;130
+55;551;Vigneulles-lès-Hattonchâtel;55;233;Hattonchâtel;100;2;102
+55;551;Vigneulles-lès-Hattonchâtel;55;234;Hattonville;187;3;190
+55;500;Spincourt;55;235;Haucourt-la-Rigole;65;0;65
+55;267;Lachaussée;55;238;Haumont-lès-Lachaussée;77;1;78
+55;002;Abaucourt-Hautecourt;55;240;Hautecourt-lès-Broville;32;2;34
+55;500;Spincourt;55;249;Houdelaucourt-sur-Othain;57;0;57
+55;117;Clermont-en-Argonne;55;259;Jubécourt;71;0;71
+55;386;Nonsard-Lamarche;55;273;Lamarche-en-Woëvre;23;2;25
+55;274;Lamorville;55;283;Lavignéville;58;1;59
+55;276;Landrecourt-Lempire;55;287;Lempire-aux-Bois;53;1;54
+55;012;Apremont-la-Forêt;55;294;Liouville;60;1;61
+55;123;Les Hauts-de-Chée;55;305;Louppy-sur-Chée;127;2;129
+55;179;Erneville-aux-Bois;55;308;Loxéville;43;0;43
+55;215;Gondrecourt-le-Château;55;309;Luméville-en-Ornois;51;0;51
+55;114;Chonville-Malaumont;55;314;Malaumont;35;0;35
+55;123;Les Hauts-de-Chée;55;318;Les Marats;109;2;111
+55;012;Apremont-la-Forêt;55;319;Marbotte;61;2;63
+55;254;Les Trois-Domaines;55;342;Mondrecourt;24;0;24
+55;358;Chanteraine;55;390;Oëy;61;3;64
+55;500;Spincourt;55;392;Ollières;13;0;13
+55;191;Foameix-Ornel;55;393;Ornel;13;2;15
+55;117;Clermont-en-Argonne;55;402;Parois;76;3;79
+55;497;Les Souhesmes-Rampont;55;413;Rampont;93;2;95
+55;500;Spincourt;55;418;Réchicourt;61;2;63
+55;254;Les Trois-Domaines;55;432;Rignaucourt;25;0;25
+55;148;Delouze-Rosières;55;441;Rosières-en-Blois;34;1;35
+55;012;Apremont-la-Forêt;55;451;Saint-Agnant-sous-les-Côtes;95;0;95
+55;551;Vigneulles-lès-Hattonchâtel;55;455;Saint-Benoît-en-Woëvre;41;1;42
+55;530;Valbois;55;478;Savonnières-en-Woëvre;13;0;13
+55;517;Seuil-d'Argonne;55;480;Senard;62;1;63
+55;530;Valbois;55;483;Senonville;45;0;45
+55;040;Beausite;55;486;Seraucourt;12;0;12
+55;423;Rembercourt-Sommaisne;55;491;Sommaisne;23;0;23
+55;274;Lamorville;55;499;Spada;93;2;95
+55;215;Gondrecourt-le-Château;55;513;Tourailles-sous-Bois;30;0;30
+55;537;Douaumont-Vaux;55;537;Vaux-devant-Damloup;76;0;76
+55;472;Saulvaux;55;538;Vaux-la-Grande;21;1;22
+55;472;Saulvaux;55;539;Vaux-la-Petite;20;1;21
+55;186;Fains-Véel;55;542;Véel;354;13;367
+55;184;Euville;55;548;Vertuzey;228;5;233
+55;551;Vigneulles-lès-Hattonchâtel;55;550;Viéville-sous-les-Côtes;212;6;218
+55;184;Euville;55;558;Ville-Issey;303;5;308
+55;093;Buxières-sous-les-Côtes;55;585;Woinville;80;1;81
+56;197;Val d'Oust;56;037;La Chapelle-Caro;1442;50;1492
+56;061;La Gacilly;56;038;La Chapelle-Gaceline;758;17;775
+56;102;Forges de Lanouée;56;059;Les Forges;426;6;432
+56;061;La Gacilly;56;061;La Gacilly;2315;42;2357
+56;061;La Gacilly;56;064;Glénac;889;21;910
+56;102;Forges de Lanouée;56;102;Lanouée;1739;43;1782
+56;144;Évellys;56;142;Moustoir-Remungol;710;18;728
+56;144;Évellys;56;144;Naizin;1808;28;1836
+56;251;Theix-Noyalo;56;150;Noyalo;911;20;931
+56;033;Carentoir;56;183;Quelneuc;512;9;521
+56;197;Val d'Oust;56;187;Quily;359;5;364
+56;144;Évellys;56;192;Remungol;965;17;982
+56;197;Val d'Oust;56;197;Le Roc-Saint-André;957;20;977
+57;021;Ancy-Dornot;57;021;Ancy-sur-Moselle;1351;27;1378
+57;086;Belles-Forêts;57;023;Angviller-lès-Bisping;87;1;88
+57;209;Faulquemont;57;135;Chémery;107;3;110
+57;148;Colligny-Maizery;57;148;Colligny;389;7;396
+57;132;Château-Salins;57;157;Coutures;204;4;208
+57;021;Ancy-Dornot;57;184;Dornot;167;3;170
+57;252;Gomelange;57;279;Guirlange;30;0;30
+57;097;Boulay-Moselle;57;285;Halling-lès-Boulay;129;1;130
+57;155;Courcelles-Chaussy;57;378;Landonvillers;394;6;400
+57;150;Condé-Northen;57;420;Loutremange;22;0;22
+57;148;Colligny-Maizery;57;432;Maizery;178;4;182
+57;439;Manderen-Ritzing;57;439;Manderen;421;10;431
+57;482;Ogy-Montoy-Flanville;57;482;Montoy-Flanville;1286;19;1305
+57;482;Ogy-Montoy-Flanville;57;523;Ogy;473;12;485
+57;578;Rezonville-Vionville;57;578;Rezonville;306;5;311
+57;439;Manderen-Ritzing;57;585;Ritzing;181;3;184
+57;542;Piblange;57;608;Saint-Bernard;61;1;62
+57;578;Rezonville-Vionville;57;722;Vionville;190;1;191
+58;204;Vaux d'Amognes;58;022;Balleray;200;4;204
+58;026;Beaulieu;58;026;Beaulieu;24;1;25
+58;086;Cosne-Cours-sur-Loire;58;091;Cours;1723;43;1766
+58;026;Beaulieu;58;100;Dompierre-sur-Héry;71;4;75
+58;026;Beaulieu;58;167;Michaugues;46;4;50
+58;204;Vaux d'Amognes;58;204;Ourouër;340;4;344
+59;588;Téteghem-Coudekerque-Village;59;154;Coudekerque-Village;1380;36;1416
+59;183;Dunkerque;59;248;Fort-Mardyck;3403;50;3453
+59;260;Ghyvelde;59;260;Ghyvelde;3153;49;3202
+59;350;Lille;59;298;Hellemmes-Lille;18577;153;18730
+59;350;Lille;59;355;Lomme;28092;231;28323
+59;183;Dunkerque;59;380;Mardyck;292;4;296
+59;260;Ghyvelde;59;404;Les Moëres;978;11;989
+59;183;Dunkerque;59;540;Saint-Pol-sur-Mer;20250;298;20548
+59;631;Walincourt-Selvigny;59;561;Selvigny;377;5;382
+59;588;Téteghem-Coudekerque-Village;59;588;Téteghem;6905;184;7089
+60;088;Bornel;60;018;Anserville;470;12;482
+60;029;Auneuil;60;029;Auneuil;2652;56;2708
+60;256;Montchevreuil;60;038;Bachivillers;558;9;567
+60;054;Les Hauts-Talican;60;054;Beaumont-les-Nonains;341;7;348
+60;209;La Corne-en-Vexin;60;080;Boissy-le-Bois;188;5;193
+60;245;Formerie;60;096;Boutavent;120;1;121
+60;196;La Drenne;60;196;Le Déluge;568;5;573
+60;209;La Corne-en-Vexin;60;209;Énencourt-le-Sec;187;3;190
+60;245;Formerie;60;245;Formerie;1993;27;2020
+60;088;Bornel;60;246;Fosseuse;724;9;733
+60;256;Montchevreuil;60;256;Fresneaux-Montchevreuil;763;17;780
+60;209;La Corne-en-Vexin;60;300;Hardivillers-en-Vexin;165;2;167
+60;570;Saint-Crépin-Ibouvillers;60;417;Montherlant;159;0;159
+60;196;La Drenne;60;453;La Neuville-d'Aumont;325;9;334
+60;054;Les Hauts-Talican;60;455;La Neuville-Garnier;255;4;259
+60;682;Villers-Saint-Frambourg-Ognon;60;475;Ognon;157;2;159
+60;196;La Drenne;60;532;Ressons-l'Abbaye;124;2;126
+60;570;Saint-Crépin-Ibouvillers;60;570;Saint-Crépin-Ibouvillers;1404;24;1428
+60;644;Trie-Château;60;644;Trie-Château;1613;18;1631
+60;029;Auneuil;60;649;Troussures;184;4;188
+60;682;Villers-Saint-Frambourg-Ognon;60;682;Villers-Saint-Frambourg;551;36;587
+60;644;Trie-Château;60;690;Villers-sur-Trie;322;13;335
+60;054;Les Hauts-Talican;60;694;Villotran;271;10;281
+61;167;La Ferté-en-Ouche;61;003;Anceins;203;3;206
+61;168;La Ferté Macé;61;004;Antoigny;125;2;127
+61;007;Athis-Val de Rouvre;61;007;Athis-de-l'Orne;2514;60;2574
+61;474;Gouffern en Auge;61;009;Aubry-en-Exmes;322;10;332
+61;491;Tourouvre au Perche;61;016;Autheuil;132;2;134
+61;474;Gouffern en Auge;61;019;Avernes-sous-Exmes;82;1;83
+61;211;Juvigny Val d'Andaine;61;025;La Baroche-sous-Lucé;384;9;393
+61;153;Écouché-les-Vallées;61;027;Batilly;135;6;141
+61;486;Tinchebray-Bocage;61;031;Beauchêne;248;3;251
+61;211;Juvigny Val d'Andaine;61;033;Beaulandais;164;3;167
+61;491;Tourouvre au Perche;61;045;Bivilliers;62;1;63
+61;167;La Ferté-en-Ouche;61;047;Bocquencé;146;3;149
+61;474;Gouffern en Auge;61;057;Le Bourg-Saint-Léonard;395;8;403
+61;007;Athis-Val de Rouvre;61;058;Bréel;124;0;124
+61;491;Tourouvre au Perche;61;059;Bresolettes;24;1;25
+61;491;Tourouvre au Perche;61;065;Bubertré;133;7;140
+61;007;Athis-Val de Rouvre;61;073;La Carneille;584;10;594
+61;081;Chailloué;61;081;Chailloué;618;15;633
+61;474;Gouffern en Auge;61;083;Chambois;385;7;392
+61;491;Tourouvre au Perche;61;090;Champs;80;3;83
+61;096;Rives d'Andaine;61;096;La Chapelle-d'Andaine;1460;39;1499
+61;339;Putanges-le-Lac;61;106;Chênedouit;170;1;171
+61;292;Montsecret-Clairefougère;61;109;Clairefougère;124;0;124
+61;474;Gouffern en Auge;61;110;La Cochère;150;3;153
+61;309;Perche en Nocé;61;112;Colonard-Corubert;243;6;249
+61;116;Sablons sur Huisne;61;115;Condeau;370;9;379
+61;116;Sablons sur Huisne;61;116;Condé-sur-Huisne;1282;18;1300
+61;116;Sablons sur Huisne;61;125;Coulonges-les-Sablons;406;13;419
+61;153;Écouché-les-Vallées;61;127;La Courbe;63;4;67
+61;474;Gouffern en Auge;61;131;Courménil;120;2;122
+61;096;Rives d'Andaine;61;135;Couterne;1094;30;1124
+61;167;La Ferté-en-Ouche;61;136;Couvains;198;4;202
+61;309;Perche en Nocé;61;144;Dancé;348;11;359
+61;145;Domfront en Poiraie;61;145;Domfront;3461;105;3566
+61;153;Écouché-les-Vallées;61;153;Écouché;1350;28;1378
+61;196;Belforêt-en-Perche;61;154;Eperrais;111;4;115
+61;324;Passais Villages;61;155;L'Épinay-le-Comte;165;1;166
+61;474;Gouffern en Auge;61;157;Exmes;272;6;278
+61;474;Gouffern en Auge;61;161;Fel;274;3;277
+61;167;La Ferté-en-Ouche;61;167;La Ferté-Frênel;611;10;621
+61;228;L'Orée-d'Écouves;61;172;Fontenai-les-Louvets;275;6;281
+61;153;Écouché-les-Vallées;61;173;Fontenai-sur-Orne;241;5;246
+61;339;Putanges-le-Lac;61;174;La Forêt-Auvray;169;4;173
+61;341;Écouves;61;175;Forges;214;8;222
+61;486;Tinchebray-Bocage;61;177;Frênes;817;24;841
+61;339;Putanges-le-Lac;61;179;La Fresnaye-au-Sauvage;228;4;232
+61;167;La Ferté-en-Ouche;61;184;Gauville;561;17;578
+61;484;Val-au-Perche;61;185;Gémages;115;0;115
+61;096;Rives d'Andaine;61;186;Geneslay;278;2;280
+61;167;La Ferté-en-Ouche;61;191;Glos-la-Ferrière;502;8;510
+61;194;Monts-sur-Orne;61;194;Goulet;385;6;391
+61;196;Belforêt-en-Perche;61;196;Le Gué-de-la-Chaîne;716;20;736
+61;096;Rives d'Andaine;61;200;Haleine;219;39;258
+61;145;Domfront en Poiraie;61;201;La Haute-Chapelle;547;15;562
+61;484;Val-au-Perche;61;204;L'Hermitière;202;10;212
+61;167;La Ferté-en-Ouche;61;205;Heugon;204;3;207
+61;211;Juvigny Val d'Andaine;61;211;Juvigny-sous-Andaine;974;27;1001
+61;230;Longny les Villages;61;220;La Lande-sur-Eure;159;3;162
+61;486;Tinchebray-Bocage;61;223;Larchamp;302;3;305
+61;491;Tourouvre au Perche;61;226;Lignerolles;161;7;168
+61;228;L'Orée-d'Écouves;61;228;Livaie;213;5;218
+61;230;Longny les Villages;61;230;Longny-au-Perche;1389;20;1409
+61;228;L'Orée-d'Écouves;61;231;Longuenoë;123;2;125
+61;211;Juvigny Val d'Andaine;61;235;Loré;173;4;177
+61;153;Écouché-les-Vallées;61;236;Loucé;109;1;110
+61;211;Juvigny Val d'Andaine;61;239;Lucé;76;3;79
+61;484;Val-au-Perche;61;246;Mâle;673;18;691
+61;230;Longny les Villages;61;247;Malétable;113;2;115
+61;375;Boischampré;61;249;Marcei;207;13;220
+61;230;Longny les Villages;61;250;Marchainville;250;2;252
+61;081;Chailloué;61;253;Marmouillé;126;7;133
+61;339;Putanges-le-Lac;61;270;Ménil-Jean;117;2;119
+61;230;Longny les Villages;61;280;Monceaux-au-Perche;62;2;64
+61;167;La Ferté-en-Ouche;61;282;Monnai;259;3;262
+61;194;Monts-sur-Orne;61;285;Montgaroult;370;7;377
+61;292;Montsecret-Clairefougère;61;292;Montsecret;530;9;539
+61;294;Mortrée;61;294;Mortrée;1019;24;1043
+61;230;Longny les Villages;61;296;Moulicent;284;3;287
+61;429;Charencey;61;299;Moussonvilliers;218;7;225
+61;230;Longny les Villages;61;305;Neuilly-sur-Eure;559;11;570
+61;081;Chailloué;61;306;Neuville-près-Sées;145;3;148
+61;309;Perche en Nocé;61;309;Nocé;730;17;747
+61;429;Charencey;61;311;Normandel;92;2;94
+61;007;Athis-Val de Rouvre;61;313;Notre-Dame-du-Rocher;53;0;53
+61;474;Gouffern en Auge;61;315;Omméel;113;3;116
+61;196;Belforêt-en-Perche;61;318;Origny-le-Butin;92;4;96
+61;460;Sap-en-Auge;61;320;Orville;105;0;105
+61;324;Passais Villages;61;324;Passais;771;7;778
+61;196;Belforêt-en-Perche;61;325;La Perrière;224;10;234
+61;491;Tourouvre au Perche;61;335;La Poterie-au-Perche;135;1;136
+61;309;Perche en Nocé;61;337;Préaux-du-Perche;485;25;510
+61;491;Tourouvre au Perche;61;338;Prépotin;120;2;122
+61;339;Putanges-le-Lac;61;339;Putanges-Pont-Écrepin;990;16;1006
+61;339;Putanges-le-Lac;61;340;Rabodanges;177;2;179
+61;341;Écouves;61;341;Radon;1036;37;1073
+61;491;Tourouvre au Perche;61;343;Randonnai;726;7;733
+61;007;Athis-Val de Rouvre;61;353;Ronfeugerai;334;8;342
+61;339;Putanges-le-Lac;61;354;Les Rotours;115;1;116
+61;145;Domfront en Poiraie;61;355;Rouellé;188;4;192
+61;484;Val-au-Perche;61;356;La Rouge;645;8;653
+61;484;Val-au-Perche;61;359;Saint-Agnan-sur-Erre;167;5;172
+61;339;Putanges-le-Lac;61;364;Saint-Aubert-sur-Orne;98;2;100
+61;309;Perche en Nocé;61;368;Saint-Aubin-des-Grois;58;0;58
+61;375;Boischampré;61;375;Saint-Christophe-le-Jajolet;240;2;242
+61;486;Tinchebray-Bocage;61;377;Saint-Cornier-des-Landes;600;15;615
+61;339;Putanges-le-Lac;61;378;Sainte-Croix-sur-Orne;76;0;76
+61;211;Juvigny Val d'Andaine;61;380;Saint-Denis-de-Villenette;142;1;143
+61;228;L'Orée-d'Écouves;61;383;Saint-Didier-sous-Écouves;159;3;162
+61;294;Mortrée;61;403;Saint-Hilaire-la-Gérard;134;3;137
+61;309;Perche en Nocé;61;409;Saint-Jean-de-la-Forêt;158;4;162
+61;486;Tinchebray-Bocage;61;410;Saint-Jean-des-Bois;181;0;181
+61;375;Boischampré;61;417;Saint-Loyer-des-Champs;369;14;383
+61;463;Les Monts d'Andaine;61;428;Saint-Maurice-du-Désert;742;18;760
+61;429;Charencey;61;429;Saint-Maurice-lès-Charencey;474;7;481
+61;483;Bagnoles de l'Orne Normandie;61;431;Saint-Michel-des-Andaines;325;8;333
+61;167;La Ferté-en-Ouche;61;434;Saint-Nicolas-des-Laitiers;80;0;80
+61;196;Belforêt-en-Perche;61;437;Saint-Ouen-de-la-Cour;57;2;59
+61;153;Écouché-les-Vallées;61;441;Saint-Ouen-sur-Maire;92;0;92
+61;474;Gouffern en Auge;61;449;Saint-Pierre-la-Rivière;155;5;160
+61;324;Passais Villages;61;455;Saint-Siméon;226;6;232
+61;230;Longny les Villages;61;458;Saint-Victor-de-Réno;169;7;176
+61;460;Sap-en-Auge;61;460;Le Sap;855;10;865
+61;463;Les Monts d'Andaine;61;463;La Sauvagère;984;16;1000
+61;007;Athis-Val de Rouvre;61;465;Ségrie-Fontaine;401;6;407
+61;194;Monts-sur-Orne;61;468;Sentilly;128;1;129
+61;211;Juvigny Val d'Andaine;61;469;Sept-Forges;249;7;256
+61;153;Écouché-les-Vallées;61;470;Serans;200;5;205
+61;196;Belforêt-en-Perche;61;471;Sérigny;365;11;376
+61;474;Gouffern en Auge;61;474;Silly-en-Gouffern;399;12;411
+61;474;Gouffern en Auge;61;477;Survie;163;1;164
+61;007;Athis-Val de Rouvre;61;478;Taillebois;148;0;148
+61;483;Bagnoles de l'Orne Normandie;61;483;Bagnoles-de-l'Orne;2407;43;2450
+61;484;Val-au-Perche;61;484;Le Theil;1630;32;1662
+61;486;Tinchebray-Bocage;61;486;Tinchebray;2580;36;2616
+61;007;Athis-Val de Rouvre;61;489;Les Tourailles;59;1;60
+61;491;Tourouvre au Perche;61;491;Tourouvre;1519;19;1538
+61;474;Gouffern en Auge;61;496;Urou-et-Crennes;745;18;763
+61;474;Gouffern en Auge;61;504;Villebadin;125;1;126
+61;167;La Ferté-en-Ouche;61;506;Villers-en-Ouche;328;11;339
+61;341;Écouves;61;509;Vingt-Hanaps;397;10;407
+61;375;Boischampré;61;511;Vrigny;374;7;381
+61;486;Tinchebray-Bocage;61;513;Yvrandes;154;6;160
+62;473;Isbergues;62;110;Berguette;1791;17;1808
+62;295;Enquin-lez-Guinegatte;62;294;Enguinegatte;444;9;453
+62;295;Enquin-lez-Guinegatte;62;295;Enquin-les-Mines;1179;18;1197
+62;471;Bellinghem;62;431;Herbelles;536;16;552
+62;471;Bellinghem;62;471;Inghem;530;6;536
+62;178;Bruay-la-Buissière;62;482;Labuissière;3656;61;3717
+62;473;Isbergues;62;575;Molinghem;2772;28;2800
+63;160;Aulhat-Flat;63;018;Aulhat-Saint-Privat;482;11;493
+63;244;Chambaron sur Morge;63;068;Cellule;1250;17;1267
+63;448;Le Vernet-Chaméane;63;078;Chaméane;163;4;167
+63;226;Mur-sur-Allier;63;133;Dallet;1511;24;1535
+63;160;Aulhat-Flat;63;160;Flat;444;21;465
+63;226;Mur-sur-Allier;63;226;Mezel;1924;52;1976
+63;244;Chambaron sur Morge;63;244;La Moutade;536;9;545
+63;038;Besse-et-Saint-Anastaise;63;316;Saint-Anastaise;60;0;60
+63;448;Le Vernet-Chaméane;63;448;Vernet-la-Varenne;650;60;710
+64;225;Ance Féas;64;020;Ance;228;8;236
+64;396;Mont;64;030;Arance;129;3;132
+64;064;Asasp-Arros;64;055;Arros-d'Oloron;80;0;80
+64;010;Aïcirits-Camou-Suhast;64;163;Camou-Mixe-Suhast;205;2;207
+64;148;Bruges-Capbis-Mifaget;64;164;Capbis;64;5;69
+64;168;Carresse-Cassaber;64;169;Cassaber;133;3;136
+64;225;Ance Féas;64;225;Féas;387;8;395
+64;396;Mont;64;248;Gouze;427;4;431
+64;049;Aroue-Ithorots-Olhaïby;64;278;Ithorots-Olhaïby;43;2;45
+64;396;Mont;64;333;Lendresse;80;1;81
+64;148;Bruges-Capbis-Mifaget;64;384;Mifaget;121;4;125
+64;440;Ozenx-Montestrucq;64;402;Montestrucq;201;6;207
+64;430;Orthez;64;497;Sainte-Suzanne;1083;71;1154
+64;113;Bergouey-Viellenave;64;553;Viellenave-sur-Bidouze;33;0;33
+65;141;Cazaux-Fréchet-Anéran-Camors;65;008;Anéran-Camors;30;1;31
+65;282;Loudenvielle;65;027;Armenteule;62;0;62
+65;092;Beyrède-Jumet-Camous;65;092;Beyrède-Jumet;201;2;203
+65;092;Beyrède-Jumet-Camous;65;122;Camous;25;0;25
+65;192;Gavarnie-Gèdre;65;188;Gavarnie;114;2;116
+65;192;Gavarnie-Gèdre;65;192;Gèdre;227;7;234
+65;099;Bordères-Louron;65;227;Ilhan;9;1;10
+65;054;Avezac-Prat-Lahitte;65;246;Lahitte;29;0;29
+65;282;Loudenvielle;65;282;Loudenvielle;235;6;241
+65;003;Adervielle-Pouchergues;65;365;Pouchergues;53;1;54
+67;004;Sommerau;67;004;Allenwiller;541;13;554
+67;544;Wissembourg;67;007;Altenstadt;1171;86;1257
+67;418;Rountzenheim-Auenheim;67;014;Auenheim;887;12;899
+67;452;Schnersheim;67;015;Avenheim;478;3;481
+67;004;Sommerau;67;041;Birkenwald;318;2;320
+67;104;Drachenbronn-Birlenbach;67;042;Birlenbach;295;4;299
+67;074;Cleebourg;67;064;Bremmelbach;150;1;151
+67;176;Gundershoffen;67;114;Eberbach-Wœrth;176;2;178
+67;153;Geiswiller-Zœbersdorf;67;153;Geiswiller;219;3;222
+67;034;Berstett;67;157;Gimbrett;488;10;498
+67;539;Wingersheim les Quatre Bans;67;158;Gingsheim;356;7;363
+67;176;Gundershoffen;67;170;Griesbach;471;9;480
+67;061;Bouxwiller;67;171;Griesbach-le-Bastberg;250;5;255
+67;206;Hoffen;67;193;Hermerswiller;274;6;280
+67;539;Wingersheim les Quatre Bans;67;207;Hohatzenheim;240;7;247
+67;474;Soultz-sous-Forêts;67;211;Hohwiller;384;4;388
+67;061;Bouxwiller;67;219;Imbsheim;536;10;546
+67;442;Scharrachbergheim-Irmstett;67;224;Irmstett;323;3;326
+67;452;Schnersheim;67;243;Kleinfrankenheim;452;8;460
+67;339;Betschdorf;67;251;Kuhlendorf;101;1;102
+67;206;Hoffen;67;262;Leiterswiller;384;6;390
+67;263;Lembach;67;284;Mattstall;147;3;150
+67;160;Gœrsdorf;67;294;Mitschdorf;198;3;201
+67;539;Wingersheim les Quatre Bans;67;297;Mittelhausen;600;7;607
+67;388;Reichshoffen;67;316;Nehwiller-près-Wœrth;391;5;396
+67;351;Seebach;67;332;Niederseebach;158;3;161
+67;372;Val-de-Moder;67;372;Pfaffenhoffen;2667;30;2697
+67;495;Truchtersheim;67;374;Pfettisheim;917;9;926
+67;435;Sarrewerden;67;376;Bischtroff-sur-Sarre;331;9;340
+67;339;Betschdorf;67;390;Reimerswiller;206;2;208
+67;034;Berstett;67;393;Reitwiller;594;9;603
+67;061;Bouxwiller;67;399;Riedheim;176;1;177
+67;372;Val-de-Moder;67;402;Ringeldorf;134;1;135
+67;418;Rountzenheim-Auenheim;67;418;Rountzenheim;1042;23;1065
+67;034;Berstett;67;419;Rumersheim;439;7;446
+67;004;Sommerau;67;431;Salenthal;216;4;220
+67;202;Hochfelden;67;439;Schaffhouse-sur-Zorn;409;2;411
+67;339;Betschdorf;67;457;Schwabwiller;522;6;528
+67;004;Sommerau;67;469;Singrist;455;9;464
+67;495;Truchtersheim;67;495;Truchtersheim;3350;90;3440
+67;372;Val-de-Moder;67;496;Uberach;1203;12;1215
+67;372;Val-de-Moder;67;512;La Walck;1036;16;1052
+67;530;Wickersheim-Wilshausen;67;533;Wilshausen;109;3;112
+67;539;Wingersheim les Quatre Bans;67;539;Wingersheim;1134;21;1155
+67;532;Willgottheim;67;549;Wœllenheim;183;3;186
+67;153;Geiswiller-Zœbersdorf;67;560;Zœbersdorf;178;0;178
+67;435;Sarrewerden;67;561;Zollingen;92;2;94
+67;347;Obermodern-Zutzendorf;67;562;Zutzendorf;648;15;663
+68;006;Bernwiller;68;006;Ammertzwiller;482;11;493
+68;012;Aspach-Michelbach;68;012;Aspach-le-Haut;1447;35;1482
+68;006;Bernwiller;68;031;Bernwiller;715;17;732
+68;056;Brunstatt-Didenheim;68;056;Brunstatt;6458;171;6629
+68;056;Brunstatt-Didenheim;68;070;Didenheim;1705;43;1748
+68;240;Illtal;68;108;Grentzingen;550;11;561
+68;240;Illtal;68;133;Henflingen;199;0;199
+68;143;Porte du Ried;68;143;Holtzwihr;1436;50;1486
+68;162;Kaysersberg Vignoble;68;162;Kaysersberg;2426;52;2478
+68;162;Kaysersberg Vignoble;68;164;Kientzheim;724;12;736
+68;201;Masevaux-Niederbruck;68;201;Masevaux;3308;70;3378
+68;012;Aspach-Michelbach;68;206;Michelbach;324;9;333
+68;219;Le Haut Soultzbach;68;219;Mortzwiller;347;13;360
+68;201;Masevaux-Niederbruck;68;233;Niederbruck;412;9;421
+68;240;Illtal;68;240;Oberdorf;570;8;578
+68;143;Porte du Ried;68;272;Riedwihr;387;9;396
+68;162;Kaysersberg Vignoble;68;310;Sigolsheim;1244;28;1272
+68;219;Le Haut Soultzbach;68;314;Soppe-le-Haut;534;11;545
+68;320;Spechbach;68;319;Spechbach-le-Bas;706;27;733
+68;320;Spechbach;68;320;Spechbach-le-Haut;663;20;683
+69;135;Deux-Grosnes;69;015;Avenas;125;7;132
+69;019;Belleville-en-Beaujolais;69;019;Belleville;8336;173;8509
+69;024;Val d'Oingt;69;024;Le Bois-d'Oingt;2577;60;2637
+69;248;Thizy-les-Bourgs;69;025;Bourg-de-Thizy;2461;44;2505
+69;248;Thizy-les-Bourgs;69;041;La Chapelle-de-Mardore;222;4;226
+69;179;Beauvallon;69;048;Chassagny;1295;34;1329
+69;066;Cours;69;066;Cours-la-Ville;3626;70;3696
+69;157;Vindry-sur-Turdine;69;073;Dareizé;559;7;566
+69;159;Porte des Pierres Dorées;69;101;Jarnioux;713;13;726
+69;159;Porte des Pierres Dorées;69;114;Liergues;2185;56;2241
+69;248;Thizy-les-Bourgs;69;128;Mardore;495;5;500
+69;248;Thizy-les-Bourgs;69;129;Marnand;594;11;605
+69;135;Deux-Grosnes;69;135;Monsols;913;17;930
+69;208;Saint-Germain-Nuelles;69;144;Nuelles;691;20;711
+69;024;Val d'Oingt;69;146;Oingt;672;20;692
+69;157;Vindry-sur-Turdine;69;147;Les Olmes;842;12;854
+69;135;Deux-Grosnes;69;150;Ouroux;335;21;356
+69;157;Vindry-sur-Turdine;69;157;Pontcharra-sur-Turdine;2779;42;2821
+69;066;Cours;69;158;Pont-Trambouze;425;7;432
+69;159;Porte des Pierres Dorées;69;159;Pouilly-le-Monial;1009;24;1033
+69;179;Beauvallon;69;179;Saint-Andéol-le-Château;1897;23;1920
+69;135;Deux-Grosnes;69;185;Saint-Christophe;228;1;229
+69;228;Chabanière;69;195;Saint-Didier-sous-Riverie;1287;23;1310
+69;208;Saint-Germain-Nuelles;69;208;Saint-Germain-sur-l'Arbresle;1571;40;1611
+69;135;Deux-Grosnes;69;210;Saint-Jacques-des-Arrêts;119;3;122
+69;019;Belleville-en-Beaujolais;69;211;Saint-Jean-d'Ardières;4978;104;5082
+69;179;Beauvallon;69;213;Saint-Jean-de-Touslas;863;17;880
+69;255;Vaugneray;69;221;Saint-Laurent-de-Vaux;282;12;294
+69;024;Val d'Oingt;69;222;Saint-Laurent-d'Oingt;873;23;896
+69;157;Vindry-sur-Turdine;69;223;Saint-Loup;1099;27;1126
+69;135;Deux-Grosnes;69;224;Saint-Mamert;73;3;76
+69;228;Chabanière;69;228;Saint-Maurice-sur-Dargoire;2360;49;2409
+69;228;Chabanière;69;237;Saint-Sorlin;577;21;598
+69;066;Cours;69;247;Thel;339;3;342
+69;248;Thizy-les-Bourgs;69;248;Thizy;2248;62;2310
+69;135;Deux-Grosnes;69;251;Trades;118;1;119
+69;255;Vaugneray;69;255;Vaugneray;5798;99;5897
+70;059;Beaumotte-Aubertans;70;033;Aubertans;120;4;124
+70;101;Broye-Aubigney-Montseugny;70;034;Aubigney;91;0;91
+70;373;La Roche-Morey;70;068;Betoncourt-les-Ménétriers;50;1;51
+70;285;Héricourt;70;108;Bussurel;751;19;770
+70;122;Champlitte;70;123;Champlitte-la-Ville;68;2;70
+70;492;Soing-Cubry-Charentenay;70;131;Charentenay;107;1;108
+70;283;Haut-du-Them-Château-Lambert;70;139;Château-Lambert;16;0;16
+70;477;Saulnot;70;173;Corcelles;70;1;71
+70;492;Soing-Cubry-Charentenay;70;191;Cubry-lès-Soing;90;2;92
+70;528;Velesmes-Échevanne;70;209;Échevanne;97;0;97
+70;031;Athesans-Étroitefontaine;70;223;Étroitefontaine;26;2;28
+70;447;Rioz;70;241;Les Fontenis;97;4;101
+70;245;Fougerolles-Saint-Valbert;70;245;Fougerolles;3559;121;3680
+70;247;Fouvent-Saint-Andoche;70;246;Fouvent-le-Bas;92;1;93
+70;418;La Romaine;70;281;Greucourt;78;0;78
+70;122;Champlitte;70;300;Leffond;123;1;124
+70;122;Champlitte;70;333;Margilley;107;1;108
+70;489;Servance-Miellin;70;345;Miellin;64;1;65
+70;487;Senargent-Mignafans;70;346;Mignafans;62;0;62
+70;122;Champlitte;70;354;Montarlot-lès-Champlitte;87;3;90
+70;101;Broye-Aubigney-Montseugny;70;370;Montseugny;102;1;103
+70;122;Champlitte;70;382;Neuvelle-lès-Champlitte;110;1;111
+70;292;Jussey;70;391;Noroy-lès-Jussey;51;0;51
+70;418;La Romaine;70;418;Le Pont-de-Planches;246;4;250
+70;058;Beaujeu-Saint-Vallier-Pierrejux-et-Quitteur;70;434;Quitteur;104;3;107
+70;247;Fouvent-Saint-Andoche;70;458;Saint-Andoche;46;1;47
+70;373;La Roche-Morey;70;465;Saint-Julien;132;1;133
+70;245;Fougerolles-Saint-Valbert;70;475;Saint-Valbert;238;2;240
+70;489;Servance-Miellin;70;489;Servance;724;5;729
+70;285;Héricourt;70;497;Tavey;494;13;507
+70;418;La Romaine;70;551;Vezet;194;0;194
+70;045;Avrigney-Virey;70;570;Virey;57;0;57
+71;134;Navour-sur-Grosne;71;055;Brandon;319;10;329
+71;134;Navour-sur-Grosne;71;134;Clermain;231;6;237
+71;582;La Vineuse sur Fregande;71;180;Donzy-le-National;223;8;231
+71;270;Mâcon;71;260;Loché;259;6;265
+71;279;Le Rousset-Marizy;71;279;Marizy;406;12;418
+71;582;La Vineuse sur Fregande;71;288;Massy;67;1;68
+71;134;Navour-sur-Grosne;71;304;Montagny-sur-Grosne;111;5;116
+71;279;Le Rousset-Marizy;71;375;Le Rousset;222;7;229
+71;270;Mâcon;71;432;Saint-Jean-le-Priche;430;10;440
+71;270;Mâcon;71;511;Sennecé-lès-Mâcon;1308;29;1337
+71;582;La Vineuse sur Fregande;71;582;La Vineuse;278;8;286
+71;582;La Vineuse sur Fregande;71;587;Vitry-lès-Cluny;82;1;83
+72;025;Bazouges Cré sur Loir;72;025;Bazouges-sur-le-Loir;1215;34;1249
+72;262;Loir en Vallée;72;063;La Chapelle-Gaugain;285;5;290
+72;137;Villeneuve-en-Perseigne;72;069;Chassé;177;3;180
+72;071;Montval-sur-Loir;72;071;Château-du-Loir;4551;205;4756
+72;080;Cherré-Au;72;080;Cherré;1784;61;1845
+72;080;Cherré-Au;72;081;Cherreau;947;19;966
+72;308;Saint-Paterne - Le Chevain;72;082;Le Chevain;567;8;575
+72;138;Fresnay-sur-Sarthe;72;097;Coulombiers;471;8;479
+72;025;Bazouges Cré sur Loir;72;108;Cré-sur-Loir;778;20;798
+72;176;Le Lude;72;117;Dissé-sous-le-Lude;533;14;547
+72;128;Val-d'Étangson;72;128;Évaillé;350;5;355
+72;137;Villeneuve-en-Perseigne;72;137;La Fresnaye-sur-Chédouet;922;16;938
+72;138;Fresnay-sur-Sarthe;72;138;Fresnay-sur-Sarthe;1891;25;1916
+72;262;Loir en Vallée;72;159;Lavenay;341;8;349
+72;137;Villeneuve-en-Perseigne;72;162;Lignières-la-Carelle;375;7;382
+72;176;Le Lude;72;176;Le Lude;3593;57;3650
+72;071;Montval-sur-Loir;72;203;Montabon;712;25;737
+72;137;Villeneuve-en-Perseigne;72;207;Montigny;27;1;28
+72;262;Loir en Vallée;72;240;Poncé-sur-le-Loir;321;5;326
+72;137;Villeneuve-en-Perseigne;72;258;Roullée;237;2;239
+72;262;Loir en Vallée;72;262;Ruillé-sur-Loir;1216;156;1372
+72;138;Fresnay-sur-Sarthe;72;284;Saint-Germain-sur-Sarthe;527;13;540
+72;363;Tuffé Val de la Chéronne;72;288;Saint-Hilaire-le-Lierru;132;2;134
+72;128;Val-d'Étangson;72;304;Sainte-Osmane;174;0;174
+72;308;Saint-Paterne - Le Chevain;72;308;Saint-Paterne;1539;240;1779
+72;137;Villeneuve-en-Perseigne;72;318;Saint-Rigomer-des-Bois;453;9;462
+72;363;Tuffé Val de la Chéronne;72;363;Tuffé;1531;14;1545
+72;071;Montval-sur-Loir;72;384;Vouvray-sur-Loir;775;15;790
+73;212;Val-d'Arc;73;002;Aiguebelle;1196;13;1209
+73;003;Grand-Aigueblanche;73;003;Aigueblanche;3237;98;3335
+73;006;Aime-la-Plagne;73;006;Aime;2344;58;2402
+73;010;Entrelacs;73;010;Albens;3911;73;3984
+73;261;Saint-Michel-de-Maurienne;73;035;Beaune;52;1;53
+73;150;La Plagne Tarentaise;73;038;Bellentre;906;27;933
+73;003;Grand-Aigueblanche;73;045;Le Bois;394;12;406
+73;187;La Léchère;73;046;Bonneval;104;0;104
+73;290;Val-Cenis;73;056;Bramans;444;8;452
+73;187;La Léchère;73;060;Celliers;41;1;42
+73;010;Entrelacs;73;062;Cessens;462;11;473
+73;135;La Tour-en-Maurienne;73;080;Le Châtel;186;5;191
+73;150;La Plagne Tarentaise;73;093;La Côte-d'Aime;930;42;972
+73;187;La Léchère;73;102;Doucy;385;17;402
+73;010;Entrelacs;73;108;Épersy;400;16;416
+73;215;Valgelon-La Rochette;73;111;Étable;404;10;414
+73;187;La Léchère;73;112;Feissons-sur-Isère;583;13;596
+73;284;Salins-Fontaine;73;115;Fontaine-le-Puits;121;6;127
+73;151;Porte-de-Savoie;73;118;Francin;1079;27;1106
+73;006;Aime-la-Plagne;73;126;Granier;349;9;358
+73;236;Saint-Genix-les-Villages;73;127;Gresin;342;7;349
+73;135;La Tour-en-Maurienne;73;135;Hermillon;597;16;613
+73;290;Val-Cenis;73;143;Lanslebourg-Mont-Cenis;617;14;631
+73;290;Val-Cenis;73;144;Lanslevillard;479;6;485
+73;006;Aime-la-Plagne;73;148;Longefoy;339;8;347
+73;150;La Plagne Tarentaise;73;150;Mâcot-la-Plagne;1728;55;1783
+73;151;Porte-de-Savoie;73;151;Les Marches;2717;61;2778
+73;010;Entrelacs;73;158;Mognard;410;13;423
+73;235;Saint François Longchamp;73;163;Montaimont;137;3;140
+73;235;Saint François Longchamp;73;167;Montgellafrey;87;0;87
+73;006;Aime-la-Plagne;73;169;Montgirod;488;9;497
+73;013;Albiez-Montrond;73;174;Montrond;36;0;36
+73;187;La Léchère;73;185;Naves;112;1;113
+73;187;La Léchère;73;187;Notre-Dame-de-Briançon;484;8;492
+73;187;La Léchère;73;199;Petit-Cœur;587;8;595
+73;135;La Tour-en-Maurienne;73;203;Pontamafrey-Montpascal;296;5;301
+73;187;La Léchère;73;209;Pussy;339;8;347
+73;212;Val-d'Arc;73;212;Randens;822;16;838
+73;215;Valgelon-La Rochette;73;215;La Rochette;3756;90;3846
+73;235;Saint François Longchamp;73;235;Saint-François-Longchamp;321;3;324
+73;236;Saint-Genix-les-Villages;73;236;Saint-Genix-sur-Guiers;2351;54;2405
+73;010;Entrelacs;73;238;Saint-Germain-la-Chambotte;507;13;520
+73;010;Entrelacs;73;239;Saint-Girod;625;15;640
+73;257;Les Belleville;73;244;Saint-Jean-de-Belleville;523;14;537
+73;257;Les Belleville;73;257;Saint-Martin-de-Belleville;2646;90;2736
+73;236;Saint-Genix-les-Villages;73;260;Saint-Maurice-de-Rotherens;212;6;218
+73;263;Saint-Offenge;73;263;Saint-Offenge-Dessous;803;18;821
+73;263;Saint-Offenge;73;264;Saint-Offenge-Dessus;342;4;346
+73;003;Grand-Aigueblanche;73;266;Saint-Oyen;207;3;210
+73;284;Salins-Fontaine;73;284;Salins-les-Thermes;876;13;889
+73;290;Val-Cenis;73;287;Sollières-Sardières;170;4;174
+73;290;Val-Cenis;73;290;Termignon;352;6;358
+73;006;Aime-la-Plagne;73;291;Tessens;423;9;432
+73;261;Saint-Michel-de-Maurienne;73;295;Thyl;35;0;35
+73;150;La Plagne Tarentaise;73;305;Valezan;202;4;206
+73;257;Les Belleville;73;321;Villarlurin;325;13;338
+73;006;Aime-la-Plagne;73;325;Villette;501;16;517
+74;010;Annecy;74;010;Annecy;54476;1407;55883
+74;010;Annecy;74;011;Annecy-le-Vieux;22077;571;22648
+74;282;Fillière;74;022;Aviernoz;888;28;916
+74;167;Val de Chaise;74;084;Cons-Sainte-Colombe;393;10;403
+74;010;Annecy;74;093;Cran-Gevrier;18507;479;18986
+74;220;Reignier-Ésery;74;113;Ésery;608;8;616
+74;282;Fillière;74;120;Évires;1474;36;1510
+74;167;Val de Chaise;74;167;Marlens;990;14;1004
+74;010;Annecy;74;182;Meythet;8346;216;8562
+74;275;Talloires-Montmin;74;187;Montmin;326;3;329
+74;282;Fillière;74;204;Les Ollières;1057;18;1075
+74;010;Annecy;74;217;Pringy;4550;118;4668
+74;282;Fillière;74;245;Saint-Martin-Bellevue;2767;77;2844
+74;010;Annecy;74;268;Seynod;22765;589;23354
+74;275;Talloires-Montmin;74;275;Talloires;1622;64;1686
+74;282;Fillière;74;282;Thorens-Glières;3263;77;3340
+76;020;Anneville-Ambourville;76;003;Ambourville;189;3;192
+76;618;Petit-Caux;76;027;Assigny;383;5;388
+76;476;Port-Jérôme-sur-Seine;76;031;Auberville-la-Campagne;648;12;660
+76;034;Val-de-Scie;76;034;Auffay;1844;15;1859
+76;618;Petit-Caux;76;037;Auquemesnil;261;3;264
+76;041;Les Hauts-de-Caux;76;041;Autretot;638;17;655
+76;258;Terres-de-Caux;76;044;Auzouville-Auberbosc;303;6;309
+76;618;Petit-Caux;76;073;Belleville-sur-Mer;1031;24;1055
+76;258;Terres-de-Caux;76;078;Bennetot;183;2;185
+76;258;Terres-de-Caux;76;080;Bermonville;493;15;508
+76;618;Petit-Caux;76;081;Berneval-le-Grand;1420;28;1448
+76;618;Petit-Caux;76;098;Biville-sur-Mer;847;17;864
+76;146;Buchy;76;127;Bosc-Roger-sur-Buchy;760;14;774
+76;618;Petit-Caux;76;137;Bracquemont;857;32;889
+76;618;Petit-Caux;76;145;Brunville;249;2;251
+76;146;Buchy;76;146;Buchy;1499;85;1584
+76;164;Rives-en-Seine;76;164;Caudebec-en-Caux;2273;35;2308
+76;034;Val-de-Scie;76;191;Cressy;294;3;297
+76;618;Petit-Caux;76;215;Derchigny;589;12;601
+76;146;Buchy;76;248;Estouteville-Écalles;581;3;584
+76;258;Terres-de-Caux;76;258;Fauville-en-Caux;2319;74;2393
+76;276;Forges-les-Eaux;76;276;Forges-les-Eaux;3322;184;3506
+76;276;Forges-les-Eaux;76;277;Le Fossé;490;14;504
+76;618;Petit-Caux;76;301;Glicourt;270;2;272
+76;618;Petit-Caux;76;310;Gouchaupre;196;2;198
+76;618;Petit-Caux;76;326;Greny;123;2;125
+76;618;Petit-Caux;76;337;Guilmécourt;417;6;423
+76;618;Petit-Caux;76;376;Intraville;314;6;320
+76;401;Arelaune-en-Seine;76;401;La Mailleraye-sur-Seine;1919;31;1950
+76;217;Dieppe;76;466;Neuville-lès-Dieppe;9415;156;9571
+76;476;Port-Jérôme-sur-Seine;76;476;Notre-Dame-de-Gravenchon;8823;154;8977
+76;618;Petit-Caux;76;496;Penly;497;5;502
+76;258;Terres-de-Caux;76;525;Ricarville;309;4;313
+76;351;Le Havre;76;539;Rouelles;2980;32;3012
+76;258;Terres-de-Caux;76;607;Sainte-Marguerite-sur-Fauville;280;4;284
+76;618;Petit-Caux;76;618;Saint-Martin-en-Campagne;1238;43;1281
+76;401;Arelaune-en-Seine;76;625;Saint-Nicolas-de-Bliquetuit;603;13;616
+76;258;Terres-de-Caux;76;639;Saint-Pierre-Lavis;306;7;313
+76;618;Petit-Caux;76;643;Saint-Quentin-au-Bosc;108;0;108
+76;164;Rives-en-Seine;76;659;Saint-Wandrille-Rançon;1193;20;1213
+76;034;Val-de-Scie;76;674;Sévis;397;4;401
+76;618;Petit-Caux;76;696;Tocqueville-sur-Eu;217;4;221
+76;476;Port-Jérôme-sur-Seine;76;701;Touffreville-la-Cable;419;9;428
+76;618;Petit-Caux;76;704;Tourville-la-Chapelle;611;10;621
+76;476;Port-Jérôme-sur-Seine;76;713;Triquerville;358;10;368
+76;041;Les Hauts-de-Caux;76;729;Veauville-lès-Baons;711;19;730
+76;164;Rives-en-Seine;76;742;Villequier;682;11;693
+77;433;Beautheil-Saints;77;028;Beautheil;658;16;674
+77;316;Moret-Loing-et-Orvanne;77;166;Écuelles;2436;66;2502
+77;316;Moret-Loing-et-Orvanne;77;170;Épisy;602;16;618
+77;262;Louan-Villegruis-Fontaine;77;189;Fontaine-sous-Montaiguillon;94;5;99
+77;175;Évry-Grégy-sur-Yerre;77;213;Grégy-sur-Yerre;485;1;486
+77;316;Moret-Loing-et-Orvanne;77;299;Montarlot;251;7;258
+77;316;Moret-Loing-et-Orvanne;77;316;Moret-sur-Loing;4206;115;4321
+77;093;La Chapelle-Moutils;77;324;Moutils;135;1;136
+77;264;Lumigny-Nesles-Ormeaux;77;334;Nesles;553;9;562
+77;264;Lumigny-Nesles-Ormeaux;77;346;Ormeaux;392;4;396
+77;010;Aubepierre-Ozouer-le-Repos;77;351;Ozouer-le-Repos;383;3;386
+77;261;Lorrez-le-Bocage-Préaux;77;375;Préaux;114;1;115
+77;504;Villemaréchal;77;399;Saint-Ange-le-Viel;232;3;235
+77;433;Beautheil-Saints;77;433;Saints;1334;18;1352
+77;316;Moret-Loing-et-Orvanne;77;491;Veneux-les-Sablons;4728;129;4857
+77;421;Saint-Mars-Vieux-Maisons;77;497;Vieux-Maisons;95;2;97
+77;031;Bernay-Vilbert;77;499;Vilbert;339;2;341
+77;020;Bannost-Villegagnon;77;502;Villegagnon;197;3;200
+77;504;Villemaréchal;77;504;Villemaréchal;879;14;893
+78;158;Le Chesnay-Rocquencourt;78;158;Le Chesnay;27620;564;28184
+78;551;Saint-Germain-en-Laye;78;251;Fourqueux;3685;152;3837
+78;320;Notre-Dame-de-la-Mer;78;320;Jeufosse;418;12;430
+78;320;Notre-Dame-de-la-Mer;78;503;Port-Villez;269;3;272
+78;158;Le Chesnay-Rocquencourt;78;524;Rocquencourt;3613;74;3687
+79;185;Aigondigné;79;004;Aigonnay;633;21;654
+79;005;Airvault;79;005;Airvault;2189;31;2220
+79;136;Alloinay;79;006;Les Alleuds;290;5;295
+79;013;Argentonnay;79;013;Argenton-les-Vallées;1575;56;1631
+79;014;Loretz-d'Argenton;79;014;Argenton-l'Église;1387;18;1405
+79;014;Loretz-d'Argenton;79;026;Bagneux;216;3;219
+79;083;Chef-Boutonne;79;027;La Bataille;73;0;73
+79;049;Bressuire;79;028;Beaulieu-sous-Bressuire;901;45;946
+79;030;Beaussais-Vitré;79;030;Beaussais;439;8;447
+79;078;Plaine-d'Argenson;79;033;Belleville;129;2;131
+79;077;Beugnon-Thireuil;79;035;Le Beugnon;281;2;283
+79;078;Plaine-d'Argenson;79;039;Boisserolles;45;1;46
+79;005;Airvault;79;041;Borcq-sur-Airvault;268;6;274
+79;014;Loretz-d'Argenton;79;043;Bouillé-Loretz;1017;15;1032
+79;063;Val en Vignes;79;044;Bouillé-Saint-Paul;382;79;461
+79;179;Moncoutant-sur-Sèvre;79;051;Le Breuil-Bernard;538;14;552
+79;049;Bressuire;79;052;Breuil-Chaussée;1025;51;1076
+79;013;Argentonnay;79;053;Le Breuil-sous-Argenton;478;8;486
+79;196;Plaine-et-Vallées;79;054;Brie;163;2;165
+79;061;Celles-sur-Belle;79;061;Celles-sur-Belle;2497;30;2527
+79;063;Val en Vignes;79;063;Cersay;772;15;787
+79;064;Fontivillié;79;064;Chail;488;17;505
+79;049;Bressuire;79;065;Chambroutet;510;26;536
+79;105;Les Châteliers;79;068;Chantecorps;319;6;325
+79;013;Argentonnay;79;072;La Chapelle-Gaudin;269;6;275
+79;079;Mauléon;79;073;La Chapelle-Largeau;1042;17;1059
+79;179;Moncoutant-sur-Sèvre;79;075;La Chapelle-Saint-Étienne;330;6;336
+79;077;Beugnon-Thireuil;79;077;La Chapelle-Thireuil;450;8;458
+79;083;Chef-Boutonne;79;083;Chef-Boutonne;2014;106;2120
+79;049;Bressuire;79;093;Clazay;710;36;746
+79;217;Prailles-La Couarde;79;098;La Couarde;274;3;277
+79;013;Argentonnay;79;099;La Coudre;231;8;239
+79;105;Les Châteliers;79;105;Coutières;154;3;157
+79;083;Chef-Boutonne;79;107;Crézières;39;0;39
+79;280;Saint Maurice Étusson;79;113;Étusson;336;6;342
+79;016;Assais-les-Jumeaux;79;143;Les Jumeaux;283;4;287
+79;079;Mauléon;79;155;Loublande;924;23;947
+79;063;Val en Vignes;79;168;Massais;610;11;621
+79;329;Thouars;79;171;Mauzé-Thouarsais;2113;52;2165
+79;174;Melle;79;173;Mazières-sur-Béronne;382;16;398
+79;174;Melle;79;174;Melle;3509;236;3745
+79;329;Thouars;79;178;Missé;834;21;855
+79;179;Moncoutant-sur-Sèvre;79;179;Moncoutant;3157;142;3299
+79;061;Celles-sur-Belle;79;181;Montigné;286;2;288
+79;123;La Forêt-sur-Sèvre;79;182;Montigny;603;10;613
+79;185;Aigondigné;79;185;Mougon;2118;70;2188
+79;079;Mauléon;79;186;Moulins;696;14;710
+79;013;Argentonnay;79;187;Moutiers-sous-Argenton;571;9;580
+79;179;Moncoutant-sur-Sèvre;79;188;Moutiers-sous-Chantemerle;594;12;606
+79;049;Bressuire;79;192;Noirlieu;363;18;381
+79;049;Bressuire;79;193;Noirterre;1000;50;1050
+79;196;Plaine-et-Vallées;79;196;Oiron;897;18;915
+79;174;Melle;79;199;Paizay-le-Tort;474;14;488
+79;217;Prailles-La Couarde;79;217;Prailles;676;19;695
+79;334;Val-du-Mignon;79;219;Priaires;116;0;116
+79;179;Moncoutant-sur-Sèvre;79;222;Pugny;232;6;238
+49;099;Cholet;79;224;Le Puy-Saint-Bonnet;2179;78;2257
+79;123;La Forêt-sur-Sèvre;79;232;La Ronde;428;13;441
+79;079;Mauléon;79;233;Rorthais;769;13;782
+79;079;Mauléon;79;237;Saint-Aubin-de-Baubigné;1423;32;1455
+79;185;Aigondigné;79;240;Sainte-Blandine;684;17;701
+79;078;Plaine-d'Argenson;79;247;Saint-Étienne-la-Cigogne;159;2;161
+79;196;Plaine-et-Vallées;79;260;Saint-Jouin-de-Marnes;571;9;580
+79;179;Moncoutant-sur-Sèvre;79;261;Saint-Jouin-de-Milly;206;4;210
+79;174;Melle;79;264;Saint-Léger-de-la-Martinière;943;45;988
+79;123;La Forêt-sur-Sèvre;79;272;Saint-Marsault;515;11;526
+79;174;Melle;79;279;Saint-Martin-lès-Melle;865;18;883
+79;280;Saint Maurice Étusson;79;280;Saint-Maurice-la-Fougereuse;547;8;555
+79;061;Celles-sur-Belle;79;282;Saint-Médard;105;1;106
+79;285;Saint-Pardoux-Soutiers;79;285;Saint-Pardoux;1598;37;1635
+79;063;Val en Vignes;79;288;Saint-Pierre-à-Champ;280;5;285
+79;329;Thouars;79;292;Sainte-Radegonde;1805;45;1850
+79;049;Bressuire;79;296;Saint-Sauveur;1603;81;1684
+79;064;Fontivillié;79;314;Sompt;360;7;367
+79;005;Airvault;79;317;Soulièvres;516;4;520
+79;285;Saint-Pardoux-Soutiers;79;318;Soutiers;264;5;269
+79;196;Plaine-et-Vallées;79;321;Taizé-Maulais;753;24;777
+79;079;Mauléon;79;323;Le Temple;485;6;491
+79;049;Bressuire;79;324;Terves;2631;132;2763
+79;005;Airvault;79;325;Tessonnière;297;6;303
+79;185;Aigondigné;79;327;Thorigné;1242;36;1278
+79;334;Val-du-Mignon;79;328;Thorigny-sur-le-Mignon;90;1;91
+79;083;Chef-Boutonne;79;330;Tillou;331;7;338
+79;013;Argentonnay;79;333;Ulcot;59;2;61
+79;334;Val-du-Mignon;79;334;Usseau;870;21;891
+79;061;Celles-sur-Belle;79;344;Verrines-sous-Celles;1019;24;1043
+79;030;Beaussais-Vitré;79;353;Vitré;534;47;581
+80;436;Hescamps;80;007;Agnières;149;3;152
+80;443;Hornoy-le-Bourg;80;111;Boisrault;113;1;114
+80;505;Carnoy-Mametz;80;175;Carnoy;107;0;107
+80;625;Trois-Rivières;80;209;Contoire;444;3;447
+80;554;Molliens-Dreuil;80;257;Dreuil-lès-Molliens;149;1;150
+80;557;Estrées-Mons;80;289;Estrées-en-Chaussée;76;3;79
+80;295;Étinehem-Méricourt;80;295;Étinehem;371;3;374
+80;436;Hescamps;80;363;Frettemolle;107;4;111
+80;443;Hornoy-le-Bourg;80;382;Gouy-l'Hôpital;43;1;44
+80;703;Saint-Germain-sur-Bresle;80;394;Guémicourt;20;1;21
+80;456;Lafresguimont-Saint-Martin;80;398;Guibermesnil;64;1;65
+80;625;Trois-Rivières;80;419;Hargicourt;406;2;408
+80;406;Hallencourt;80;441;Hocquincourt;112;2;114
+80;621;Hypercourt;80;447;Hyencourt-le-Grand;77;1;78
+80;456;Lafresguimont-Saint-Martin;80;454;Laboissière-Saint-Martin;52;1;53
+80;630;Poix-de-Picardie;80;457;Lahaye-Saint-Romain;276;2;278
+80;443;Hornoy-le-Bourg;80;483;Lincheux-Hallivillers;156;5;161
+80;485;Ô-de-Selle;80;485;Lœuilly;805;7;812
+80;245;Domléger-Longvillers;80;492;Longvillers;168;1;169
+80;505;Carnoy-Mametz;80;505;Mametz;185;4;189
+80;509;Marchélepot-Misery;80;509;Marchélepot;462;6;468
+80;222;Crécy-en-Ponthieu;80;510;Marcheville;113;3;116
+80;295;Étinehem-Méricourt;80;532;Méricourt-sur-Somme;221;4;225
+80;509;Marchélepot-Misery;80;551;Misery;136;0;136
+80;456;Lafresguimont-Saint-Martin;80;564;Montmarquet;220;3;223
+80;582;Namps-Maisnil;80;581;Namps-au-Mont;190;1;191
+80;485;Ô-de-Selle;80;594;Neuville-lès-Lœuilly;130;2;132
+80;621;Hypercourt;80;608;Omiécourt;268;1;269
+80;623;Piennes-Onvillers;80;610;Onvillers;113;1;114
+80;443;Hornoy-le-Bourg;80;612;Orival;224;3;227
+80;621;Hypercourt;80;621;Pertain;378;9;387
+80;625;Trois-Rivières;80;625;Pierrepont-sur-Avre;666;7;673
+80;582;Namps-Maisnil;80;689;Rumaisnil;113;1;114
+80;229;Crouy-Saint-Pierre;80;712;Saint-Pierre-à-Gouy;63;1;64
+80;443;Hornoy-le-Bourg;80;731;Selincourt;97;0;97
+80;436;Hescamps;80;739;Souplicourt;84;0;84
+80;582;Namps-Maisnil;80;745;Taisnil;318;3;321
+80;485;Ô-de-Selle;80;761;Tilloy-lès-Conty;244;0;244
+80;443;Hornoy-le-Bourg;80;768;Tronchoy;224;4;228
+80;211;Conty;80;816;Wailly;165;0;165
+80;406;Hallencourt;80;817;Wanel;140;1;141
+81;262;Saint-Marcel-Campes;81;057;Campes;101;0;101
+81;218;Puygouzon;81;113;Labastide-Dénat;422;7;429
+81;233;Terre-de-Bancalié;81;226;Ronel;331;4;335
+81;233;Terre-de-Bancalié;81;233;Roumégoux;265;4;269
+81;233;Terre-de-Bancalié;81;241;Saint-Antonin-de-Lacalm;282;2;284
+81;233;Terre-de-Bancalié;81;260;Saint-Lieux-Lafenasse;456;9;465
+81;233;Terre-de-Bancalié;81;296;Terre-Clapier;262;6;268
+81;233;Terre-de-Bancalié;81;301;Le Travet;121;2;123
+85;008;Aubigny-Les Clouzeaux;85;008;Aubigny;3977;59;4036
+85;009;Auchay-sur-Vendée;85;009;Auzay;684;16;700
+85;019;Bellevigny;85;019;Belleville-sur-Vie;4008;92;4100
+85;146;Montaigu-Vendée;85;027;Boufféré;3431;107;3538
+85;084;Essarts en Bocage;85;030;Boulogne;983;12;995
+85;213;Rives de l'Yon;85;043;Chaillé-sous-les-Ormeaux;1359;24;1383
+85;009;Auchay-sur-Vendée;85;044;Chaix;481;8;489
+85;302;Chanverrie;85;048;Chambretaud;1563;36;1599
+85;152;Les Achards;85;052;La Chapelle-Achard;2106;21;2127
+85;090;Sèvremont;85;063;Les Châtelliers-Châteaumur;777;8;785
+85;036;La Bretonnière-la-Claye;85;068;La Claye;100;1;101
+85;008;Aubigny-Les Clouzeaux;85;069;Les Clouzeaux;2903;45;2948
+85;135;Mareuil-sur-Lay-Dissais;85;079;Dissais;404;13;417
+85;080;Doix lès Fontaines;85;080;Doix;971;18;989
+85;084;Essarts en Bocage;85;084;Les Essarts;5661;104;5765
+85;090;Sèvremont;85;090;La Flocellière;2612;46;2658
+85;080;Doix lès Fontaines;85;091;Fontaines;760;15;775
+85;146;Montaigu-Vendée;85;107;La Guyonnière;2745;85;2830
+85;020;Benet;85;122;Lesson;619;14;633
+85;146;Montaigu-Vendée;85;146;Montaigu;5253;163;5416
+85;197;Montréverd;85;150;Mormaison;1218;10;1228
+85;152;Les Achards;85;152;La Mothe-Achard;3165;87;3252
+85;154;Mouilleron-Saint-Germain;85;154;Mouilleron-en-Pareds;1373;80;1453
+85;162;Rives-d'Autise;85;162;Nieul-sur-l'Autise;1291;34;1325
+85;084;Essarts en Bocage;85;165;L'Oie;1229;29;1258
+85;162;Rives-d'Autise;85;168;Oulmes;803;17;820
+85;177;Les Velluire-sur-Vendée;85;177;Le Poiré-sur-Velluire;663;13;676
+85;090;Sèvremont;85;180;La Pommeraie-sur-Sèvre;985;26;1011
+85;197;Montréverd;85;197;Saint-André-Treize-Voies;1435;28;1463
+85;020;Benet;85;203;Sainte-Christine;355;5;360
+85;084;Essarts en Bocage;85;212;Sainte-Florence;1301;21;1322
+85;213;Rives de l'Yon;85;213;Saint-Florent-des-Bois;2858;147;3005
+85;146;Montaigu-Vendée;85;217;Saint-Georges-de-Montaigu;4327;134;4461
+85;154;Mouilleron-Saint-Germain;85;219;Saint-Germain-l'Aiguiller;433;12;445
+85;146;Montaigu-Vendée;85;224;Saint-Hilaire-de-Loulay;4668;145;4813
+85;040;La Caillère-Saint-Hilaire;85;230;Saint-Hilaire-du-Bois;295;6;301
+85;090;Sèvremont;85;257;Saint-Michel-Mont-Mercure;2049;175;2224
+85;051;Chantonnay;85;263;Saint-Philbert-du-Pont-Charrault;1036;10;1046
+85;277;Saint-Vincent-sur-Graon;85;270;Saint-Sornin;103;3;106
+85;197;Montréverd;85;272;Saint-Sulpice-le-Verdon;1108;20;1128
+85;034;Bournezeau;85;275;Saint-Vincent-Puymaufrais;542;9;551
+85;019;Bellevigny;85;279;Saligny;2087;31;2118
+85;177;Les Velluire-sur-Vendée;85;299;Velluire;720;9;729
+85;302;Chanverrie;85;302;La Verrie;3890;94;3984
+86;019;Beaumont Saint-Cyr;86;019;Beaumont;1836;28;1864
+86;123;Boivre-la-Vallée;86;021;Benassay;860;10;870
+86;281;Saint-Martin-la-Pallu;86;030;Blaslay;531;5;536
+86;082;Valence-en-Poitou;86;043;Ceaux-en-Couhé;520;12;532
+86;053;Champigny en Rochereau;86;053;Champigny-le-Sec;1110;23;1133
+86;123;Boivre-la-Vallée;86;056;La Chapelle-Montreuil;725;14;739
+86;281;Saint-Martin-la-Pallu;86;060;Charrais;1095;28;1123
+86;082;Valence-en-Poitou;86;067;Châtillon;229;4;233
+86;281;Saint-Martin-la-Pallu;86;071;Cheneché;380;3;383
+86;082;Valence-en-Poitou;86;082;Couhé;1881;37;1918
+86;225;Saint-Jean-de-Sauves;86;101;Frontenay-sur-Dive;180;3;183
+86;115;Jaunay-Marigny;86;115;Jaunay-Clan;6290;234;6524
+86;123;Boivre-la-Vallée;86;123;Lavausseau;737;16;753
+86;115;Jaunay-Marigny;86;146;Marigny-Brizay;1310;21;1331
+86;161;Moncontour;86;155;Messais;100;3;103
+86;123;Boivre-la-Vallée;86;166;Montreuil-Bonnin;751;12;763
+86;108;La Grimaudière;86;179;Notre-Dame-d'Or;90;2;92
+86;161;Moncontour;86;185;Ouzilly-Vignolles;195;2;197
+86;082;Valence-en-Poitou;86;188;Payré;1040;49;1089
+86;070;Chauvigny;86;199;Pouzioux;244;3;247
+86;053;Champigny en Rochereau;86;208;Le Rochereau;851;13;864
+86;137;Loudun;86;212;Rossay;265;6;271
+86;161;Moncontour;86;216;Saint-Chartres;102;2;104
+86;019;Beaumont Saint-Cyr;86;219;Saint-Cyr;1122;15;1137
+86;245;Senillé-Saint-Sauveur;86;245;Saint-Sauveur;1022;23;1045
+86;245;Senillé-Saint-Sauveur;86;259;Senillé;773;20;793
+86;066;Châtellerault;86;267;Targé;925;23;948
+86;281;Saint-Martin-la-Pallu;86;277;Varennes;350;5;355
+86;082;Valence-en-Poitou;86;278;Vaux;785;14;799
+86;281;Saint-Martin-la-Pallu;86;281;Vendeuvre-du-Poitou;3222;47;3269
+86;108;La Grimaudière;86;283;Verger-sur-Dive;98;6;104
+87;097;Val d'Issoire;87;026;Bussière-Boffy;281;3;284
+87;028;Val-d'Oire-et-Gartempe;87;028;Bussière-Poitevine;835;11;846
+87;028;Val-d'Oire-et-Gartempe;87;055;Darnac;375;3;378
+87;097;Val d'Issoire;87;097;Mézières-sur-Issoire;744;9;753
+87;092;Marval;87;098;Milhaguet;103;3;106
+87;128;Saint-Pardoux-le-Lac;87;128;Roussac;460;4;464
+87;028;Val-d'Oire-et-Gartempe;87;136;Saint-Barbant;304;8;312
+87;027;Bussière-Galant;87;171;Saint-Nicolas-Courbefy;147;4;151
+87;128;Saint-Pardoux-le-Lac;87;173;Saint-Pardoux;620;8;628
+87;180;Saint-Sornin-Leulac;87;175;Saint-Priest-le-Betoux;59;0;59
+87;128;Saint-Pardoux-le-Lac;87;184;Saint-Symphorien-sur-Couze;247;1;248
+87;028;Val-d'Oire-et-Gartempe;87;196;Thiat;132;0;132
+88;218;Granges-Aumontzey;88;018;Aumontzey;477;7;484
+88;029;La Vôge-les-Bains;88;029;Bains-les-Bains;1176;112;1288
+88;322;La Neuveville-devant-Lépanges;88;067;Le Boulay;222;5;227
+88;361;Provenchères-et-Colroy;88;112;Colroy-la-Grande;511;97;608
+88;465;Capavenir Vosges;88;204;Girmont;987;17;1004
+88;218;Granges-Aumontzey;88;218;Granges-sur-Vologne;2136;49;2185
+88;029;La Vôge-les-Bains;88;234;Harsault;307;6;313
+88;029;La Vôge-les-Bains;88;235;Hautmougey;126;8;134
+88;465;Capavenir Vosges;88;337;Oncourt;192;7;199
+88;361;Provenchères-et-Colroy;88;361;Provenchères-sur-Fave;832;18;850
+88;322;La Neuveville-devant-Lépanges;88;420;Saint-Jean-du-Marché;92;1;93
+88;465;Capavenir Vosges;88;465;Thaon-les-Vosges;7455;190;7645
+89;130;Deux Rivières;89;001;Accolay;448;5;453
+89;003;Montholon;89;003;Aillant-sur-Tholon;1407;21;1428
+89;055;Brienon-sur-Armançon;89;047;Bligny-en-Othe;96;5;101
+89;439;Vergigny;89;052;Bouilly;239;10;249
+89;086;Charny Orée de Puisaye;89;070;Chambeugle;48;2;50
+89;003;Montholon;89;078;Champvallon;641;14;655
+89;086;Charny Orée de Puisaye;89;086;Charny;1464;15;1479
+89;283;Ouanne;89;090;Chastenay;111;3;114
+89;086;Charny Orée de Puisaye;89;097;Chêne-Arnoult;107;1;108
+89;086;Charny Orée de Puisaye;89;103;Chevillon;318;14;332
+89;411;Les Vallées de la Vanne;89;107;Chigy;348;5;353
+89;197;Guillon-Terre-Plaine;89;109;Cisery;57;0;57
+89;407;Tanlay;89;114;Commissey;193;9;202
+89;130;Deux Rivières;89;130;Cravant;817;24;841
+89;086;Charny Orée de Puisaye;89;138;Dicy;308;7;315
+89;014;Arces-Dilo;89;140;Dilo;64;3;67
+89;233;Lucy-sur-Cure;89;157;Essert;66;1;67
+89;414;Thorigny-sur-Oreuse;89;166;Fleurigny;365;11;376
+89;405;Les Hauts de Forterre;89;174;Fontenailles;66;0;66
+89;086;Charny Orée de Puisaye;89;178;Fontenouilles;216;3;219
+89;086;Charny Orée de Puisaye;89;192;Grandchamp;345;9;354
+89;196;Valravillon;89;196;Guerchy;753;21;774
+89;197;Guillon-Terre-Plaine;89;197;Guillon;419;1;420
+89;196;Valravillon;89;213;Laduz;291;12;303
+89;073;Champignelles;89;231;Louesme;58;0;58
+89;086;Charny Orée de Puisaye;89;241;Malicorne;150;2;152
+89;086;Charny Orée de Puisaye;89;243;Marchais-Beton;123;2;125
+89;405;Les Hauts de Forterre;89;260;Molesmes;172;3;175
+89;196;Valravillon;89;275;Neuilly;441;12;453
+89;420;Treigny-Perreuse-Sainte-Colombe;89;293;Perreuse;58;0;58
+89;086;Charny Orée de Puisaye;89;294;Perreux;334;3;337
+89;086;Charny Orée de Puisaye;89;317;Prunoy;281;2;283
+89;439;Vergigny;89;322;Rebourseaux;276;4;280
+89;441;Vermenton;89;330;Sacy;168;1;169
+89;334;Le Val d'Ocre;89;334;Saint-Aubin-Château-Neuf;505;6;511
+89;420;Treigny-Perreuse-Sainte-Colombe;89;340;Sainte-Colombe-sur-Loing;198;1;199
+89;086;Charny Orée de Puisaye;89;343;Saint-Denis-sur-Ouanne;144;1;145
+89;334;Le Val d'Ocre;89;356;Saint-Martin-sur-Ocre;52;1;53
+89;414;Thorigny-sur-Oreuse;89;357;Saint-Martin-sur-Oreuse;390;9;399
+89;086;Charny Orée de Puisaye;89;358;Saint-Martin-sur-Ouanne;381;2;383
+89;388;Sépeaux-Saint Romain;89;366;Saint-Romain-le-Preux;165;6;171
+89;407;Tanlay;89;372;Saint-Vinnemer;235;4;239
+89;197;Guillon-Terre-Plaine;89;381;Sceaux;129;6;135
+89;388;Sépeaux-Saint Romain;89;388;Sépeaux;354;8;362
+89;344;Saint-Fargeau;89;389;Septfonds;138;0;138
+89;263;Monéteau;89;401;Sougères-sur-Sinotte;502;10;512
+89;405;Les Hauts de Forterre;89;405;Taingy;261;3;264
+89;411;Les Vallées de la Vanne;89;411;Theil-sur-Vanne;458;8;466
+89;420;Treigny-Perreuse-Sainte-Colombe;89;420;Treigny;713;19;732
+89;197;Guillon-Terre-Plaine;89;421;Trévilly;62;0;62
+89;411;Les Vallées de la Vanne;89;429;Vareilles;232;5;237
+89;024;Auxerre;89;435;Vaux;404;13;417
+89;197;Guillon-Terre-Plaine;89;448;Vignes;81;1;82
+89;086;Charny Orée de Puisaye;89;454;Villefranche;596;8;604
+89;196;Valravillon;89;457;Villemer;270;7;277
+89;003;Montholon;89;473;Villiers-sur-Tholon;459;16;475
+89;472;Villiers-Saint-Benoît;89;476;La Villotte;71;0;71
+89;003;Montholon;89;484;Volgré;349;9;358
+90;068;Meroux-Moval;90;068;Meroux;898;23;921
+90;068;Meroux-Moval;90;073;Moval;470;8;478
+91;390;Le Mérévillois;91;222;Estouches;254;4;258
+91;390;Le Mérévillois;91;390;Méréville;3051;39;3090
